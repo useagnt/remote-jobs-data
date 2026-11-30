@@ -1,0 +1,403 @@
+country_code,country,family,open,previous_open,change_open
+,Anywhere (hires worldwide),Engineering,397,360,37
+,Anywhere (hires worldwide),Marketing,155,157,-2
+,Anywhere (hires worldwide),Operations,133,141,-8
+,Anywhere (hires worldwide),Sales,129,127,2
+,Anywhere (hires worldwide),HR and admin,115,112,3
+,Anywhere (hires worldwide),Product,105,113,-8
+,Anywhere (hires worldwide),Finance and legal,89,86,3
+,Anywhere (hires worldwide),Customer support,60,63,-3
+,Anywhere (hires worldwide),Design,47,40,7
+,Anywhere (hires worldwide),Data,38,33,5
+,Anywhere (hires worldwide),Research,23,22,1
+AR,Argentina,Engineering,965,938,27
+AR,Argentina,Sales,361,383,-22
+AR,Argentina,Marketing,347,340,7
+AR,Argentina,Operations,334,355,-21
+AR,Argentina,HR and admin,215,227,-12
+AR,Argentina,Finance and legal,178,176,2
+AR,Argentina,Customer support,168,184,-16
+AR,Argentina,Product,155,164,-9
+AR,Argentina,Design,96,86,10
+AR,Argentina,Data,67,68,-1
+AR,Argentina,Research,36,35,1
+AR,Argentina,Video and media,22,38,-16
+AU,Australia,Engineering,536,516,20
+AU,Australia,Sales,285,324,-39
+AU,Australia,Marketing,221,236,-15
+AU,Australia,Operations,191,200,-9
+AU,Australia,HR and admin,172,172,0
+AU,Australia,Customer support,145,169,-24
+AU,Australia,Product,143,154,-11
+AU,Australia,Finance and legal,115,119,-4
+AU,Australia,Design,67,58,9
+AU,Australia,Data,54,49,5
+AU,Australia,Research,34,40,-6
+BD,Bangladesh,Engineering,458,433,25
+BD,Bangladesh,Marketing,176,181,-5
+BD,Bangladesh,Sales,167,202,-35
+BD,Bangladesh,Operations,147,158,-11
+BD,Bangladesh,HR and admin,130,130,0
+BD,Bangladesh,Product,117,125,-8
+BD,Bangladesh,Finance and legal,102,106,-4
+BD,Bangladesh,Customer support,82,105,-23
+BD,Bangladesh,Design,57,47,10
+BD,Bangladesh,Data,40,34,6
+BD,Bangladesh,Research,28,33,-5
+BR,Brazil,Engineering,1489,1495,-6
+BR,Brazil,Sales,456,474,-18
+BR,Brazil,Operations,438,471,-33
+BR,Brazil,Marketing,368,371,-3
+BR,Brazil,Customer support,255,270,-15
+BR,Brazil,HR and admin,229,256,-27
+BR,Brazil,Finance and legal,215,227,-12
+BR,Brazil,Product,209,220,-11
+BR,Brazil,Data,132,131,1
+BR,Brazil,Design,128,123,5
+BR,Brazil,Research,44,42,2
+BR,Brazil,Video and media,25,38,-13
+BG,Bulgaria,Engineering,927,997,-70
+BG,Bulgaria,Sales,363,438,-75
+BG,Bulgaria,Marketing,324,351,-27
+BG,Bulgaria,Customer support,269,263,6
+BG,Bulgaria,Operations,267,319,-52
+BG,Bulgaria,Product,252,271,-19
+BG,Bulgaria,Finance and legal,192,212,-20
+BG,Bulgaria,HR and admin,178,188,-10
+BG,Bulgaria,Design,97,103,-6
+BG,Bulgaria,Data,72,75,-3
+BG,Bulgaria,Research,43,48,-5
+CA,Canada,Engineering,1519,1457,62
+CA,Canada,Sales,644,687,-43
+CA,Canada,Marketing,493,511,-18
+CA,Canada,Operations,489,501,-12
+CA,Canada,Product,367,366,1
+CA,Canada,Customer support,343,332,11
+CA,Canada,Finance and legal,289,276,13
+CA,Canada,HR and admin,276,288,-12
+CA,Canada,Design,132,127,5
+CA,Canada,Data,127,121,6
+CA,Canada,Research,63,63,0
+CA,Canada,Writing,20,,
+CO,Colombia,Engineering,951,944,7
+CO,Colombia,Sales,382,407,-25
+CO,Colombia,Marketing,361,352,9
+CO,Colombia,Operations,338,348,-10
+CO,Colombia,HR and admin,233,244,-11
+CO,Colombia,Finance and legal,196,208,-12
+CO,Colombia,Customer support,193,199,-6
+CO,Colombia,Product,158,168,-10
+CO,Colombia,Design,95,84,11
+CO,Colombia,Data,68,64,4
+CO,Colombia,Research,37,36,1
+CO,Colombia,Video and media,25,39,-14
+EG,Egypt,Engineering,646,648,-2
+EG,Egypt,Sales,250,300,-50
+EG,Egypt,Marketing,211,231,-20
+EG,Egypt,Operations,187,218,-31
+EG,Egypt,HR and admin,151,155,-4
+EG,Egypt,Product,142,157,-15
+EG,Egypt,Finance and legal,126,136,-10
+EG,Egypt,Customer support,124,144,-20
+EG,Egypt,Design,64,58,6
+EG,Egypt,Data,50,44,6
+EG,Egypt,Research,31,37,-6
+DE,Germany,Engineering,1176,1254,-78
+DE,Germany,Sales,759,802,-43
+DE,Germany,Marketing,406,422,-16
+DE,Germany,Operations,380,417,-37
+DE,Germany,Customer support,329,346,-17
+DE,Germany,Product,313,324,-11
+DE,Germany,Finance and legal,254,260,-6
+DE,Germany,HR and admin,207,214,-7
+DE,Germany,Design,123,121,2
+DE,Germany,Data,80,88,-8
+DE,Germany,Research,49,52,-3
+GH,Ghana,Engineering,555,575,-20
+GH,Ghana,Sales,215,263,-48
+GH,Ghana,Marketing,192,213,-21
+GH,Ghana,Operations,167,200,-33
+GH,Ghana,Product,143,156,-13
+GH,Ghana,HR and admin,134,141,-7
+GH,Ghana,Finance and legal,121,129,-8
+GH,Ghana,Customer support,103,127,-24
+GH,Ghana,Design,55,51,4
+GH,Ghana,Data,44,41,3
+GH,Ghana,Research,29,33,-4
+GR,Greece,Engineering,939,1012,-73
+GR,Greece,Customer support,357,350,7
+GR,Greece,Sales,353,437,-84
+GR,Greece,Marketing,320,348,-28
+GR,Greece,Operations,268,312,-44
+GR,Greece,Product,241,260,-19
+GR,Greece,Finance and legal,193,213,-20
+GR,Greece,HR and admin,175,184,-9
+GR,Greece,Design,100,105,-5
+GR,Greece,Data,72,75,-3
+GR,Greece,Research,45,48,-3
+IN,India,Engineering,965,917,48
+IN,India,Operations,270,276,-6
+IN,India,Sales,264,291,-27
+IN,India,Marketing,260,262,-2
+IN,India,Customer support,233,239,-6
+IN,India,Product,188,189,-1
+IN,India,HR and admin,181,180,1
+IN,India,Finance and legal,173,167,6
+IN,India,Data,82,78,4
+IN,India,Design,79,66,13
+IN,India,Research,43,48,-5
+ID,Indonesia,Engineering,506,482,24
+ID,Indonesia,Marketing,183,187,-4
+ID,Indonesia,Sales,179,216,-37
+ID,Indonesia,Operations,165,175,-10
+ID,Indonesia,HR and admin,154,146,8
+ID,Indonesia,Product,143,149,-6
+ID,Indonesia,Finance and legal,102,107,-5
+ID,Indonesia,Customer support,88,111,-23
+ID,Indonesia,Design,70,60,10
+ID,Indonesia,Data,43,36,7
+ID,Indonesia,Research,28,35,-7
+IE,Ireland,Engineering,955,1036,-81
+IE,Ireland,Sales,412,486,-74
+IE,Ireland,Marketing,331,358,-27
+IE,Ireland,Product,265,285,-20
+IE,Ireland,Operations,263,309,-46
+IE,Ireland,Finance and legal,200,221,-21
+IE,Ireland,Customer support,196,229,-33
+IE,Ireland,HR and admin,180,190,-10
+IE,Ireland,Design,98,104,-6
+IE,Ireland,Data,73,77,-4
+IE,Ireland,Research,44,46,-2
+IT,Italy,Engineering,902,991,-89
+IT,Italy,Sales,405,481,-76
+IT,Italy,Marketing,319,345,-26
+IT,Italy,Operations,253,302,-49
+IT,Italy,Product,244,262,-18
+IT,Italy,Customer support,203,229,-26
+IT,Italy,Finance and legal,198,213,-15
+IT,Italy,HR and admin,181,189,-8
+IT,Italy,Design,99,105,-6
+IT,Italy,Data,71,74,-3
+IT,Italy,Research,45,46,-1
+KE,Kenya,Engineering,558,580,-22
+KE,Kenya,Sales,222,269,-47
+KE,Kenya,Marketing,196,216,-20
+KE,Kenya,Operations,176,213,-37
+KE,Kenya,Product,144,157,-13
+KE,Kenya,HR and admin,138,146,-8
+KE,Kenya,Finance and legal,126,135,-9
+KE,Kenya,Customer support,104,128,-24
+KE,Kenya,Design,54,50,4
+KE,Kenya,Data,44,41,3
+KE,Kenya,Research,26,30,-4
+LB,Lebanon,Engineering,555,568,-13
+LB,Lebanon,Sales,227,278,-51
+LB,Lebanon,Marketing,193,212,-19
+LB,Lebanon,Operations,164,195,-31
+LB,Lebanon,Product,138,153,-15
+LB,Lebanon,HR and admin,137,145,-8
+LB,Lebanon,Finance and legal,119,127,-8
+LB,Lebanon,Customer support,110,133,-23
+LB,Lebanon,Design,53,50,3
+LB,Lebanon,Data,43,40,3
+LB,Lebanon,Research,26,33,-7
+MY,Malaysia,Engineering,478,456,22
+MY,Malaysia,Marketing,183,188,-5
+MY,Malaysia,Sales,182,222,-40
+MY,Malaysia,Operations,168,175,-7
+MY,Malaysia,HR and admin,160,150,10
+MY,Malaysia,Product,122,128,-6
+MY,Malaysia,Finance and legal,115,117,-2
+MY,Malaysia,Customer support,98,121,-23
+MY,Malaysia,Design,67,59,8
+MY,Malaysia,Data,42,37,5
+MY,Malaysia,Research,26,31,-5
+MX,Mexico,Engineering,1102,1096,6
+MX,Mexico,Sales,466,505,-39
+MX,Mexico,Marketing,406,400,6
+MX,Mexico,Operations,398,402,-4
+MX,Mexico,HR and admin,240,255,-15
+MX,Mexico,Customer support,234,255,-21
+MX,Mexico,Finance and legal,232,237,-5
+MX,Mexico,Product,195,205,-10
+MX,Mexico,Design,99,91,8
+MX,Mexico,Data,89,88,1
+MX,Mexico,Research,41,36,5
+MX,Mexico,Video and media,23,35,-12
+NP,Nepal,Engineering,452,426,26
+NP,Nepal,Marketing,176,181,-5
+NP,Nepal,Sales,164,198,-34
+NP,Nepal,Operations,145,155,-10
+NP,Nepal,HR and admin,128,128,0
+NP,Nepal,Product,116,125,-9
+NP,Nepal,Finance and legal,102,106,-4
+NP,Nepal,Customer support,82,105,-23
+NP,Nepal,Design,56,46,10
+NP,Nepal,Data,41,34,7
+NP,Nepal,Research,24,30,-6
+NL,Netherlands,Engineering,953,1035,-82
+NL,Netherlands,Sales,426,508,-82
+NL,Netherlands,Marketing,341,364,-23
+NL,Netherlands,Product,269,286,-17
+NL,Netherlands,Operations,266,318,-52
+NL,Netherlands,Customer support,211,236,-25
+NL,Netherlands,Finance and legal,205,221,-16
+NL,Netherlands,HR and admin,174,185,-11
+NL,Netherlands,Design,102,106,-4
+NL,Netherlands,Data,77,79,-2
+NL,Netherlands,Research,48,49,-1
+NG,Nigeria,Engineering,554,574,-20
+NG,Nigeria,Sales,223,271,-48
+NG,Nigeria,Marketing,197,218,-21
+NG,Nigeria,Operations,172,202,-30
+NG,Nigeria,Product,142,155,-13
+NG,Nigeria,HR and admin,136,143,-7
+NG,Nigeria,Finance and legal,124,134,-10
+NG,Nigeria,Customer support,106,130,-24
+NG,Nigeria,Design,56,52,4
+NG,Nigeria,Data,44,41,3
+NG,Nigeria,Research,29,33,-4
+PK,Pakistan,Engineering,494,465,29
+PK,Pakistan,Sales,199,220,-21
+PK,Pakistan,Marketing,198,202,-4
+PK,Pakistan,Operations,160,176,-16
+PK,Pakistan,HR and admin,136,136,0
+PK,Pakistan,Product,122,130,-8
+PK,Pakistan,Finance and legal,120,128,-8
+PK,Pakistan,Customer support,99,121,-22
+PK,Pakistan,Design,58,48,10
+PK,Pakistan,Data,42,40,2
+PK,Pakistan,Research,26,33,-7
+PH,Philippines,Engineering,607,578,29
+PH,Philippines,Operations,428,418,10
+PH,Philippines,Marketing,367,375,-8
+PH,Philippines,HR and admin,365,330,35
+PH,Philippines,Finance and legal,359,351,8
+PH,Philippines,Sales,332,351,-19
+PH,Philippines,Customer support,241,250,-9
+PH,Philippines,Product,152,158,-6
+PH,Philippines,Design,118,110,8
+PH,Philippines,Data,65,56,9
+PH,Philippines,Video and media,35,52,-17
+PH,Philippines,Research,29,33,-4
+PT,Portugal,Engineering,988,1086,-98
+PT,Portugal,Sales,388,459,-71
+PT,Portugal,Marketing,333,357,-24
+PT,Portugal,Customer support,290,284,6
+PT,Portugal,Operations,276,334,-58
+PT,Portugal,Product,268,288,-20
+PT,Portugal,Finance and legal,201,221,-20
+PT,Portugal,HR and admin,185,192,-7
+PT,Portugal,Design,106,110,-4
+PT,Portugal,Data,72,78,-6
+PT,Portugal,Research,46,47,-1
+RO,Romania,Engineering,999,1082,-83
+RO,Romania,Sales,372,454,-82
+RO,Romania,Marketing,335,358,-23
+RO,Romania,Operations,295,355,-60
+RO,Romania,Product,248,268,-20
+RO,Romania,Finance and legal,198,216,-18
+RO,Romania,Customer support,196,226,-30
+RO,Romania,HR and admin,181,190,-9
+RO,Romania,Design,103,107,-4
+RO,Romania,Data,80,83,-3
+RO,Romania,Research,50,49,1
+RS,Serbia,Engineering,809,810,-1
+RS,Serbia,Sales,321,359,-38
+RS,Serbia,Marketing,289,297,-8
+RS,Serbia,Operations,245,281,-36
+RS,Serbia,Product,188,200,-12
+RS,Serbia,HR and admin,167,172,-5
+RS,Serbia,Finance and legal,162,171,-9
+RS,Serbia,Customer support,141,161,-20
+RS,Serbia,Design,84,79,5
+RS,Serbia,Data,62,55,7
+RS,Serbia,Research,34,37,-3
+ZA,South Africa,Engineering,595,610,-15
+ZA,South Africa,Sales,365,392,-27
+ZA,South Africa,Marketing,264,276,-12
+ZA,South Africa,Operations,244,272,-28
+ZA,South Africa,HR and admin,204,203,1
+ZA,South Africa,Customer support,181,195,-14
+ZA,South Africa,Finance and legal,171,183,-12
+ZA,South Africa,Product,153,166,-13
+ZA,South Africa,Design,57,55,2
+ZA,South Africa,Data,52,46,6
+ZA,South Africa,Research,27,30,-3
+ES,Spain,Engineering,1136,1190,-54
+ES,Spain,Sales,459,524,-65
+ES,Spain,Marketing,363,389,-26
+ES,Spain,Operations,327,368,-41
+ES,Spain,Customer support,306,298,8
+ES,Spain,Product,296,314,-18
+ES,Spain,Finance and legal,219,233,-14
+ES,Spain,HR and admin,188,203,-15
+ES,Spain,Design,115,121,-6
+ES,Spain,Data,82,83,-1
+ES,Spain,Research,47,49,-2
+LK,Sri Lanka,Engineering,462,433,29
+LK,Sri Lanka,Marketing,193,192,1
+LK,Sri Lanka,Sales,171,203,-32
+LK,Sri Lanka,Operations,151,160,-9
+LK,Sri Lanka,HR and admin,129,129,0
+LK,Sri Lanka,Product,116,125,-9
+LK,Sri Lanka,Finance and legal,108,113,-5
+LK,Sri Lanka,Customer support,86,108,-22
+LK,Sri Lanka,Design,58,48,10
+LK,Sri Lanka,Data,42,36,6
+LK,Sri Lanka,Research,24,30,-6
+TR,Turkey,Engineering,733,744,-11
+TR,Turkey,Sales,302,345,-43
+TR,Turkey,Marketing,252,268,-16
+TR,Turkey,Operations,193,227,-34
+TR,Turkey,Product,189,199,-10
+TR,Turkey,Finance and legal,161,170,-9
+TR,Turkey,HR and admin,160,166,-6
+TR,Turkey,Customer support,132,154,-22
+TR,Turkey,Design,79,75,4
+TR,Turkey,Data,54,49,5
+TR,Turkey,Research,39,45,-6
+UA,Ukraine,Engineering,802,810,-8
+UA,Ukraine,Marketing,322,335,-13
+UA,Ukraine,Sales,314,358,-44
+UA,Ukraine,Operations,231,262,-31
+UA,Ukraine,Product,208,216,-8
+UA,Ukraine,Finance and legal,184,190,-6
+UA,Ukraine,HR and admin,171,175,-4
+UA,Ukraine,Customer support,153,173,-20
+UA,Ukraine,Design,94,91,3
+UA,Ukraine,Data,70,62,8
+UA,Ukraine,Research,34,37,-3
+AE,United Arab Emirates,Engineering,581,592,-11
+AE,United Arab Emirates,Sales,257,303,-46
+AE,United Arab Emirates,Marketing,203,223,-20
+AE,United Arab Emirates,Operations,177,206,-29
+AE,United Arab Emirates,Product,142,155,-13
+AE,United Arab Emirates,HR and admin,141,152,-11
+AE,United Arab Emirates,Finance and legal,125,133,-8
+AE,United Arab Emirates,Customer support,113,136,-23
+AE,United Arab Emirates,Design,54,50,4
+AE,United Arab Emirates,Data,47,42,5
+AE,United Arab Emirates,Research,27,32,-5
+GB,United Kingdom,Engineering,1286,1267,19
+GB,United Kingdom,Sales,823,829,-6
+GB,United Kingdom,Marketing,469,456,13
+GB,United Kingdom,Operations,428,440,-12
+GB,United Kingdom,Customer support,331,340,-9
+GB,United Kingdom,Finance and legal,304,304,0
+GB,United Kingdom,Product,300,315,-15
+GB,United Kingdom,HR and admin,263,269,-6
+GB,United Kingdom,Design,130,131,-1
+GB,United Kingdom,Data,104,95,9
+GB,United Kingdom,Research,61,76,-15
+VN,Vietnam,Engineering,490,461,29
+VN,Vietnam,Marketing,180,185,-5
+VN,Vietnam,Sales,178,216,-38
+VN,Vietnam,Operations,156,167,-11
+VN,Vietnam,HR and admin,142,140,2
+VN,Vietnam,Product,137,142,-5
+VN,Vietnam,Finance and legal,108,111,-3
+VN,Vietnam,Customer support,83,109,-26
+VN,Vietnam,Design,62,53,9
+VN,Vietnam,Data,42,36,6
+VN,Vietnam,Research,26,31,-5

@@ -5,17 +5,17 @@ where they can hire, which professions and seniority levels they ask for, and wh
 where pay is stated. Counted by [RemoteHunt](https://remotehunt.app) from its public index of remote job
 postings, with the same rules as its [remote job market stats page](https://remotehunt.app/remote-job-market-stats).
 
-**As of 2026-11-23** (UTC). Refreshed every Monday.
+**As of 2026-11-30** (UTC). Refreshed every Monday.
 
 ## Headline
 
-- Open remote postings: **65,731**, -917 vs 2026-11-22
-- Hire worldwide: **1,392** (2.1%), -22 vs 2026-11-22
-- Hire in exactly one country: **33,095** (50.3%), -130 vs 2026-11-22
-- Hire in several countries or a region: **8,209** (12.5%), -771 vs 2026-11-22
-- United States only: **19,186** (29.2%), -29 vs 2026-11-22
-- Do not say where they hire: **22,662** (34.5%), -367 vs 2026-11-22
-- State pay: **21,588** (32.8%), -200 vs 2026-11-22
+- Open remote postings: **66,754**, +1,023 vs 2026-11-23
+- Hire worldwide: **1,464** (2.2%), +72 vs 2026-11-23
+- Hire in exactly one country: **36,127** (54.1%), +3,032 vs 2026-11-23
+- Hire in several countries or a region: **7,632** (11.4%), -577 vs 2026-11-23
+- United States only: **20,086** (30.1%), +900 vs 2026-11-23
+- Do not say where they hire: **21,532** (32.3%), -1,130 vs 2026-11-23
+- State pay: **21,810** (32.7%), +222 vs 2026-11-23
 
 ## Files
 
@@ -28,10 +28,10 @@ postings, with the same rules as its [remote job market stats page](https://remo
 | `summary.csv` | 9 | `metric`, `value`, `share_pct`, `previous_value`, `change`, `previous_as_of` |
 | `geography.csv` | 4 | `scope`, `open`, `share_pct`, `previous_open`, `change_open` |
 | `countries.csv` | 36 | `code`, `name`, `open`, `share_pct`, `named`, `single_country`, `with_stated_pay`, `median_pay_usd`, `previous_open`, `change_open` |
-| `country_families.csv` | 416 | `country_code`, `country`, `family`, `open`, `previous_open`, `change_open` |
-| `professions.csv` | 84 | `profession`, `open`, `share_pct`, `with_stated_pay`, `previous_open`, `change_open` |
+| `country_families.csv` | 402 | `country_code`, `country`, `family`, `open`, `previous_open`, `change_open` |
+| `professions.csv` | 85 | `profession`, `open`, `share_pct`, `with_stated_pay`, `previous_open`, `change_open` |
 | `seniority.csv` | 7 | `band`, `open`, `share_pct`, `with_stated_pay`, `pay_p25_usd`, `pay_median_usd`, `pay_p75_usd`, `previous_open`, `change_open` |
-| `pay_by_role.csv` | 43 | `role`, `postings_with_pay`, `pay_p25_usd`, `pay_median_usd`, `pay_p75_usd`, `window_days` |
+| `pay_by_role.csv` | 42 | `role`, `postings_with_pay`, `pay_p25_usd`, `pay_median_usd`, `pay_p75_usd`, `window_days` |
 | `pay_by_role_seniority.csv` | 74 | `role`, `band`, `postings_with_pay`, `pay_p25_usd`, `pay_median_usd`, `pay_p75_usd`, `window_days` |
 | `country_league.csv` | 36 | `rank`, `code`, `name`, `country_page`, `open`, `share_pct`, `only_country`, `with_others_or_region`, `anywhere`, `named`, `only_country_with_stated_pay`, `only_country_median_pay_usd`, `previous_open`, `change_open` |
 
@@ -76,4 +76,4 @@ is in `LICENSE`. Use it for anything, including commercially, with attribution:
 
 ## Editions
 
-[2026-11-23](editions/2026-11-23/), [2026-11-22](editions/2026-11-22/)
+[2026-11-30](editions/2026-11-30/), [2026-11-23](editions/2026-11-23/), [2026-11-22](editions/2026-11-22/)

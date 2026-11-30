@@ -1,37 +1,37 @@
 rank,code,name,country_page,open,share_pct,only_country,with_others_or_region,anywhere,named,only_country_with_stated_pay,only_country_median_pay_usd,previous_open,change_open
-1,US,United States,,23536,35.8,19229,2913,1394,21634,11224,150975,,
-2,CA,Canada,https://remotehunt.app/remote-jobs/canada,5155,7.8,1650,2111,1394,3233,834,105000,,
-3,GB,United Kingdom,https://remotehunt.app/remote-jobs/united-kingdom,5044,7.7,1324,2326,1394,2648,250,92130,,
-4,DE,Germany,https://remotehunt.app/remote-jobs/germany,4763,7.2,943,2426,1394,1431,179,85500,,
-5,BR,Brazil,https://remotehunt.app/remote-jobs/brazil,4422,6.7,1445,1583,1394,1880,30,87000,,
-6,ES,Spain,https://remotehunt.app/remote-jobs/spain,4177,6.4,338,2445,1394,851,79,87202,,
-7,MX,Mexico,https://remotehunt.app/remote-jobs/mexico,3894,5.9,448,2052,1394,954,42,57500,,
-8,PT,Portugal,https://remotehunt.app/remote-jobs/portugal,3822,5.8,187,2241,1394,486,50,49000,,
-9,RO,Romania,https://remotehunt.app/remote-jobs/romania,3766,5.7,166,2206,1394,403,7,,,
-10,NL,Netherlands,https://remotehunt.app/remote-jobs/netherlands,3749,5.7,163,2192,1394,410,43,83000,,
-11,GR,Greece,https://remotehunt.app/remote-jobs/greece,3700,5.6,179,2127,1394,330,23,89881,,
-12,IE,Ireland,https://remotehunt.app/remote-jobs/ireland,3693,5.6,131,2168,1394,342,43,125389,,
-13,IT,Italy,https://remotehunt.app/remote-jobs/italy,3617,5.5,99,2124,1394,260,27,66684,,
-14,BG,Bulgaria,https://remotehunt.app/remote-jobs/bulgaria,3609,5.5,68,2147,1394,240,9,,,
-15,PH,Philippines,https://remotehunt.app/remote-jobs/philippines,3358,5.1,1278,686,1394,1660,64,26682,,
-16,CO,Colombia,https://remotehunt.app/remote-jobs/colombia,3335,5.1,322,1619,1394,794,10,,,
-17,AR,Argentina,https://remotehunt.app/remote-jobs/argentina,3214,4.9,285,1535,1394,677,21,54000,,
-18,IN,India,https://remotehunt.app/remote-jobs/india,3003,4.6,1011,598,1394,1321,32,44852,,
-19,UA,Ukraine,https://remotehunt.app/remote-jobs/ukraine,2968,4.5,265,1309,1394,424,4,,,
-20,RS,Serbia,https://remotehunt.app/remote-jobs/serbia,2877,4.4,90,1393,1394,322,3,,,
-21,TR,Turkey,https://remotehunt.app/remote-jobs/turkey,2707,4.1,62,1251,1394,145,8,,,
-22,ZA,South Africa,https://remotehunt.app/remote-jobs/south-africa,2685,4.1,369,922,1394,593,8,,,
-23,EG,Egypt,https://remotehunt.app/remote-jobs/egypt,2378,3.6,116,868,1394,273,3,,,
-24,AU,Australia,https://remotehunt.app/remote-jobs/australia,2273,3.5,267,612,1394,593,22,123823,,
-25,AE,United Arab Emirates,https://remotehunt.app/remote-jobs/united-arab-emirates,2241,3.4,57,790,1394,158,7,,,
-26,KE,Kenya,https://remotehunt.app/remote-jobs/kenya,2159,3.3,17,748,1394,63,0,,,
-27,NG,Nigeria,https://remotehunt.app/remote-jobs/nigeria,2147,3.3,20,733,1394,53,0,,,
-28,LB,Lebanon,https://remotehunt.app/remote-jobs/lebanon,2131,3.2,7,730,1394,38,0,,,
-29,GH,Ghana,https://remotehunt.app/remote-jobs/ghana,2122,3.2,0,728,1394,27,0,,,
-30,ID,Indonesia,https://remotehunt.app/remote-jobs/indonesia,1918,2.9,87,437,1394,220,0,,,
-31,MY,Malaysia,https://remotehunt.app/remote-jobs/malaysia,1902,2.9,88,420,1394,208,0,,,
-32,PK,Pakistan,https://remotehunt.app/remote-jobs/pakistan,1884,2.9,86,404,1394,190,1,,,
-33,VN,Vietnam,https://remotehunt.app/remote-jobs/vietnam,1852,2.8,71,387,1394,153,1,,,
-34,LK,Sri Lanka,https://remotehunt.app/remote-jobs/sri-lanka,1747,2.7,37,316,1394,53,0,,,
-35,BD,Bangladesh,https://remotehunt.app/remote-jobs/bangladesh,1744,2.7,11,339,1394,51,0,,,
-36,NP,Nepal,https://remotehunt.app/remote-jobs/nepal,1700,2.6,3,303,1394,6,0,,,
+1,US,United States,,23950,35.9,19845,2674,1431,22073,11684,152500,23536,414
+2,CA,Canada,https://remotehunt.app/remote-jobs/canada,5195,7.8,1763,2001,1431,3295,905,106133,5155,40
+3,GB,United Kingdom,https://remotehunt.app/remote-jobs/united-kingdom,5044,7.6,1510,2103,1431,2777,289,96148,5044,0
+4,DE,Germany,https://remotehunt.app/remote-jobs/germany,4573,6.9,1098,2044,1431,1606,191,88039,4763,-190
+5,BR,Brazil,https://remotehunt.app/remote-jobs/brazil,4296,6.4,1423,1442,1431,1865,32,87500,4422,-126
+6,ES,Spain,https://remotehunt.app/remote-jobs/spain,3942,5.9,393,2118,1431,963,86,83212,4177,-235
+7,MX,Mexico,https://remotehunt.app/remote-jobs/mexico,3808,5.7,503,1874,1431,1030,49,57500,3894,-86
+8,PT,Portugal,https://remotehunt.app/remote-jobs/portugal,3528,5.3,180,1917,1431,542,34,78206,3822,-294
+9,NL,Netherlands,https://remotehunt.app/remote-jobs/netherlands,3435,5.1,188,1816,1431,458,48,83000,3749,-314
+10,RO,Romania,https://remotehunt.app/remote-jobs/romania,3416,5.1,173,1812,1431,405,4,,3766,-350
+11,GR,Greece,https://remotehunt.app/remote-jobs/greece,3412,5.1,178,1803,1431,402,21,89881,3700,-288
+12,PH,Philippines,https://remotehunt.app/remote-jobs/philippines,3397,5.1,1387,579,1431,1752,63,27000,3358,39
+13,IE,Ireland,https://remotehunt.app/remote-jobs/ireland,3396,5.1,142,1823,1431,398,42,124758,3693,-297
+14,BG,Bulgaria,https://remotehunt.app/remote-jobs/bulgaria,3324,5.0,88,1805,1431,308,7,,3609,-285
+15,IT,Italy,https://remotehunt.app/remote-jobs/italy,3278,4.9,116,1731,1431,275,30,66684,3617,-339
+16,CO,Colombia,https://remotehunt.app/remote-jobs/colombia,3277,4.9,378,1468,1431,848,13,,3335,-58
+17,AR,Argentina,https://remotehunt.app/remote-jobs/argentina,3168,4.7,345,1392,1431,748,21,54000,3214,-46
+18,IN,India,https://remotehunt.app/remote-jobs/india,3054,4.6,1083,540,1431,1422,32,45490,3003,51
+19,UA,Ukraine,https://remotehunt.app/remote-jobs/ukraine,2839,4.3,294,1114,1431,445,2,,2968,-129
+20,RS,Serbia,https://remotehunt.app/remote-jobs/serbia,2755,4.1,108,1216,1431,354,5,,2877,-122
+21,ZA,South Africa,https://remotehunt.app/remote-jobs/south-africa,2557,3.8,411,715,1431,648,9,,2685,-128
+22,TR,Turkey,https://remotehunt.app/remote-jobs/turkey,2556,3.8,72,1053,1431,147,8,,2707,-151
+23,EG,Egypt,https://remotehunt.app/remote-jobs/egypt,2207,3.3,137,639,1431,280,3,,2378,-171
+24,AU,Australia,https://remotehunt.app/remote-jobs/australia,2185,3.3,322,432,1431,555,28,97928,2273,-88
+25,AE,United Arab Emirates,https://remotehunt.app/remote-jobs/united-arab-emirates,2078,3.1,58,589,1431,168,7,,2241,-163
+26,KE,Kenya,https://remotehunt.app/remote-jobs/kenya,1972,3.0,13,528,1431,60,0,,2159,-187
+27,NG,Nigeria,https://remotehunt.app/remote-jobs/nigeria,1967,2.9,21,515,1431,57,0,,2147,-180
+28,LB,Lebanon,https://remotehunt.app/remote-jobs/lebanon,1949,2.9,9,509,1431,32,0,,2131,-182
+29,GH,Ghana,https://remotehunt.app/remote-jobs/ghana,1940,2.9,1,508,1431,31,0,,2122,-182
+30,ID,Indonesia,https://remotehunt.app/remote-jobs/indonesia,1872,2.8,111,330,1431,230,1,,1918,-46
+31,MY,Malaysia,https://remotehunt.app/remote-jobs/malaysia,1844,2.8,98,315,1431,204,0,,1902,-58
+32,PK,Pakistan,https://remotehunt.app/remote-jobs/pakistan,1839,2.8,90,318,1431,196,1,,1884,-45
+33,VN,Vietnam,https://remotehunt.app/remote-jobs/vietnam,1788,2.7,78,279,1431,146,1,,1852,-64
+34,LK,Sri Lanka,https://remotehunt.app/remote-jobs/sri-lanka,1711,2.6,51,229,1431,67,0,,1747,-36
+35,BD,Bangladesh,https://remotehunt.app/remote-jobs/bangladesh,1681,2.5,10,240,1431,37,0,,1744,-63
+36,NP,Nepal,https://remotehunt.app/remote-jobs/nepal,1652,2.5,6,215,1431,7,0,,1700,-48
