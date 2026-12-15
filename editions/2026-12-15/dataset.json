@@ -1,0 +1,6164 @@
+{
+  "dataset": "remote-jobs-data",
+  "as_of": "2026-12-15",
+  "previous_as_of": "2026-11-30",
+  "publisher": "RemoteHunt",
+  "homepage": "https://remotehunt.app",
+  "license": "CC BY 4.0",
+  "attribution": "RemoteHunt remote jobs data (https://remotehunt.app)",
+  "definitions": {
+    "open_postings": "Open remote job postings in RemoteHunt's public index on the counting day: live, remote, and listed on the site's public job pages.",
+    "open (country)": "Postings that can hire in the country: they say they hire worldwide, or their list of countries or regions includes it.",
+    "named (country)": "Postings whose list names the country itself, counted inside open.",
+    "single_country": "Postings whose list holds exactly one country.",
+    "multi_country": "Postings that list two or more countries, or a region.",
+    "hire_worldwide": "Postings that say they hire anywhere.",
+    "hiring_location_not_stated": "Postings that state no readable hiring location.",
+    "us_only": "Postings whose list holds the United States and nothing else.",
+    "europe_only": "Postings whose list holds only European countries.",
+    "with_stated_pay": "Postings that state a salary or a salary range.",
+    "pay": "Annual US dollars, the midpoint of the stated range. Pay by role and by role x seniority covers postings published in the last 90 days that state a full range; a figure needs at least 20 such postings, else it is left empty.",
+    "profession": "The posting's profession as RemoteHunt files it; professions with fewer than 20 open postings are left out of the table, not counted as 0.",
+    "family": "A group of professions (Engineering, Sales, ...) as on the site's country pages.",
+    "seniority": "Junior (intern, junior, entry), Mid-level, Senior, Staff & Principal (lead, staff, principal), Management (manager, director, VP, C-level), Other, Not stated.",
+    "change": "Value minus the value in the previous edition (normally one week earlier); empty when either value is not measured.",
+    "country_league": "Every country with a RemoteHunt country page, plus the United States, ranked by open; country_page is its page on the site, empty when it has none. only_country: postings whose list holds that country and nothing else; with_others_or_region: postings that list it beside other countries or through a region; anywhere: postings that hire from any country. The three add up to open. share_pct is open out of open_postings in summary.csv.",
+    "only_country_median_pay_usd": "Median of the annual US-dollar midpoints of the only_country postings that state pay; empty under 20 such postings."
+  },
+  "notes": [],
+  "tables": {
+    "summary": [
+      {
+        "metric": "open_postings",
+        "value": 67135,
+        "share_pct": null,
+        "previous_value": 66754,
+        "change": 381,
+        "previous_as_of": "2026-11-30"
+      },
+      {
+        "metric": "hire_worldwide",
+        "value": 1560,
+        "share_pct": 2.3,
+        "previous_value": 1464,
+        "change": 96,
+        "previous_as_of": "2026-11-30"
+      },
+      {
+        "metric": "single_country",
+        "value": 37503,
+        "share_pct": 55.9,
+        "previous_value": 36127,
+        "change": 1376,
+        "previous_as_of": "2026-11-30"
+      },
+      {
+        "metric": "multi_country",
+        "value": 8082,
+        "share_pct": 12.0,
+        "previous_value": 7632,
+        "change": 450,
+        "previous_as_of": "2026-11-30"
+      },
+      {
+        "metric": "hiring_location_not_stated",
+        "value": 19990,
+        "share_pct": 29.8,
+        "previous_value": 21532,
+        "change": -1542,
+        "previous_as_of": "2026-11-30"
+      },
+      {
+        "metric": "us_only",
+        "value": 20980,
+        "share_pct": 31.3,
+        "previous_value": 20086,
+        "change": 894,
+        "previous_as_of": "2026-11-30"
+      },
+      {
+        "metric": "europe_only",
+        "value": 8771,
+        "share_pct": 13.1,
+        "previous_value": 8353,
+        "change": 418,
+        "previous_as_of": "2026-11-30"
+      },
+      {
+        "metric": "with_stated_pay",
+        "value": 21906,
+        "share_pct": 32.6,
+        "previous_value": 21810,
+        "change": 96,
+        "previous_as_of": "2026-11-30"
+      },
+      {
+        "metric": "profession_not_labelled",
+        "value": 22587,
+        "share_pct": 33.6,
+        "previous_value": 23701,
+        "change": -1114,
+        "previous_as_of": "2026-11-30"
+      }
+    ],
+    "geography": [
+      {
+        "scope": "worldwide",
+        "open": 1560,
+        "share_pct": 2.3,
+        "previous_open": 1464,
+        "change_open": 96
+      },
+      {
+        "scope": "single_country",
+        "open": 37503,
+        "share_pct": 55.9,
+        "previous_open": 36127,
+        "change_open": 1376
+      },
+      {
+        "scope": "multi_country_or_region",
+        "open": 8082,
+        "share_pct": 12.0,
+        "previous_open": 7632,
+        "change_open": 450
+      },
+      {
+        "scope": "not_stated",
+        "open": 19969,
+        "share_pct": 29.7,
+        "previous_open": 21531,
+        "change_open": -1562
+      }
+    ],
+    "countries": [
+      {
+        "code": "US",
+        "name": "United States",
+        "open": 25398,
+        "share_pct": 37.8,
+        "named": 23426,
+        "single_country": 20980,
+        "with_stated_pay": 13761,
+        "median_pay_usd": 154000,
+        "previous_open": 24243,
+        "change_open": 1155
+      },
+      {
+        "code": "CA",
+        "name": "Canada",
+        "open": 5495,
+        "share_pct": 8.2,
+        "named": null,
+        "single_country": 1809,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 5195,
+        "change_open": 300
+      },
+      {
+        "code": "GB",
+        "name": "United Kingdom",
+        "open": 5292,
+        "share_pct": 7.9,
+        "named": 2879,
+        "single_country": 1554,
+        "with_stated_pay": 1099,
+        "median_pay_usd": 132869,
+        "previous_open": 5096,
+        "change_open": 196
+      },
+      {
+        "code": "DE",
+        "name": "Germany",
+        "open": 4897,
+        "share_pct": 7.3,
+        "named": 1737,
+        "single_country": 1153,
+        "with_stated_pay": 949,
+        "median_pay_usd": 125000,
+        "previous_open": 4624,
+        "change_open": 273
+      },
+      {
+        "code": "BR",
+        "name": "Brazil",
+        "open": 4478,
+        "share_pct": 6.7,
+        "named": null,
+        "single_country": 1367,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 4296,
+        "change_open": 182
+      },
+      {
+        "code": "ES",
+        "name": "Spain",
+        "open": 4197,
+        "share_pct": 6.3,
+        "named": null,
+        "single_country": 403,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 3942,
+        "change_open": 255
+      },
+      {
+        "code": "MX",
+        "name": "Mexico",
+        "open": 4128,
+        "share_pct": 6.1,
+        "named": null,
+        "single_country": 536,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 3808,
+        "change_open": 320
+      },
+      {
+        "code": "PT",
+        "name": "Portugal",
+        "open": 3776,
+        "share_pct": 5.6,
+        "named": null,
+        "single_country": 189,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 3528,
+        "change_open": 248
+      },
+      {
+        "code": "RO",
+        "name": "Romania",
+        "open": 3658,
+        "share_pct": 5.4,
+        "named": null,
+        "single_country": 186,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 3416,
+        "change_open": 242
+      },
+      {
+        "code": "GR",
+        "name": "Greece",
+        "open": 3633,
+        "share_pct": 5.4,
+        "named": null,
+        "single_country": 184,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 3412,
+        "change_open": 221
+      },
+      {
+        "code": "NL",
+        "name": "Netherlands",
+        "open": 3632,
+        "share_pct": 5.4,
+        "named": 459,
+        "single_country": 185,
+        "with_stated_pay": 758,
+        "median_pay_usd": 135000,
+        "previous_open": 3482,
+        "change_open": 150
+      },
+      {
+        "code": "IE",
+        "name": "Ireland",
+        "open": 3605,
+        "share_pct": 5.4,
+        "named": null,
+        "single_country": 147,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 3396,
+        "change_open": 209
+      },
+      {
+        "code": "PH",
+        "name": "Philippines",
+        "open": 3581,
+        "share_pct": 5.3,
+        "named": 1807,
+        "single_country": 1392,
+        "with_stated_pay": 513,
+        "median_pay_usd": 136500,
+        "previous_open": 3431,
+        "change_open": 150
+      },
+      {
+        "code": "CO",
+        "name": "Colombia",
+        "open": 3574,
+        "share_pct": 5.3,
+        "named": null,
+        "single_country": 389,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 3277,
+        "change_open": 297
+      },
+      {
+        "code": "BG",
+        "name": "Bulgaria",
+        "open": 3541,
+        "share_pct": 5.3,
+        "named": null,
+        "single_country": 91,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 3324,
+        "change_open": 217
+      },
+      {
+        "code": "IT",
+        "name": "Italy",
+        "open": 3521,
+        "share_pct": 5.2,
+        "named": null,
+        "single_country": 129,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 3278,
+        "change_open": 243
+      },
+      {
+        "code": "AR",
+        "name": "Argentina",
+        "open": 3431,
+        "share_pct": 5.1,
+        "named": null,
+        "single_country": 341,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 3168,
+        "change_open": 263
+      },
+      {
+        "code": "IN",
+        "name": "India",
+        "open": 3311,
+        "share_pct": 4.9,
+        "named": 1551,
+        "single_country": 1132,
+        "with_stated_pay": 495,
+        "median_pay_usd": 145000,
+        "previous_open": 3086,
+        "change_open": 225
+      },
+      {
+        "code": "UA",
+        "name": "Ukraine",
+        "open": 3022,
+        "share_pct": 4.5,
+        "named": null,
+        "single_country": 282,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 2839,
+        "change_open": 183
+      },
+      {
+        "code": "RS",
+        "name": "Serbia",
+        "open": 2948,
+        "share_pct": 4.4,
+        "named": null,
+        "single_country": 114,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 2755,
+        "change_open": 193
+      },
+      {
+        "code": "TR",
+        "name": "Turkey",
+        "open": 2736,
+        "share_pct": 4.1,
+        "named": null,
+        "single_country": 74,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 2556,
+        "change_open": 180
+      },
+      {
+        "code": "ZA",
+        "name": "South Africa",
+        "open": 2718,
+        "share_pct": 4.0,
+        "named": 673,
+        "single_country": 397,
+        "with_stated_pay": 530,
+        "median_pay_usd": 145000,
+        "previous_open": 2594,
+        "change_open": 124
+      },
+      {
+        "code": "EG",
+        "name": "Egypt",
+        "open": 2362,
+        "share_pct": 3.5,
+        "named": null,
+        "single_country": 135,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 2207,
+        "change_open": 155
+      },
+      {
+        "code": "AU",
+        "name": "Australia",
+        "open": 2355,
+        "share_pct": 3.5,
+        "named": null,
+        "single_country": 331,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 2185,
+        "change_open": 170
+      },
+      {
+        "code": "AE",
+        "name": "United Arab Emirates",
+        "open": 2243,
+        "share_pct": 3.3,
+        "named": null,
+        "single_country": 74,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 2078,
+        "change_open": 165
+      },
+      {
+        "code": "KE",
+        "name": "Kenya",
+        "open": 2123,
+        "share_pct": 3.2,
+        "named": 75,
+        "single_country": null,
+        "with_stated_pay": 504,
+        "median_pay_usd": 148345,
+        "previous_open": 2010,
+        "change_open": 113
+      },
+      {
+        "code": "NG",
+        "name": "Nigeria",
+        "open": 2102,
+        "share_pct": 3.1,
+        "named": 53,
+        "single_country": 22,
+        "with_stated_pay": 493,
+        "median_pay_usd": 148500,
+        "previous_open": 2005,
+        "change_open": 97
+      },
+      {
+        "code": "LB",
+        "name": "Lebanon",
+        "open": 2101,
+        "share_pct": 3.1,
+        "named": null,
+        "single_country": null,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 1949,
+        "change_open": 152
+      },
+      {
+        "code": "GH",
+        "name": "Ghana",
+        "open": 2080,
+        "share_pct": 3.1,
+        "named": 35,
+        "single_country": null,
+        "with_stated_pay": 503,
+        "median_pay_usd": 148500,
+        "previous_open": 1978,
+        "change_open": 102
+      },
+      {
+        "code": "ID",
+        "name": "Indonesia",
+        "open": 2032,
+        "share_pct": 3.0,
+        "named": null,
+        "single_country": 119,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 1872,
+        "change_open": 160
+      },
+      {
+        "code": "MY",
+        "name": "Malaysia",
+        "open": 2002,
+        "share_pct": 3.0,
+        "named": null,
+        "single_country": 99,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 1844,
+        "change_open": 158
+      },
+      {
+        "code": "PK",
+        "name": "Pakistan",
+        "open": 1974,
+        "share_pct": 2.9,
+        "named": null,
+        "single_country": 87,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 1839,
+        "change_open": 135
+      },
+      {
+        "code": "VN",
+        "name": "Vietnam",
+        "open": 1938,
+        "share_pct": 2.9,
+        "named": null,
+        "single_country": 82,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 1788,
+        "change_open": 150
+      },
+      {
+        "code": "LK",
+        "name": "Sri Lanka",
+        "open": 1835,
+        "share_pct": 2.7,
+        "named": null,
+        "single_country": 46,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 1711,
+        "change_open": 124
+      },
+      {
+        "code": "BD",
+        "name": "Bangladesh",
+        "open": 1807,
+        "share_pct": 2.7,
+        "named": null,
+        "single_country": null,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 1681,
+        "change_open": 126
+      },
+      {
+        "code": "NP",
+        "name": "Nepal",
+        "open": 1779,
+        "share_pct": 2.6,
+        "named": null,
+        "single_country": null,
+        "with_stated_pay": null,
+        "median_pay_usd": null,
+        "previous_open": 1652,
+        "change_open": 127
+      }
+    ],
+    "country_families": [
+      {
+        "country_code": "",
+        "country": "Anywhere (hires worldwide)",
+        "family": "Engineering",
+        "open": 394,
+        "previous_open": 397,
+        "change_open": -3
+      },
+      {
+        "country_code": "",
+        "country": "Anywhere (hires worldwide)",
+        "family": "Marketing",
+        "open": 164,
+        "previous_open": 155,
+        "change_open": 9
+      },
+      {
+        "country_code": "",
+        "country": "Anywhere (hires worldwide)",
+        "family": "Operations",
+        "open": 161,
+        "previous_open": 133,
+        "change_open": 28
+      },
+      {
+        "country_code": "",
+        "country": "Anywhere (hires worldwide)",
+        "family": "Sales",
+        "open": 152,
+        "previous_open": 129,
+        "change_open": 23
+      },
+      {
+        "country_code": "",
+        "country": "Anywhere (hires worldwide)",
+        "family": "HR and admin",
+        "open": 125,
+        "previous_open": 115,
+        "change_open": 10
+      },
+      {
+        "country_code": "",
+        "country": "Anywhere (hires worldwide)",
+        "family": "Product",
+        "open": 111,
+        "previous_open": 105,
+        "change_open": 6
+      },
+      {
+        "country_code": "",
+        "country": "Anywhere (hires worldwide)",
+        "family": "Finance and legal",
+        "open": 91,
+        "previous_open": 89,
+        "change_open": 2
+      },
+      {
+        "country_code": "",
+        "country": "Anywhere (hires worldwide)",
+        "family": "Customer support",
+        "open": 75,
+        "previous_open": 60,
+        "change_open": 15
+      },
+      {
+        "country_code": "",
+        "country": "Anywhere (hires worldwide)",
+        "family": "Design",
+        "open": 51,
+        "previous_open": 47,
+        "change_open": 4
+      },
+      {
+        "country_code": "",
+        "country": "Anywhere (hires worldwide)",
+        "family": "Data",
+        "open": 41,
+        "previous_open": 38,
+        "change_open": 3
+      },
+      {
+        "country_code": "",
+        "country": "Anywhere (hires worldwide)",
+        "family": "Research",
+        "open": 37,
+        "previous_open": 23,
+        "change_open": 14
+      },
+      {
+        "country_code": "AR",
+        "country": "Argentina",
+        "family": "Engineering",
+        "open": 1010,
+        "previous_open": 965,
+        "change_open": 45
+      },
+      {
+        "country_code": "AR",
+        "country": "Argentina",
+        "family": "Sales",
+        "open": 391,
+        "previous_open": 361,
+        "change_open": 30
+      },
+      {
+        "country_code": "AR",
+        "country": "Argentina",
+        "family": "Operations",
+        "open": 361,
+        "previous_open": 334,
+        "change_open": 27
+      },
+      {
+        "country_code": "AR",
+        "country": "Argentina",
+        "family": "Marketing",
+        "open": 357,
+        "previous_open": 347,
+        "change_open": 10
+      },
+      {
+        "country_code": "AR",
+        "country": "Argentina",
+        "family": "HR and admin",
+        "open": 231,
+        "previous_open": 215,
+        "change_open": 16
+      },
+      {
+        "country_code": "AR",
+        "country": "Argentina",
+        "family": "Customer support",
+        "open": 199,
+        "previous_open": 168,
+        "change_open": 31
+      },
+      {
+        "country_code": "AR",
+        "country": "Argentina",
+        "family": "Finance and legal",
+        "open": 195,
+        "previous_open": 178,
+        "change_open": 17
+      },
+      {
+        "country_code": "AR",
+        "country": "Argentina",
+        "family": "Product",
+        "open": 167,
+        "previous_open": 155,
+        "change_open": 12
+      },
+      {
+        "country_code": "AR",
+        "country": "Argentina",
+        "family": "Design",
+        "open": 111,
+        "previous_open": 96,
+        "change_open": 15
+      },
+      {
+        "country_code": "AR",
+        "country": "Argentina",
+        "family": "Data",
+        "open": 77,
+        "previous_open": 67,
+        "change_open": 10
+      },
+      {
+        "country_code": "AR",
+        "country": "Argentina",
+        "family": "Research",
+        "open": 48,
+        "previous_open": 36,
+        "change_open": 12
+      },
+      {
+        "country_code": "AR",
+        "country": "Argentina",
+        "family": "Video and media",
+        "open": 28,
+        "previous_open": 22,
+        "change_open": 6
+      },
+      {
+        "country_code": "AU",
+        "country": "Australia",
+        "family": "Engineering",
+        "open": 549,
+        "previous_open": 536,
+        "change_open": 13
+      },
+      {
+        "country_code": "AU",
+        "country": "Australia",
+        "family": "Sales",
+        "open": 322,
+        "previous_open": 285,
+        "change_open": 37
+      },
+      {
+        "country_code": "AU",
+        "country": "Australia",
+        "family": "Operations",
+        "open": 232,
+        "previous_open": 191,
+        "change_open": 41
+      },
+      {
+        "country_code": "AU",
+        "country": "Australia",
+        "family": "Marketing",
+        "open": 224,
+        "previous_open": 221,
+        "change_open": 3
+      },
+      {
+        "country_code": "AU",
+        "country": "Australia",
+        "family": "HR and admin",
+        "open": 179,
+        "previous_open": 172,
+        "change_open": 7
+      },
+      {
+        "country_code": "AU",
+        "country": "Australia",
+        "family": "Customer support",
+        "open": 167,
+        "previous_open": 145,
+        "change_open": 22
+      },
+      {
+        "country_code": "AU",
+        "country": "Australia",
+        "family": "Product",
+        "open": 146,
+        "previous_open": 143,
+        "change_open": 3
+      },
+      {
+        "country_code": "AU",
+        "country": "Australia",
+        "family": "Finance and legal",
+        "open": 117,
+        "previous_open": 115,
+        "change_open": 2
+      },
+      {
+        "country_code": "AU",
+        "country": "Australia",
+        "family": "Design",
+        "open": 66,
+        "previous_open": 67,
+        "change_open": -1
+      },
+      {
+        "country_code": "AU",
+        "country": "Australia",
+        "family": "Data",
+        "open": 58,
+        "previous_open": 54,
+        "change_open": 4
+      },
+      {
+        "country_code": "AU",
+        "country": "Australia",
+        "family": "Research",
+        "open": 45,
+        "previous_open": 34,
+        "change_open": 11
+      },
+      {
+        "country_code": "BD",
+        "country": "Bangladesh",
+        "family": "Engineering",
+        "open": 450,
+        "previous_open": 458,
+        "change_open": -8
+      },
+      {
+        "country_code": "BD",
+        "country": "Bangladesh",
+        "family": "Sales",
+        "open": 192,
+        "previous_open": 167,
+        "change_open": 25
+      },
+      {
+        "country_code": "BD",
+        "country": "Bangladesh",
+        "family": "Operations",
+        "open": 179,
+        "previous_open": 147,
+        "change_open": 32
+      },
+      {
+        "country_code": "BD",
+        "country": "Bangladesh",
+        "family": "Marketing",
+        "open": 177,
+        "previous_open": 176,
+        "change_open": 1
+      },
+      {
+        "country_code": "BD",
+        "country": "Bangladesh",
+        "family": "HR and admin",
+        "open": 142,
+        "previous_open": 130,
+        "change_open": 12
+      },
+      {
+        "country_code": "BD",
+        "country": "Bangladesh",
+        "family": "Product",
+        "open": 121,
+        "previous_open": 117,
+        "change_open": 4
+      },
+      {
+        "country_code": "BD",
+        "country": "Bangladesh",
+        "family": "Finance and legal",
+        "open": 103,
+        "previous_open": 102,
+        "change_open": 1
+      },
+      {
+        "country_code": "BD",
+        "country": "Bangladesh",
+        "family": "Customer support",
+        "open": 102,
+        "previous_open": 82,
+        "change_open": 20
+      },
+      {
+        "country_code": "BD",
+        "country": "Bangladesh",
+        "family": "Design",
+        "open": 58,
+        "previous_open": 57,
+        "change_open": 1
+      },
+      {
+        "country_code": "BD",
+        "country": "Bangladesh",
+        "family": "Data",
+        "open": 48,
+        "previous_open": 40,
+        "change_open": 8
+      },
+      {
+        "country_code": "BD",
+        "country": "Bangladesh",
+        "family": "Research",
+        "open": 42,
+        "previous_open": 28,
+        "change_open": 14
+      },
+      {
+        "country_code": "BR",
+        "country": "Brazil",
+        "family": "Engineering",
+        "open": 1493,
+        "previous_open": 1489,
+        "change_open": 4
+      },
+      {
+        "country_code": "BR",
+        "country": "Brazil",
+        "family": "Sales",
+        "open": 502,
+        "previous_open": 456,
+        "change_open": 46
+      },
+      {
+        "country_code": "BR",
+        "country": "Brazil",
+        "family": "Operations",
+        "open": 470,
+        "previous_open": 438,
+        "change_open": 32
+      },
+      {
+        "country_code": "BR",
+        "country": "Brazil",
+        "family": "Marketing",
+        "open": 375,
+        "previous_open": 368,
+        "change_open": 7
+      },
+      {
+        "country_code": "BR",
+        "country": "Brazil",
+        "family": "Customer support",
+        "open": 268,
+        "previous_open": 255,
+        "change_open": 13
+      },
+      {
+        "country_code": "BR",
+        "country": "Brazil",
+        "family": "HR and admin",
+        "open": 243,
+        "previous_open": 229,
+        "change_open": 14
+      },
+      {
+        "country_code": "BR",
+        "country": "Brazil",
+        "family": "Finance and legal",
+        "open": 238,
+        "previous_open": 215,
+        "change_open": 23
+      },
+      {
+        "country_code": "BR",
+        "country": "Brazil",
+        "family": "Product",
+        "open": 199,
+        "previous_open": 209,
+        "change_open": -10
+      },
+      {
+        "country_code": "BR",
+        "country": "Brazil",
+        "family": "Data",
+        "open": 133,
+        "previous_open": 132,
+        "change_open": 1
+      },
+      {
+        "country_code": "BR",
+        "country": "Brazil",
+        "family": "Design",
+        "open": 132,
+        "previous_open": 128,
+        "change_open": 4
+      },
+      {
+        "country_code": "BR",
+        "country": "Brazil",
+        "family": "Research",
+        "open": 57,
+        "previous_open": 44,
+        "change_open": 13
+      },
+      {
+        "country_code": "BR",
+        "country": "Brazil",
+        "family": "Video and media",
+        "open": 28,
+        "previous_open": 25,
+        "change_open": 3
+      },
+      {
+        "country_code": "BG",
+        "country": "Bulgaria",
+        "family": "Engineering",
+        "open": 925,
+        "previous_open": 927,
+        "change_open": -2
+      },
+      {
+        "country_code": "BG",
+        "country": "Bulgaria",
+        "family": "Sales",
+        "open": 427,
+        "previous_open": 363,
+        "change_open": 64
+      },
+      {
+        "country_code": "BG",
+        "country": "Bulgaria",
+        "family": "Marketing",
+        "open": 343,
+        "previous_open": 324,
+        "change_open": 19
+      },
+      {
+        "country_code": "BG",
+        "country": "Bulgaria",
+        "family": "Operations",
+        "open": 297,
+        "previous_open": 267,
+        "change_open": 30
+      },
+      {
+        "country_code": "BG",
+        "country": "Bulgaria",
+        "family": "Customer support",
+        "open": 289,
+        "previous_open": 269,
+        "change_open": 20
+      },
+      {
+        "country_code": "BG",
+        "country": "Bulgaria",
+        "family": "Product",
+        "open": 240,
+        "previous_open": 252,
+        "change_open": -12
+      },
+      {
+        "country_code": "BG",
+        "country": "Bulgaria",
+        "family": "HR and admin",
+        "open": 197,
+        "previous_open": 178,
+        "change_open": 19
+      },
+      {
+        "country_code": "BG",
+        "country": "Bulgaria",
+        "family": "Finance and legal",
+        "open": 184,
+        "previous_open": 192,
+        "change_open": -8
+      },
+      {
+        "country_code": "BG",
+        "country": "Bulgaria",
+        "family": "Design",
+        "open": 101,
+        "previous_open": 97,
+        "change_open": 4
+      },
+      {
+        "country_code": "BG",
+        "country": "Bulgaria",
+        "family": "Data",
+        "open": 77,
+        "previous_open": 72,
+        "change_open": 5
+      },
+      {
+        "country_code": "BG",
+        "country": "Bulgaria",
+        "family": "Research",
+        "open": 60,
+        "previous_open": 43,
+        "change_open": 17
+      },
+      {
+        "country_code": "CA",
+        "country": "Canada",
+        "family": "Engineering",
+        "open": 1572,
+        "previous_open": 1519,
+        "change_open": 53
+      },
+      {
+        "country_code": "CA",
+        "country": "Canada",
+        "family": "Sales",
+        "open": 703,
+        "previous_open": 644,
+        "change_open": 59
+      },
+      {
+        "country_code": "CA",
+        "country": "Canada",
+        "family": "Operations",
+        "open": 534,
+        "previous_open": 489,
+        "change_open": 45
+      },
+      {
+        "country_code": "CA",
+        "country": "Canada",
+        "family": "Marketing",
+        "open": 492,
+        "previous_open": 493,
+        "change_open": -1
+      },
+      {
+        "country_code": "CA",
+        "country": "Canada",
+        "family": "Product",
+        "open": 403,
+        "previous_open": 367,
+        "change_open": 36
+      },
+      {
+        "country_code": "CA",
+        "country": "Canada",
+        "family": "Customer support",
+        "open": 364,
+        "previous_open": 343,
+        "change_open": 21
+      },
+      {
+        "country_code": "CA",
+        "country": "Canada",
+        "family": "Finance and legal",
+        "open": 300,
+        "previous_open": 289,
+        "change_open": 11
+      },
+      {
+        "country_code": "CA",
+        "country": "Canada",
+        "family": "HR and admin",
+        "open": 280,
+        "previous_open": 276,
+        "change_open": 4
+      },
+      {
+        "country_code": "CA",
+        "country": "Canada",
+        "family": "Design",
+        "open": 138,
+        "previous_open": 132,
+        "change_open": 6
+      },
+      {
+        "country_code": "CA",
+        "country": "Canada",
+        "family": "Data",
+        "open": 108,
+        "previous_open": 127,
+        "change_open": -19
+      },
+      {
+        "country_code": "CA",
+        "country": "Canada",
+        "family": "Research",
+        "open": 81,
+        "previous_open": 63,
+        "change_open": 18
+      },
+      {
+        "country_code": "CO",
+        "country": "Colombia",
+        "family": "Engineering",
+        "open": 994,
+        "previous_open": 951,
+        "change_open": 43
+      },
+      {
+        "country_code": "CO",
+        "country": "Colombia",
+        "family": "Sales",
+        "open": 417,
+        "previous_open": 382,
+        "change_open": 35
+      },
+      {
+        "country_code": "CO",
+        "country": "Colombia",
+        "family": "Operations",
+        "open": 382,
+        "previous_open": 338,
+        "change_open": 44
+      },
+      {
+        "country_code": "CO",
+        "country": "Colombia",
+        "family": "Marketing",
+        "open": 365,
+        "previous_open": 361,
+        "change_open": 4
+      },
+      {
+        "country_code": "CO",
+        "country": "Colombia",
+        "family": "HR and admin",
+        "open": 255,
+        "previous_open": 233,
+        "change_open": 22
+      },
+      {
+        "country_code": "CO",
+        "country": "Colombia",
+        "family": "Customer support",
+        "open": 237,
+        "previous_open": 193,
+        "change_open": 44
+      },
+      {
+        "country_code": "CO",
+        "country": "Colombia",
+        "family": "Finance and legal",
+        "open": 213,
+        "previous_open": 196,
+        "change_open": 17
+      },
+      {
+        "country_code": "CO",
+        "country": "Colombia",
+        "family": "Product",
+        "open": 168,
+        "previous_open": 158,
+        "change_open": 10
+      },
+      {
+        "country_code": "CO",
+        "country": "Colombia",
+        "family": "Design",
+        "open": 114,
+        "previous_open": 95,
+        "change_open": 19
+      },
+      {
+        "country_code": "CO",
+        "country": "Colombia",
+        "family": "Data",
+        "open": 82,
+        "previous_open": 68,
+        "change_open": 14
+      },
+      {
+        "country_code": "CO",
+        "country": "Colombia",
+        "family": "Research",
+        "open": 49,
+        "previous_open": 37,
+        "change_open": 12
+      },
+      {
+        "country_code": "CO",
+        "country": "Colombia",
+        "family": "Video and media",
+        "open": 27,
+        "previous_open": 25,
+        "change_open": 2
+      },
+      {
+        "country_code": "EG",
+        "country": "Egypt",
+        "family": "Engineering",
+        "open": 652,
+        "previous_open": 646,
+        "change_open": 6
+      },
+      {
+        "country_code": "EG",
+        "country": "Egypt",
+        "family": "Sales",
+        "open": 285,
+        "previous_open": 250,
+        "change_open": 35
+      },
+      {
+        "country_code": "EG",
+        "country": "Egypt",
+        "family": "Operations",
+        "open": 218,
+        "previous_open": 187,
+        "change_open": 31
+      },
+      {
+        "country_code": "EG",
+        "country": "Egypt",
+        "family": "Marketing",
+        "open": 216,
+        "previous_open": 211,
+        "change_open": 5
+      },
+      {
+        "country_code": "EG",
+        "country": "Egypt",
+        "family": "HR and admin",
+        "open": 162,
+        "previous_open": 151,
+        "change_open": 11
+      },
+      {
+        "country_code": "EG",
+        "country": "Egypt",
+        "family": "Product",
+        "open": 151,
+        "previous_open": 142,
+        "change_open": 9
+      },
+      {
+        "country_code": "EG",
+        "country": "Egypt",
+        "family": "Customer support",
+        "open": 143,
+        "previous_open": 124,
+        "change_open": 19
+      },
+      {
+        "country_code": "EG",
+        "country": "Egypt",
+        "family": "Finance and legal",
+        "open": 126,
+        "previous_open": 126,
+        "change_open": 0
+      },
+      {
+        "country_code": "EG",
+        "country": "Egypt",
+        "family": "Design",
+        "open": 70,
+        "previous_open": 64,
+        "change_open": 6
+      },
+      {
+        "country_code": "EG",
+        "country": "Egypt",
+        "family": "Data",
+        "open": 53,
+        "previous_open": 50,
+        "change_open": 3
+      },
+      {
+        "country_code": "EG",
+        "country": "Egypt",
+        "family": "Research",
+        "open": 46,
+        "previous_open": 31,
+        "change_open": 15
+      },
+      {
+        "country_code": "DE",
+        "country": "Germany",
+        "family": "Engineering",
+        "open": 1200,
+        "previous_open": 1176,
+        "change_open": 24
+      },
+      {
+        "country_code": "DE",
+        "country": "Germany",
+        "family": "Sales",
+        "open": 882,
+        "previous_open": 759,
+        "change_open": 123
+      },
+      {
+        "country_code": "DE",
+        "country": "Germany",
+        "family": "Marketing",
+        "open": 427,
+        "previous_open": 406,
+        "change_open": 21
+      },
+      {
+        "country_code": "DE",
+        "country": "Germany",
+        "family": "Operations",
+        "open": 403,
+        "previous_open": 380,
+        "change_open": 23
+      },
+      {
+        "country_code": "DE",
+        "country": "Germany",
+        "family": "Customer support",
+        "open": 360,
+        "previous_open": 329,
+        "change_open": 31
+      },
+      {
+        "country_code": "DE",
+        "country": "Germany",
+        "family": "Product",
+        "open": 300,
+        "previous_open": 313,
+        "change_open": -13
+      },
+      {
+        "country_code": "DE",
+        "country": "Germany",
+        "family": "Finance and legal",
+        "open": 243,
+        "previous_open": 254,
+        "change_open": -11
+      },
+      {
+        "country_code": "DE",
+        "country": "Germany",
+        "family": "HR and admin",
+        "open": 233,
+        "previous_open": 207,
+        "change_open": 26
+      },
+      {
+        "country_code": "DE",
+        "country": "Germany",
+        "family": "Design",
+        "open": 129,
+        "previous_open": 123,
+        "change_open": 6
+      },
+      {
+        "country_code": "DE",
+        "country": "Germany",
+        "family": "Data",
+        "open": 81,
+        "previous_open": 80,
+        "change_open": 1
+      },
+      {
+        "country_code": "DE",
+        "country": "Germany",
+        "family": "Research",
+        "open": 65,
+        "previous_open": 49,
+        "change_open": 16
+      },
+      {
+        "country_code": "DE",
+        "country": "Germany",
+        "family": "Video and media",
+        "open": 20,
+        "previous_open": null,
+        "change_open": null
+      },
+      {
+        "country_code": "GH",
+        "country": "Ghana",
+        "family": "Engineering",
+        "open": 556,
+        "previous_open": 555,
+        "change_open": 1
+      },
+      {
+        "country_code": "GH",
+        "country": "Ghana",
+        "family": "Sales",
+        "open": 245,
+        "previous_open": 215,
+        "change_open": 30
+      },
+      {
+        "country_code": "GH",
+        "country": "Ghana",
+        "family": "Marketing",
+        "open": 200,
+        "previous_open": 192,
+        "change_open": 8
+      },
+      {
+        "country_code": "GH",
+        "country": "Ghana",
+        "family": "Operations",
+        "open": 197,
+        "previous_open": 167,
+        "change_open": 30
+      },
+      {
+        "country_code": "GH",
+        "country": "Ghana",
+        "family": "HR and admin",
+        "open": 147,
+        "previous_open": 134,
+        "change_open": 13
+      },
+      {
+        "country_code": "GH",
+        "country": "Ghana",
+        "family": "Product",
+        "open": 147,
+        "previous_open": 143,
+        "change_open": 4
+      },
+      {
+        "country_code": "GH",
+        "country": "Ghana",
+        "family": "Customer support",
+        "open": 121,
+        "previous_open": 103,
+        "change_open": 18
+      },
+      {
+        "country_code": "GH",
+        "country": "Ghana",
+        "family": "Finance and legal",
+        "open": 120,
+        "previous_open": 121,
+        "change_open": -1
+      },
+      {
+        "country_code": "GH",
+        "country": "Ghana",
+        "family": "Design",
+        "open": 58,
+        "previous_open": 55,
+        "change_open": 3
+      },
+      {
+        "country_code": "GH",
+        "country": "Ghana",
+        "family": "Data",
+        "open": 47,
+        "previous_open": 44,
+        "change_open": 3
+      },
+      {
+        "country_code": "GH",
+        "country": "Ghana",
+        "family": "Research",
+        "open": 46,
+        "previous_open": 29,
+        "change_open": 17
+      },
+      {
+        "country_code": "GR",
+        "country": "Greece",
+        "family": "Engineering",
+        "open": 944,
+        "previous_open": 939,
+        "change_open": 5
+      },
+      {
+        "country_code": "GR",
+        "country": "Greece",
+        "family": "Sales",
+        "open": 412,
+        "previous_open": 353,
+        "change_open": 59
+      },
+      {
+        "country_code": "GR",
+        "country": "Greece",
+        "family": "Customer support",
+        "open": 369,
+        "previous_open": 357,
+        "change_open": 12
+      },
+      {
+        "country_code": "GR",
+        "country": "Greece",
+        "family": "Marketing",
+        "open": 341,
+        "previous_open": 320,
+        "change_open": 21
+      },
+      {
+        "country_code": "GR",
+        "country": "Greece",
+        "family": "Operations",
+        "open": 300,
+        "previous_open": 268,
+        "change_open": 32
+      },
+      {
+        "country_code": "GR",
+        "country": "Greece",
+        "family": "Product",
+        "open": 232,
+        "previous_open": 241,
+        "change_open": -9
+      },
+      {
+        "country_code": "GR",
+        "country": "Greece",
+        "family": "HR and admin",
+        "open": 196,
+        "previous_open": 175,
+        "change_open": 21
+      },
+      {
+        "country_code": "GR",
+        "country": "Greece",
+        "family": "Finance and legal",
+        "open": 184,
+        "previous_open": 193,
+        "change_open": -9
+      },
+      {
+        "country_code": "GR",
+        "country": "Greece",
+        "family": "Design",
+        "open": 103,
+        "previous_open": 100,
+        "change_open": 3
+      },
+      {
+        "country_code": "GR",
+        "country": "Greece",
+        "family": "Data",
+        "open": 76,
+        "previous_open": 72,
+        "change_open": 4
+      },
+      {
+        "country_code": "GR",
+        "country": "Greece",
+        "family": "Research",
+        "open": 62,
+        "previous_open": 45,
+        "change_open": 17
+      },
+      {
+        "country_code": "IN",
+        "country": "India",
+        "family": "Engineering",
+        "open": 998,
+        "previous_open": 965,
+        "change_open": 33
+      },
+      {
+        "country_code": "IN",
+        "country": "India",
+        "family": "Operations",
+        "open": 307,
+        "previous_open": 270,
+        "change_open": 37
+      },
+      {
+        "country_code": "IN",
+        "country": "India",
+        "family": "Sales",
+        "open": 291,
+        "previous_open": 264,
+        "change_open": 27
+      },
+      {
+        "country_code": "IN",
+        "country": "India",
+        "family": "Marketing",
+        "open": 265,
+        "previous_open": 260,
+        "change_open": 5
+      },
+      {
+        "country_code": "IN",
+        "country": "India",
+        "family": "Customer support",
+        "open": 253,
+        "previous_open": 233,
+        "change_open": 20
+      },
+      {
+        "country_code": "IN",
+        "country": "India",
+        "family": "HR and admin",
+        "open": 207,
+        "previous_open": 181,
+        "change_open": 26
+      },
+      {
+        "country_code": "IN",
+        "country": "India",
+        "family": "Product",
+        "open": 195,
+        "previous_open": 188,
+        "change_open": 7
+      },
+      {
+        "country_code": "IN",
+        "country": "India",
+        "family": "Finance and legal",
+        "open": 184,
+        "previous_open": 173,
+        "change_open": 11
+      },
+      {
+        "country_code": "IN",
+        "country": "India",
+        "family": "Data",
+        "open": 89,
+        "previous_open": 82,
+        "change_open": 7
+      },
+      {
+        "country_code": "IN",
+        "country": "India",
+        "family": "Design",
+        "open": 86,
+        "previous_open": 79,
+        "change_open": 7
+      },
+      {
+        "country_code": "IN",
+        "country": "India",
+        "family": "Research",
+        "open": 65,
+        "previous_open": 43,
+        "change_open": 22
+      },
+      {
+        "country_code": "IN",
+        "country": "India",
+        "family": "Video and media",
+        "open": 20,
+        "previous_open": null,
+        "change_open": null
+      },
+      {
+        "country_code": "ID",
+        "country": "Indonesia",
+        "family": "Engineering",
+        "open": 503,
+        "previous_open": 506,
+        "change_open": -3
+      },
+      {
+        "country_code": "ID",
+        "country": "Indonesia",
+        "family": "Sales",
+        "open": 213,
+        "previous_open": 179,
+        "change_open": 34
+      },
+      {
+        "country_code": "ID",
+        "country": "Indonesia",
+        "family": "Operations",
+        "open": 208,
+        "previous_open": 165,
+        "change_open": 43
+      },
+      {
+        "country_code": "ID",
+        "country": "Indonesia",
+        "family": "Marketing",
+        "open": 185,
+        "previous_open": 183,
+        "change_open": 2
+      },
+      {
+        "country_code": "ID",
+        "country": "Indonesia",
+        "family": "HR and admin",
+        "open": 167,
+        "previous_open": 154,
+        "change_open": 13
+      },
+      {
+        "country_code": "ID",
+        "country": "Indonesia",
+        "family": "Product",
+        "open": 148,
+        "previous_open": 143,
+        "change_open": 5
+      },
+      {
+        "country_code": "ID",
+        "country": "Indonesia",
+        "family": "Customer support",
+        "open": 110,
+        "previous_open": 88,
+        "change_open": 22
+      },
+      {
+        "country_code": "ID",
+        "country": "Indonesia",
+        "family": "Finance and legal",
+        "open": 107,
+        "previous_open": 102,
+        "change_open": 5
+      },
+      {
+        "country_code": "ID",
+        "country": "Indonesia",
+        "family": "Design",
+        "open": 66,
+        "previous_open": 70,
+        "change_open": -4
+      },
+      {
+        "country_code": "ID",
+        "country": "Indonesia",
+        "family": "Data",
+        "open": 53,
+        "previous_open": 43,
+        "change_open": 10
+      },
+      {
+        "country_code": "ID",
+        "country": "Indonesia",
+        "family": "Research",
+        "open": 40,
+        "previous_open": 28,
+        "change_open": 12
+      },
+      {
+        "country_code": "IE",
+        "country": "Ireland",
+        "family": "Engineering",
+        "open": 965,
+        "previous_open": 955,
+        "change_open": 10
+      },
+      {
+        "country_code": "IE",
+        "country": "Ireland",
+        "family": "Sales",
+        "open": 459,
+        "previous_open": 412,
+        "change_open": 47
+      },
+      {
+        "country_code": "IE",
+        "country": "Ireland",
+        "family": "Marketing",
+        "open": 340,
+        "previous_open": 331,
+        "change_open": 9
+      },
+      {
+        "country_code": "IE",
+        "country": "Ireland",
+        "family": "Operations",
+        "open": 301,
+        "previous_open": 263,
+        "change_open": 38
+      },
+      {
+        "country_code": "IE",
+        "country": "Ireland",
+        "family": "Product",
+        "open": 256,
+        "previous_open": 265,
+        "change_open": -9
+      },
+      {
+        "country_code": "IE",
+        "country": "Ireland",
+        "family": "Customer support",
+        "open": 213,
+        "previous_open": 196,
+        "change_open": 17
+      },
+      {
+        "country_code": "IE",
+        "country": "Ireland",
+        "family": "HR and admin",
+        "open": 198,
+        "previous_open": 180,
+        "change_open": 18
+      },
+      {
+        "country_code": "IE",
+        "country": "Ireland",
+        "family": "Finance and legal",
+        "open": 187,
+        "previous_open": 200,
+        "change_open": -13
+      },
+      {
+        "country_code": "IE",
+        "country": "Ireland",
+        "family": "Design",
+        "open": 101,
+        "previous_open": 98,
+        "change_open": 3
+      },
+      {
+        "country_code": "IE",
+        "country": "Ireland",
+        "family": "Data",
+        "open": 77,
+        "previous_open": 73,
+        "change_open": 4
+      },
+      {
+        "country_code": "IE",
+        "country": "Ireland",
+        "family": "Research",
+        "open": 62,
+        "previous_open": 44,
+        "change_open": 18
+      },
+      {
+        "country_code": "IT",
+        "country": "Italy",
+        "family": "Engineering",
+        "open": 908,
+        "previous_open": 902,
+        "change_open": 6
+      },
+      {
+        "country_code": "IT",
+        "country": "Italy",
+        "family": "Sales",
+        "open": 463,
+        "previous_open": 405,
+        "change_open": 58
+      },
+      {
+        "country_code": "IT",
+        "country": "Italy",
+        "family": "Marketing",
+        "open": 336,
+        "previous_open": 319,
+        "change_open": 17
+      },
+      {
+        "country_code": "IT",
+        "country": "Italy",
+        "family": "Operations",
+        "open": 286,
+        "previous_open": 253,
+        "change_open": 33
+      },
+      {
+        "country_code": "IT",
+        "country": "Italy",
+        "family": "Product",
+        "open": 233,
+        "previous_open": 244,
+        "change_open": -11
+      },
+      {
+        "country_code": "IT",
+        "country": "Italy",
+        "family": "Customer support",
+        "open": 228,
+        "previous_open": 203,
+        "change_open": 25
+      },
+      {
+        "country_code": "IT",
+        "country": "Italy",
+        "family": "HR and admin",
+        "open": 205,
+        "previous_open": 181,
+        "change_open": 24
+      },
+      {
+        "country_code": "IT",
+        "country": "Italy",
+        "family": "Finance and legal",
+        "open": 188,
+        "previous_open": 198,
+        "change_open": -10
+      },
+      {
+        "country_code": "IT",
+        "country": "Italy",
+        "family": "Design",
+        "open": 105,
+        "previous_open": 99,
+        "change_open": 6
+      },
+      {
+        "country_code": "IT",
+        "country": "Italy",
+        "family": "Data",
+        "open": 73,
+        "previous_open": 71,
+        "change_open": 2
+      },
+      {
+        "country_code": "IT",
+        "country": "Italy",
+        "family": "Research",
+        "open": 63,
+        "previous_open": 45,
+        "change_open": 18
+      },
+      {
+        "country_code": "KE",
+        "country": "Kenya",
+        "family": "Engineering",
+        "open": 563,
+        "previous_open": 558,
+        "change_open": 5
+      },
+      {
+        "country_code": "KE",
+        "country": "Kenya",
+        "family": "Sales",
+        "open": 252,
+        "previous_open": 222,
+        "change_open": 30
+      },
+      {
+        "country_code": "KE",
+        "country": "Kenya",
+        "family": "Operations",
+        "open": 206,
+        "previous_open": 176,
+        "change_open": 30
+      },
+      {
+        "country_code": "KE",
+        "country": "Kenya",
+        "family": "Marketing",
+        "open": 204,
+        "previous_open": 196,
+        "change_open": 8
+      },
+      {
+        "country_code": "KE",
+        "country": "Kenya",
+        "family": "HR and admin",
+        "open": 151,
+        "previous_open": 138,
+        "change_open": 13
+      },
+      {
+        "country_code": "KE",
+        "country": "Kenya",
+        "family": "Product",
+        "open": 148,
+        "previous_open": 144,
+        "change_open": 4
+      },
+      {
+        "country_code": "KE",
+        "country": "Kenya",
+        "family": "Finance and legal",
+        "open": 127,
+        "previous_open": 126,
+        "change_open": 1
+      },
+      {
+        "country_code": "KE",
+        "country": "Kenya",
+        "family": "Customer support",
+        "open": 123,
+        "previous_open": 104,
+        "change_open": 19
+      },
+      {
+        "country_code": "KE",
+        "country": "Kenya",
+        "family": "Design",
+        "open": 59,
+        "previous_open": 54,
+        "change_open": 5
+      },
+      {
+        "country_code": "KE",
+        "country": "Kenya",
+        "family": "Data",
+        "open": 47,
+        "previous_open": 44,
+        "change_open": 3
+      },
+      {
+        "country_code": "KE",
+        "country": "Kenya",
+        "family": "Research",
+        "open": 43,
+        "previous_open": 26,
+        "change_open": 17
+      },
+      {
+        "country_code": "LB",
+        "country": "Lebanon",
+        "family": "Engineering",
+        "open": 558,
+        "previous_open": 555,
+        "change_open": 3
+      },
+      {
+        "country_code": "LB",
+        "country": "Lebanon",
+        "family": "Sales",
+        "open": 262,
+        "previous_open": 227,
+        "change_open": 35
+      },
+      {
+        "country_code": "LB",
+        "country": "Lebanon",
+        "family": "Marketing",
+        "open": 199,
+        "previous_open": 193,
+        "change_open": 6
+      },
+      {
+        "country_code": "LB",
+        "country": "Lebanon",
+        "family": "Operations",
+        "open": 195,
+        "previous_open": 164,
+        "change_open": 31
+      },
+      {
+        "country_code": "LB",
+        "country": "Lebanon",
+        "family": "HR and admin",
+        "open": 147,
+        "previous_open": 137,
+        "change_open": 10
+      },
+      {
+        "country_code": "LB",
+        "country": "Lebanon",
+        "family": "Product",
+        "open": 143,
+        "previous_open": 138,
+        "change_open": 5
+      },
+      {
+        "country_code": "LB",
+        "country": "Lebanon",
+        "family": "Customer support",
+        "open": 128,
+        "previous_open": 110,
+        "change_open": 18
+      },
+      {
+        "country_code": "LB",
+        "country": "Lebanon",
+        "family": "Finance and legal",
+        "open": 120,
+        "previous_open": 119,
+        "change_open": 1
+      },
+      {
+        "country_code": "LB",
+        "country": "Lebanon",
+        "family": "Design",
+        "open": 58,
+        "previous_open": 53,
+        "change_open": 5
+      },
+      {
+        "country_code": "LB",
+        "country": "Lebanon",
+        "family": "Data",
+        "open": 46,
+        "previous_open": 43,
+        "change_open": 3
+      },
+      {
+        "country_code": "LB",
+        "country": "Lebanon",
+        "family": "Research",
+        "open": 42,
+        "previous_open": 26,
+        "change_open": 16
+      },
+      {
+        "country_code": "MY",
+        "country": "Malaysia",
+        "family": "Engineering",
+        "open": 469,
+        "previous_open": 478,
+        "change_open": -9
+      },
+      {
+        "country_code": "MY",
+        "country": "Malaysia",
+        "family": "Sales",
+        "open": 221,
+        "previous_open": 182,
+        "change_open": 39
+      },
+      {
+        "country_code": "MY",
+        "country": "Malaysia",
+        "family": "Operations",
+        "open": 202,
+        "previous_open": 168,
+        "change_open": 34
+      },
+      {
+        "country_code": "MY",
+        "country": "Malaysia",
+        "family": "Marketing",
+        "open": 186,
+        "previous_open": 183,
+        "change_open": 3
+      },
+      {
+        "country_code": "MY",
+        "country": "Malaysia",
+        "family": "HR and admin",
+        "open": 170,
+        "previous_open": 160,
+        "change_open": 10
+      },
+      {
+        "country_code": "MY",
+        "country": "Malaysia",
+        "family": "Customer support",
+        "open": 128,
+        "previous_open": 98,
+        "change_open": 30
+      },
+      {
+        "country_code": "MY",
+        "country": "Malaysia",
+        "family": "Product",
+        "open": 126,
+        "previous_open": 122,
+        "change_open": 4
+      },
+      {
+        "country_code": "MY",
+        "country": "Malaysia",
+        "family": "Finance and legal",
+        "open": 121,
+        "previous_open": 115,
+        "change_open": 6
+      },
+      {
+        "country_code": "MY",
+        "country": "Malaysia",
+        "family": "Design",
+        "open": 63,
+        "previous_open": 67,
+        "change_open": -4
+      },
+      {
+        "country_code": "MY",
+        "country": "Malaysia",
+        "family": "Data",
+        "open": 53,
+        "previous_open": 42,
+        "change_open": 11
+      },
+      {
+        "country_code": "MY",
+        "country": "Malaysia",
+        "family": "Research",
+        "open": 38,
+        "previous_open": 26,
+        "change_open": 12
+      },
+      {
+        "country_code": "MX",
+        "country": "Mexico",
+        "family": "Engineering",
+        "open": 1165,
+        "previous_open": 1102,
+        "change_open": 63
+      },
+      {
+        "country_code": "MX",
+        "country": "Mexico",
+        "family": "Sales",
+        "open": 506,
+        "previous_open": 466,
+        "change_open": 40
+      },
+      {
+        "country_code": "MX",
+        "country": "Mexico",
+        "family": "Operations",
+        "open": 443,
+        "previous_open": 398,
+        "change_open": 45
+      },
+      {
+        "country_code": "MX",
+        "country": "Mexico",
+        "family": "Marketing",
+        "open": 402,
+        "previous_open": 406,
+        "change_open": -4
+      },
+      {
+        "country_code": "MX",
+        "country": "Mexico",
+        "family": "HR and admin",
+        "open": 269,
+        "previous_open": 240,
+        "change_open": 29
+      },
+      {
+        "country_code": "MX",
+        "country": "Mexico",
+        "family": "Customer support",
+        "open": 260,
+        "previous_open": 234,
+        "change_open": 26
+      },
+      {
+        "country_code": "MX",
+        "country": "Mexico",
+        "family": "Finance and legal",
+        "open": 259,
+        "previous_open": 232,
+        "change_open": 27
+      },
+      {
+        "country_code": "MX",
+        "country": "Mexico",
+        "family": "Product",
+        "open": 207,
+        "previous_open": 195,
+        "change_open": 12
+      },
+      {
+        "country_code": "MX",
+        "country": "Mexico",
+        "family": "Design",
+        "open": 115,
+        "previous_open": 99,
+        "change_open": 16
+      },
+      {
+        "country_code": "MX",
+        "country": "Mexico",
+        "family": "Data",
+        "open": 95,
+        "previous_open": 89,
+        "change_open": 6
+      },
+      {
+        "country_code": "MX",
+        "country": "Mexico",
+        "family": "Research",
+        "open": 55,
+        "previous_open": 41,
+        "change_open": 14
+      },
+      {
+        "country_code": "MX",
+        "country": "Mexico",
+        "family": "Video and media",
+        "open": 29,
+        "previous_open": 23,
+        "change_open": 6
+      },
+      {
+        "country_code": "NP",
+        "country": "Nepal",
+        "family": "Engineering",
+        "open": 446,
+        "previous_open": 452,
+        "change_open": -6
+      },
+      {
+        "country_code": "NP",
+        "country": "Nepal",
+        "family": "Sales",
+        "open": 189,
+        "previous_open": 164,
+        "change_open": 25
+      },
+      {
+        "country_code": "NP",
+        "country": "Nepal",
+        "family": "Marketing",
+        "open": 176,
+        "previous_open": 176,
+        "change_open": 0
+      },
+      {
+        "country_code": "NP",
+        "country": "Nepal",
+        "family": "Operations",
+        "open": 176,
+        "previous_open": 145,
+        "change_open": 31
+      },
+      {
+        "country_code": "NP",
+        "country": "Nepal",
+        "family": "HR and admin",
+        "open": 140,
+        "previous_open": 128,
+        "change_open": 12
+      },
+      {
+        "country_code": "NP",
+        "country": "Nepal",
+        "family": "Product",
+        "open": 120,
+        "previous_open": 116,
+        "change_open": 4
+      },
+      {
+        "country_code": "NP",
+        "country": "Nepal",
+        "family": "Customer support",
+        "open": 103,
+        "previous_open": 82,
+        "change_open": 21
+      },
+      {
+        "country_code": "NP",
+        "country": "Nepal",
+        "family": "Finance and legal",
+        "open": 103,
+        "previous_open": 102,
+        "change_open": 1
+      },
+      {
+        "country_code": "NP",
+        "country": "Nepal",
+        "family": "Design",
+        "open": 58,
+        "previous_open": 56,
+        "change_open": 2
+      },
+      {
+        "country_code": "NP",
+        "country": "Nepal",
+        "family": "Data",
+        "open": 48,
+        "previous_open": 41,
+        "change_open": 7
+      },
+      {
+        "country_code": "NP",
+        "country": "Nepal",
+        "family": "Research",
+        "open": 38,
+        "previous_open": 24,
+        "change_open": 14
+      },
+      {
+        "country_code": "NL",
+        "country": "Netherlands",
+        "family": "Engineering",
+        "open": 944,
+        "previous_open": 953,
+        "change_open": -9
+      },
+      {
+        "country_code": "NL",
+        "country": "Netherlands",
+        "family": "Sales",
+        "open": 482,
+        "previous_open": 426,
+        "change_open": 56
+      },
+      {
+        "country_code": "NL",
+        "country": "Netherlands",
+        "family": "Marketing",
+        "open": 347,
+        "previous_open": 341,
+        "change_open": 6
+      },
+      {
+        "country_code": "NL",
+        "country": "Netherlands",
+        "family": "Operations",
+        "open": 303,
+        "previous_open": 266,
+        "change_open": 37
+      },
+      {
+        "country_code": "NL",
+        "country": "Netherlands",
+        "family": "Product",
+        "open": 256,
+        "previous_open": 269,
+        "change_open": -13
+      },
+      {
+        "country_code": "NL",
+        "country": "Netherlands",
+        "family": "Customer support",
+        "open": 230,
+        "previous_open": 211,
+        "change_open": 19
+      },
+      {
+        "country_code": "NL",
+        "country": "Netherlands",
+        "family": "HR and admin",
+        "open": 196,
+        "previous_open": 174,
+        "change_open": 22
+      },
+      {
+        "country_code": "NL",
+        "country": "Netherlands",
+        "family": "Finance and legal",
+        "open": 194,
+        "previous_open": 205,
+        "change_open": -11
+      },
+      {
+        "country_code": "NL",
+        "country": "Netherlands",
+        "family": "Design",
+        "open": 107,
+        "previous_open": 102,
+        "change_open": 5
+      },
+      {
+        "country_code": "NL",
+        "country": "Netherlands",
+        "family": "Data",
+        "open": 77,
+        "previous_open": 77,
+        "change_open": 0
+      },
+      {
+        "country_code": "NL",
+        "country": "Netherlands",
+        "family": "Research",
+        "open": 66,
+        "previous_open": 48,
+        "change_open": 18
+      },
+      {
+        "country_code": "NG",
+        "country": "Nigeria",
+        "family": "Engineering",
+        "open": 556,
+        "previous_open": 554,
+        "change_open": 2
+      },
+      {
+        "country_code": "NG",
+        "country": "Nigeria",
+        "family": "Sales",
+        "open": 254,
+        "previous_open": 223,
+        "change_open": 31
+      },
+      {
+        "country_code": "NG",
+        "country": "Nigeria",
+        "family": "Marketing",
+        "open": 204,
+        "previous_open": 197,
+        "change_open": 7
+      },
+      {
+        "country_code": "NG",
+        "country": "Nigeria",
+        "family": "Operations",
+        "open": 199,
+        "previous_open": 172,
+        "change_open": 27
+      },
+      {
+        "country_code": "NG",
+        "country": "Nigeria",
+        "family": "HR and admin",
+        "open": 148,
+        "previous_open": 136,
+        "change_open": 12
+      },
+      {
+        "country_code": "NG",
+        "country": "Nigeria",
+        "family": "Product",
+        "open": 146,
+        "previous_open": 142,
+        "change_open": 4
+      },
+      {
+        "country_code": "NG",
+        "country": "Nigeria",
+        "family": "Customer support",
+        "open": 123,
+        "previous_open": 106,
+        "change_open": 17
+      },
+      {
+        "country_code": "NG",
+        "country": "Nigeria",
+        "family": "Finance and legal",
+        "open": 123,
+        "previous_open": 124,
+        "change_open": -1
+      },
+      {
+        "country_code": "NG",
+        "country": "Nigeria",
+        "family": "Design",
+        "open": 60,
+        "previous_open": 56,
+        "change_open": 4
+      },
+      {
+        "country_code": "NG",
+        "country": "Nigeria",
+        "family": "Data",
+        "open": 47,
+        "previous_open": 44,
+        "change_open": 3
+      },
+      {
+        "country_code": "NG",
+        "country": "Nigeria",
+        "family": "Research",
+        "open": 45,
+        "previous_open": 29,
+        "change_open": 16
+      },
+      {
+        "country_code": "PK",
+        "country": "Pakistan",
+        "family": "Engineering",
+        "open": 492,
+        "previous_open": 494,
+        "change_open": -2
+      },
+      {
+        "country_code": "PK",
+        "country": "Pakistan",
+        "family": "Sales",
+        "open": 231,
+        "previous_open": 199,
+        "change_open": 32
+      },
+      {
+        "country_code": "PK",
+        "country": "Pakistan",
+        "family": "Marketing",
+        "open": 195,
+        "previous_open": 198,
+        "change_open": -3
+      },
+      {
+        "country_code": "PK",
+        "country": "Pakistan",
+        "family": "Operations",
+        "open": 194,
+        "previous_open": 160,
+        "change_open": 34
+      },
+      {
+        "country_code": "PK",
+        "country": "Pakistan",
+        "family": "HR and admin",
+        "open": 149,
+        "previous_open": 136,
+        "change_open": 13
+      },
+      {
+        "country_code": "PK",
+        "country": "Pakistan",
+        "family": "Product",
+        "open": 125,
+        "previous_open": 122,
+        "change_open": 3
+      },
+      {
+        "country_code": "PK",
+        "country": "Pakistan",
+        "family": "Finance and legal",
+        "open": 122,
+        "previous_open": 120,
+        "change_open": 2
+      },
+      {
+        "country_code": "PK",
+        "country": "Pakistan",
+        "family": "Customer support",
+        "open": 117,
+        "previous_open": 99,
+        "change_open": 18
+      },
+      {
+        "country_code": "PK",
+        "country": "Pakistan",
+        "family": "Design",
+        "open": 59,
+        "previous_open": 58,
+        "change_open": 1
+      },
+      {
+        "country_code": "PK",
+        "country": "Pakistan",
+        "family": "Data",
+        "open": 50,
+        "previous_open": 42,
+        "change_open": 8
+      },
+      {
+        "country_code": "PK",
+        "country": "Pakistan",
+        "family": "Research",
+        "open": 41,
+        "previous_open": 26,
+        "change_open": 15
+      },
+      {
+        "country_code": "PH",
+        "country": "Philippines",
+        "family": "Engineering",
+        "open": 603,
+        "previous_open": 607,
+        "change_open": -4
+      },
+      {
+        "country_code": "PH",
+        "country": "Philippines",
+        "family": "Operations",
+        "open": 474,
+        "previous_open": 428,
+        "change_open": 46
+      },
+      {
+        "country_code": "PH",
+        "country": "Philippines",
+        "family": "Sales",
+        "open": 377,
+        "previous_open": 332,
+        "change_open": 45
+      },
+      {
+        "country_code": "PH",
+        "country": "Philippines",
+        "family": "HR and admin",
+        "open": 376,
+        "previous_open": 365,
+        "change_open": 11
+      },
+      {
+        "country_code": "PH",
+        "country": "Philippines",
+        "family": "Finance and legal",
+        "open": 370,
+        "previous_open": 359,
+        "change_open": 11
+      },
+      {
+        "country_code": "PH",
+        "country": "Philippines",
+        "family": "Marketing",
+        "open": 364,
+        "previous_open": 367,
+        "change_open": -3
+      },
+      {
+        "country_code": "PH",
+        "country": "Philippines",
+        "family": "Customer support",
+        "open": 278,
+        "previous_open": 241,
+        "change_open": 37
+      },
+      {
+        "country_code": "PH",
+        "country": "Philippines",
+        "family": "Product",
+        "open": 157,
+        "previous_open": 152,
+        "change_open": 5
+      },
+      {
+        "country_code": "PH",
+        "country": "Philippines",
+        "family": "Design",
+        "open": 111,
+        "previous_open": 118,
+        "change_open": -7
+      },
+      {
+        "country_code": "PH",
+        "country": "Philippines",
+        "family": "Data",
+        "open": 70,
+        "previous_open": 65,
+        "change_open": 5
+      },
+      {
+        "country_code": "PH",
+        "country": "Philippines",
+        "family": "Video and media",
+        "open": 43,
+        "previous_open": 35,
+        "change_open": 8
+      },
+      {
+        "country_code": "PH",
+        "country": "Philippines",
+        "family": "Research",
+        "open": 40,
+        "previous_open": 29,
+        "change_open": 11
+      },
+      {
+        "country_code": "PT",
+        "country": "Portugal",
+        "family": "Engineering",
+        "open": 992,
+        "previous_open": 988,
+        "change_open": 4
+      },
+      {
+        "country_code": "PT",
+        "country": "Portugal",
+        "family": "Sales",
+        "open": 457,
+        "previous_open": 388,
+        "change_open": 69
+      },
+      {
+        "country_code": "PT",
+        "country": "Portugal",
+        "family": "Marketing",
+        "open": 351,
+        "previous_open": 333,
+        "change_open": 18
+      },
+      {
+        "country_code": "PT",
+        "country": "Portugal",
+        "family": "Customer support",
+        "open": 319,
+        "previous_open": 290,
+        "change_open": 29
+      },
+      {
+        "country_code": "PT",
+        "country": "Portugal",
+        "family": "Operations",
+        "open": 304,
+        "previous_open": 276,
+        "change_open": 28
+      },
+      {
+        "country_code": "PT",
+        "country": "Portugal",
+        "family": "Product",
+        "open": 259,
+        "previous_open": 268,
+        "change_open": -9
+      },
+      {
+        "country_code": "PT",
+        "country": "Portugal",
+        "family": "HR and admin",
+        "open": 207,
+        "previous_open": 185,
+        "change_open": 22
+      },
+      {
+        "country_code": "PT",
+        "country": "Portugal",
+        "family": "Finance and legal",
+        "open": 197,
+        "previous_open": 201,
+        "change_open": -4
+      },
+      {
+        "country_code": "PT",
+        "country": "Portugal",
+        "family": "Design",
+        "open": 108,
+        "previous_open": 106,
+        "change_open": 2
+      },
+      {
+        "country_code": "PT",
+        "country": "Portugal",
+        "family": "Data",
+        "open": 76,
+        "previous_open": 72,
+        "change_open": 4
+      },
+      {
+        "country_code": "PT",
+        "country": "Portugal",
+        "family": "Research",
+        "open": 63,
+        "previous_open": 46,
+        "change_open": 17
+      },
+      {
+        "country_code": "RO",
+        "country": "Romania",
+        "family": "Engineering",
+        "open": 1014,
+        "previous_open": 999,
+        "change_open": 15
+      },
+      {
+        "country_code": "RO",
+        "country": "Romania",
+        "family": "Sales",
+        "open": 436,
+        "previous_open": 372,
+        "change_open": 64
+      },
+      {
+        "country_code": "RO",
+        "country": "Romania",
+        "family": "Marketing",
+        "open": 349,
+        "previous_open": 335,
+        "change_open": 14
+      },
+      {
+        "country_code": "RO",
+        "country": "Romania",
+        "family": "Operations",
+        "open": 326,
+        "previous_open": 295,
+        "change_open": 31
+      },
+      {
+        "country_code": "RO",
+        "country": "Romania",
+        "family": "Product",
+        "open": 237,
+        "previous_open": 248,
+        "change_open": -11
+      },
+      {
+        "country_code": "RO",
+        "country": "Romania",
+        "family": "Customer support",
+        "open": 221,
+        "previous_open": 196,
+        "change_open": 25
+      },
+      {
+        "country_code": "RO",
+        "country": "Romania",
+        "family": "HR and admin",
+        "open": 203,
+        "previous_open": 181,
+        "change_open": 22
+      },
+      {
+        "country_code": "RO",
+        "country": "Romania",
+        "family": "Finance and legal",
+        "open": 190,
+        "previous_open": 198,
+        "change_open": -8
+      },
+      {
+        "country_code": "RO",
+        "country": "Romania",
+        "family": "Design",
+        "open": 105,
+        "previous_open": 103,
+        "change_open": 2
+      },
+      {
+        "country_code": "RO",
+        "country": "Romania",
+        "family": "Data",
+        "open": 84,
+        "previous_open": 80,
+        "change_open": 4
+      },
+      {
+        "country_code": "RO",
+        "country": "Romania",
+        "family": "Research",
+        "open": 67,
+        "previous_open": 50,
+        "change_open": 17
+      },
+      {
+        "country_code": "RO",
+        "country": "Romania",
+        "family": "Video and media",
+        "open": 24,
+        "previous_open": null,
+        "change_open": null
+      },
+      {
+        "country_code": "RS",
+        "country": "Serbia",
+        "family": "Engineering",
+        "open": 818,
+        "previous_open": 809,
+        "change_open": 9
+      },
+      {
+        "country_code": "RS",
+        "country": "Serbia",
+        "family": "Sales",
+        "open": 370,
+        "previous_open": 321,
+        "change_open": 49
+      },
+      {
+        "country_code": "RS",
+        "country": "Serbia",
+        "family": "Marketing",
+        "open": 303,
+        "previous_open": 289,
+        "change_open": 14
+      },
+      {
+        "country_code": "RS",
+        "country": "Serbia",
+        "family": "Operations",
+        "open": 286,
+        "previous_open": 245,
+        "change_open": 41
+      },
+      {
+        "country_code": "RS",
+        "country": "Serbia",
+        "family": "Product",
+        "open": 197,
+        "previous_open": 188,
+        "change_open": 9
+      },
+      {
+        "country_code": "RS",
+        "country": "Serbia",
+        "family": "HR and admin",
+        "open": 183,
+        "previous_open": 167,
+        "change_open": 16
+      },
+      {
+        "country_code": "RS",
+        "country": "Serbia",
+        "family": "Customer support",
+        "open": 161,
+        "previous_open": 141,
+        "change_open": 20
+      },
+      {
+        "country_code": "RS",
+        "country": "Serbia",
+        "family": "Finance and legal",
+        "open": 158,
+        "previous_open": 162,
+        "change_open": -4
+      },
+      {
+        "country_code": "RS",
+        "country": "Serbia",
+        "family": "Design",
+        "open": 90,
+        "previous_open": 84,
+        "change_open": 6
+      },
+      {
+        "country_code": "RS",
+        "country": "Serbia",
+        "family": "Data",
+        "open": 67,
+        "previous_open": 62,
+        "change_open": 5
+      },
+      {
+        "country_code": "RS",
+        "country": "Serbia",
+        "family": "Research",
+        "open": 51,
+        "previous_open": 34,
+        "change_open": 17
+      },
+      {
+        "country_code": "ZA",
+        "country": "South Africa",
+        "family": "Engineering",
+        "open": 599,
+        "previous_open": 595,
+        "change_open": 4
+      },
+      {
+        "country_code": "ZA",
+        "country": "South Africa",
+        "family": "Sales",
+        "open": 427,
+        "previous_open": 365,
+        "change_open": 62
+      },
+      {
+        "country_code": "ZA",
+        "country": "South Africa",
+        "family": "Marketing",
+        "open": 277,
+        "previous_open": 264,
+        "change_open": 13
+      },
+      {
+        "country_code": "ZA",
+        "country": "South Africa",
+        "family": "Operations",
+        "open": 273,
+        "previous_open": 244,
+        "change_open": 29
+      },
+      {
+        "country_code": "ZA",
+        "country": "South Africa",
+        "family": "HR and admin",
+        "open": 212,
+        "previous_open": 204,
+        "change_open": 8
+      },
+      {
+        "country_code": "ZA",
+        "country": "South Africa",
+        "family": "Customer support",
+        "open": 197,
+        "previous_open": 181,
+        "change_open": 16
+      },
+      {
+        "country_code": "ZA",
+        "country": "South Africa",
+        "family": "Finance and legal",
+        "open": 159,
+        "previous_open": 171,
+        "change_open": -12
+      },
+      {
+        "country_code": "ZA",
+        "country": "South Africa",
+        "family": "Product",
+        "open": 157,
+        "previous_open": 153,
+        "change_open": 4
+      },
+      {
+        "country_code": "ZA",
+        "country": "South Africa",
+        "family": "Design",
+        "open": 63,
+        "previous_open": 57,
+        "change_open": 6
+      },
+      {
+        "country_code": "ZA",
+        "country": "South Africa",
+        "family": "Data",
+        "open": 55,
+        "previous_open": 52,
+        "change_open": 3
+      },
+      {
+        "country_code": "ZA",
+        "country": "South Africa",
+        "family": "Research",
+        "open": 43,
+        "previous_open": 27,
+        "change_open": 16
+      },
+      {
+        "country_code": "ES",
+        "country": "Spain",
+        "family": "Engineering",
+        "open": 1130,
+        "previous_open": 1136,
+        "change_open": -6
+      },
+      {
+        "country_code": "ES",
+        "country": "Spain",
+        "family": "Sales",
+        "open": 522,
+        "previous_open": 459,
+        "change_open": 63
+      },
+      {
+        "country_code": "ES",
+        "country": "Spain",
+        "family": "Marketing",
+        "open": 378,
+        "previous_open": 363,
+        "change_open": 15
+      },
+      {
+        "country_code": "ES",
+        "country": "Spain",
+        "family": "Operations",
+        "open": 367,
+        "previous_open": 327,
+        "change_open": 40
+      },
+      {
+        "country_code": "ES",
+        "country": "Spain",
+        "family": "Customer support",
+        "open": 335,
+        "previous_open": 306,
+        "change_open": 29
+      },
+      {
+        "country_code": "ES",
+        "country": "Spain",
+        "family": "Product",
+        "open": 280,
+        "previous_open": 296,
+        "change_open": -16
+      },
+      {
+        "country_code": "ES",
+        "country": "Spain",
+        "family": "Finance and legal",
+        "open": 213,
+        "previous_open": 219,
+        "change_open": -6
+      },
+      {
+        "country_code": "ES",
+        "country": "Spain",
+        "family": "HR and admin",
+        "open": 213,
+        "previous_open": 188,
+        "change_open": 25
+      },
+      {
+        "country_code": "ES",
+        "country": "Spain",
+        "family": "Design",
+        "open": 123,
+        "previous_open": 115,
+        "change_open": 8
+      },
+      {
+        "country_code": "ES",
+        "country": "Spain",
+        "family": "Data",
+        "open": 84,
+        "previous_open": 82,
+        "change_open": 2
+      },
+      {
+        "country_code": "ES",
+        "country": "Spain",
+        "family": "Research",
+        "open": 65,
+        "previous_open": 47,
+        "change_open": 18
+      },
+      {
+        "country_code": "ES",
+        "country": "Spain",
+        "family": "Video and media",
+        "open": 22,
+        "previous_open": null,
+        "change_open": null
+      },
+      {
+        "country_code": "LK",
+        "country": "Sri Lanka",
+        "family": "Engineering",
+        "open": 456,
+        "previous_open": 462,
+        "change_open": -6
+      },
+      {
+        "country_code": "LK",
+        "country": "Sri Lanka",
+        "family": "Sales",
+        "open": 195,
+        "previous_open": 171,
+        "change_open": 24
+      },
+      {
+        "country_code": "LK",
+        "country": "Sri Lanka",
+        "family": "Marketing",
+        "open": 189,
+        "previous_open": 193,
+        "change_open": -4
+      },
+      {
+        "country_code": "LK",
+        "country": "Sri Lanka",
+        "family": "Operations",
+        "open": 184,
+        "previous_open": 151,
+        "change_open": 33
+      },
+      {
+        "country_code": "LK",
+        "country": "Sri Lanka",
+        "family": "HR and admin",
+        "open": 143,
+        "previous_open": 129,
+        "change_open": 14
+      },
+      {
+        "country_code": "LK",
+        "country": "Sri Lanka",
+        "family": "Product",
+        "open": 120,
+        "previous_open": 116,
+        "change_open": 4
+      },
+      {
+        "country_code": "LK",
+        "country": "Sri Lanka",
+        "family": "Finance and legal",
+        "open": 112,
+        "previous_open": 108,
+        "change_open": 4
+      },
+      {
+        "country_code": "LK",
+        "country": "Sri Lanka",
+        "family": "Customer support",
+        "open": 106,
+        "previous_open": 86,
+        "change_open": 20
+      },
+      {
+        "country_code": "LK",
+        "country": "Sri Lanka",
+        "family": "Design",
+        "open": 58,
+        "previous_open": 58,
+        "change_open": 0
+      },
+      {
+        "country_code": "LK",
+        "country": "Sri Lanka",
+        "family": "Data",
+        "open": 49,
+        "previous_open": 42,
+        "change_open": 7
+      },
+      {
+        "country_code": "LK",
+        "country": "Sri Lanka",
+        "family": "Research",
+        "open": 38,
+        "previous_open": 24,
+        "change_open": 14
+      },
+      {
+        "country_code": "TR",
+        "country": "Turkey",
+        "family": "Engineering",
+        "open": 738,
+        "previous_open": 733,
+        "change_open": 5
+      },
+      {
+        "country_code": "TR",
+        "country": "Turkey",
+        "family": "Sales",
+        "open": 347,
+        "previous_open": 302,
+        "change_open": 45
+      },
+      {
+        "country_code": "TR",
+        "country": "Turkey",
+        "family": "Marketing",
+        "open": 262,
+        "previous_open": 252,
+        "change_open": 10
+      },
+      {
+        "country_code": "TR",
+        "country": "Turkey",
+        "family": "Operations",
+        "open": 230,
+        "previous_open": 193,
+        "change_open": 37
+      },
+      {
+        "country_code": "TR",
+        "country": "Turkey",
+        "family": "Product",
+        "open": 199,
+        "previous_open": 189,
+        "change_open": 10
+      },
+      {
+        "country_code": "TR",
+        "country": "Turkey",
+        "family": "HR and admin",
+        "open": 176,
+        "previous_open": 160,
+        "change_open": 16
+      },
+      {
+        "country_code": "TR",
+        "country": "Turkey",
+        "family": "Finance and legal",
+        "open": 156,
+        "previous_open": 161,
+        "change_open": -5
+      },
+      {
+        "country_code": "TR",
+        "country": "Turkey",
+        "family": "Customer support",
+        "open": 153,
+        "previous_open": 132,
+        "change_open": 21
+      },
+      {
+        "country_code": "TR",
+        "country": "Turkey",
+        "family": "Design",
+        "open": 81,
+        "previous_open": 79,
+        "change_open": 2
+      },
+      {
+        "country_code": "TR",
+        "country": "Turkey",
+        "family": "Data",
+        "open": 61,
+        "previous_open": 54,
+        "change_open": 7
+      },
+      {
+        "country_code": "TR",
+        "country": "Turkey",
+        "family": "Research",
+        "open": 56,
+        "previous_open": 39,
+        "change_open": 17
+      },
+      {
+        "country_code": "UA",
+        "country": "Ukraine",
+        "family": "Engineering",
+        "open": 808,
+        "previous_open": 802,
+        "change_open": 6
+      },
+      {
+        "country_code": "UA",
+        "country": "Ukraine",
+        "family": "Sales",
+        "open": 357,
+        "previous_open": 314,
+        "change_open": 43
+      },
+      {
+        "country_code": "UA",
+        "country": "Ukraine",
+        "family": "Marketing",
+        "open": 334,
+        "previous_open": 322,
+        "change_open": 12
+      },
+      {
+        "country_code": "UA",
+        "country": "Ukraine",
+        "family": "Operations",
+        "open": 268,
+        "previous_open": 231,
+        "change_open": 37
+      },
+      {
+        "country_code": "UA",
+        "country": "Ukraine",
+        "family": "Product",
+        "open": 218,
+        "previous_open": 208,
+        "change_open": 10
+      },
+      {
+        "country_code": "UA",
+        "country": "Ukraine",
+        "family": "HR and admin",
+        "open": 192,
+        "previous_open": 171,
+        "change_open": 21
+      },
+      {
+        "country_code": "UA",
+        "country": "Ukraine",
+        "family": "Finance and legal",
+        "open": 178,
+        "previous_open": 184,
+        "change_open": -6
+      },
+      {
+        "country_code": "UA",
+        "country": "Ukraine",
+        "family": "Customer support",
+        "open": 168,
+        "previous_open": 153,
+        "change_open": 15
+      },
+      {
+        "country_code": "UA",
+        "country": "Ukraine",
+        "family": "Design",
+        "open": 100,
+        "previous_open": 94,
+        "change_open": 6
+      },
+      {
+        "country_code": "UA",
+        "country": "Ukraine",
+        "family": "Data",
+        "open": 78,
+        "previous_open": 70,
+        "change_open": 8
+      },
+      {
+        "country_code": "UA",
+        "country": "Ukraine",
+        "family": "Research",
+        "open": 51,
+        "previous_open": 34,
+        "change_open": 17
+      },
+      {
+        "country_code": "AE",
+        "country": "United Arab Emirates",
+        "family": "Engineering",
+        "open": 585,
+        "previous_open": 581,
+        "change_open": 4
+      },
+      {
+        "country_code": "AE",
+        "country": "United Arab Emirates",
+        "family": "Sales",
+        "open": 293,
+        "previous_open": 257,
+        "change_open": 36
+      },
+      {
+        "country_code": "AE",
+        "country": "United Arab Emirates",
+        "family": "Marketing",
+        "open": 212,
+        "previous_open": 203,
+        "change_open": 9
+      },
+      {
+        "country_code": "AE",
+        "country": "United Arab Emirates",
+        "family": "Operations",
+        "open": 210,
+        "previous_open": 177,
+        "change_open": 33
+      },
+      {
+        "country_code": "AE",
+        "country": "United Arab Emirates",
+        "family": "HR and admin",
+        "open": 152,
+        "previous_open": 141,
+        "change_open": 11
+      },
+      {
+        "country_code": "AE",
+        "country": "United Arab Emirates",
+        "family": "Product",
+        "open": 148,
+        "previous_open": 142,
+        "change_open": 6
+      },
+      {
+        "country_code": "AE",
+        "country": "United Arab Emirates",
+        "family": "Customer support",
+        "open": 133,
+        "previous_open": 113,
+        "change_open": 20
+      },
+      {
+        "country_code": "AE",
+        "country": "United Arab Emirates",
+        "family": "Finance and legal",
+        "open": 129,
+        "previous_open": 125,
+        "change_open": 4
+      },
+      {
+        "country_code": "AE",
+        "country": "United Arab Emirates",
+        "family": "Design",
+        "open": 60,
+        "previous_open": 54,
+        "change_open": 6
+      },
+      {
+        "country_code": "AE",
+        "country": "United Arab Emirates",
+        "family": "Data",
+        "open": 50,
+        "previous_open": 47,
+        "change_open": 3
+      },
+      {
+        "country_code": "AE",
+        "country": "United Arab Emirates",
+        "family": "Research",
+        "open": 42,
+        "previous_open": 27,
+        "change_open": 15
+      },
+      {
+        "country_code": "GB",
+        "country": "United Kingdom",
+        "family": "Engineering",
+        "open": 1289,
+        "previous_open": 1286,
+        "change_open": 3
+      },
+      {
+        "country_code": "GB",
+        "country": "United Kingdom",
+        "family": "Sales",
+        "open": 895,
+        "previous_open": 823,
+        "change_open": 72
+      },
+      {
+        "country_code": "GB",
+        "country": "United Kingdom",
+        "family": "Operations",
+        "open": 495,
+        "previous_open": 428,
+        "change_open": 67
+      },
+      {
+        "country_code": "GB",
+        "country": "United Kingdom",
+        "family": "Marketing",
+        "open": 483,
+        "previous_open": 469,
+        "change_open": 14
+      },
+      {
+        "country_code": "GB",
+        "country": "United Kingdom",
+        "family": "Customer support",
+        "open": 347,
+        "previous_open": 331,
+        "change_open": 16
+      },
+      {
+        "country_code": "GB",
+        "country": "United Kingdom",
+        "family": "Product",
+        "open": 306,
+        "previous_open": 300,
+        "change_open": 6
+      },
+      {
+        "country_code": "GB",
+        "country": "United Kingdom",
+        "family": "Finance and legal",
+        "open": 304,
+        "previous_open": 304,
+        "change_open": 0
+      },
+      {
+        "country_code": "GB",
+        "country": "United Kingdom",
+        "family": "HR and admin",
+        "open": 273,
+        "previous_open": 263,
+        "change_open": 10
+      },
+      {
+        "country_code": "GB",
+        "country": "United Kingdom",
+        "family": "Design",
+        "open": 135,
+        "previous_open": 130,
+        "change_open": 5
+      },
+      {
+        "country_code": "GB",
+        "country": "United Kingdom",
+        "family": "Data",
+        "open": 109,
+        "previous_open": 104,
+        "change_open": 5
+      },
+      {
+        "country_code": "GB",
+        "country": "United Kingdom",
+        "family": "Research",
+        "open": 80,
+        "previous_open": 61,
+        "change_open": 19
+      },
+      {
+        "country_code": "GB",
+        "country": "United Kingdom",
+        "family": "Video and media",
+        "open": 22,
+        "previous_open": null,
+        "change_open": null
+      },
+      {
+        "country_code": "VN",
+        "country": "Vietnam",
+        "family": "Engineering",
+        "open": 484,
+        "previous_open": 490,
+        "change_open": -6
+      },
+      {
+        "country_code": "VN",
+        "country": "Vietnam",
+        "family": "Sales",
+        "open": 211,
+        "previous_open": 178,
+        "change_open": 33
+      },
+      {
+        "country_code": "VN",
+        "country": "Vietnam",
+        "family": "Operations",
+        "open": 192,
+        "previous_open": 156,
+        "change_open": 36
+      },
+      {
+        "country_code": "VN",
+        "country": "Vietnam",
+        "family": "Marketing",
+        "open": 184,
+        "previous_open": 180,
+        "change_open": 4
+      },
+      {
+        "country_code": "VN",
+        "country": "Vietnam",
+        "family": "HR and admin",
+        "open": 156,
+        "previous_open": 142,
+        "change_open": 14
+      },
+      {
+        "country_code": "VN",
+        "country": "Vietnam",
+        "family": "Product",
+        "open": 141,
+        "previous_open": 137,
+        "change_open": 4
+      },
+      {
+        "country_code": "VN",
+        "country": "Vietnam",
+        "family": "Finance and legal",
+        "open": 110,
+        "previous_open": 108,
+        "change_open": 2
+      },
+      {
+        "country_code": "VN",
+        "country": "Vietnam",
+        "family": "Customer support",
+        "open": 105,
+        "previous_open": 83,
+        "change_open": 22
+      },
+      {
+        "country_code": "VN",
+        "country": "Vietnam",
+        "family": "Design",
+        "open": 62,
+        "previous_open": 62,
+        "change_open": 0
+      },
+      {
+        "country_code": "VN",
+        "country": "Vietnam",
+        "family": "Data",
+        "open": 51,
+        "previous_open": 42,
+        "change_open": 9
+      },
+      {
+        "country_code": "VN",
+        "country": "Vietnam",
+        "family": "Research",
+        "open": 38,
+        "previous_open": 26,
+        "change_open": 12
+      }
+    ],
+    "professions": [
+      {
+        "profession": "Account Executive",
+        "open": 3190,
+        "share_pct": 4.8,
+        "with_stated_pay": 1341,
+        "previous_open": 2973,
+        "change_open": 217
+      },
+      {
+        "profession": "Marketing Manager",
+        "open": 2952,
+        "share_pct": 4.4,
+        "with_stated_pay": 1180,
+        "previous_open": 2891,
+        "change_open": 61
+      },
+      {
+        "profession": "Operations",
+        "open": 2107,
+        "share_pct": 3.1,
+        "with_stated_pay": 743,
+        "previous_open": 2032,
+        "change_open": 75
+      },
+      {
+        "profession": "Project Manager",
+        "open": 1762,
+        "share_pct": 2.6,
+        "with_stated_pay": 708,
+        "previous_open": 1639,
+        "change_open": 123
+      },
+      {
+        "profession": "Account Manager",
+        "open": 1569,
+        "share_pct": 2.3,
+        "with_stated_pay": 621,
+        "previous_open": 1488,
+        "change_open": 81
+      },
+      {
+        "profession": "Business Analyst",
+        "open": 1506,
+        "share_pct": 2.2,
+        "with_stated_pay": 507,
+        "previous_open": 1396,
+        "change_open": 110
+      },
+      {
+        "profession": "Implementation Consultant",
+        "open": 1456,
+        "share_pct": 2.2,
+        "with_stated_pay": 465,
+        "previous_open": 1425,
+        "change_open": 31
+      },
+      {
+        "profession": "Solutions Engineer",
+        "open": 1303,
+        "share_pct": 1.9,
+        "with_stated_pay": 495,
+        "previous_open": 1261,
+        "change_open": 42
+      },
+      {
+        "profession": "Product Manager",
+        "open": 1217,
+        "share_pct": 1.8,
+        "with_stated_pay": 380,
+        "previous_open": 1227,
+        "change_open": -10
+      },
+      {
+        "profession": "Security Engineer",
+        "open": 1153,
+        "share_pct": 1.7,
+        "with_stated_pay": 496,
+        "previous_open": 1051,
+        "change_open": 102
+      },
+      {
+        "profession": "Engineering Manager",
+        "open": 1092,
+        "share_pct": 1.6,
+        "with_stated_pay": 495,
+        "previous_open": 1090,
+        "change_open": 2
+      },
+      {
+        "profession": "Customer Success Manager",
+        "open": 1050,
+        "share_pct": 1.6,
+        "with_stated_pay": 403,
+        "previous_open": 987,
+        "change_open": 63
+      },
+      {
+        "profession": "BizDev / Partnerships",
+        "open": 1043,
+        "share_pct": 1.6,
+        "with_stated_pay": 363,
+        "previous_open": 969,
+        "change_open": 74
+      },
+      {
+        "profession": "Sales Development Representative",
+        "open": 989,
+        "share_pct": 1.5,
+        "with_stated_pay": 258,
+        "previous_open": 918,
+        "change_open": 71
+      },
+      {
+        "profession": "Backend Developer",
+        "open": 955,
+        "share_pct": 1.4,
+        "with_stated_pay": 274,
+        "previous_open": 993,
+        "change_open": -38
+      },
+      {
+        "profession": "Platform Engineer",
+        "open": 955,
+        "share_pct": 1.4,
+        "with_stated_pay": 375,
+        "previous_open": 908,
+        "change_open": 47
+      },
+      {
+        "profession": "Fullstack Developer",
+        "open": 942,
+        "share_pct": 1.4,
+        "with_stated_pay": 295,
+        "previous_open": 883,
+        "change_open": 59
+      },
+      {
+        "profession": "Sales Manager",
+        "open": 925,
+        "share_pct": 1.4,
+        "with_stated_pay": 364,
+        "previous_open": 840,
+        "change_open": 85
+      },
+      {
+        "profession": "Support Specialist",
+        "open": 885,
+        "share_pct": 1.3,
+        "with_stated_pay": 183,
+        "previous_open": 893,
+        "change_open": -8
+      },
+      {
+        "profession": "Data Analyst",
+        "open": 837,
+        "share_pct": 1.2,
+        "with_stated_pay": 204,
+        "previous_open": 830,
+        "change_open": 7
+      },
+      {
+        "profession": "Data Engineer",
+        "open": 760,
+        "share_pct": 1.1,
+        "with_stated_pay": 234,
+        "previous_open": 762,
+        "change_open": -2
+      },
+      {
+        "profession": "Accountant",
+        "open": 726,
+        "share_pct": 1.1,
+        "with_stated_pay": 189,
+        "previous_open": 702,
+        "change_open": 24
+      },
+      {
+        "profession": "AI/ML Engineer",
+        "open": 709,
+        "share_pct": 1.1,
+        "with_stated_pay": 258,
+        "previous_open": 708,
+        "change_open": 1
+      },
+      {
+        "profession": "Product Designer",
+        "open": 699,
+        "share_pct": 1.0,
+        "with_stated_pay": 207,
+        "previous_open": 690,
+        "change_open": 9
+      },
+      {
+        "profession": "Legal Counsel",
+        "open": 693,
+        "share_pct": 1.0,
+        "with_stated_pay": 300,
+        "previous_open": 622,
+        "change_open": 71
+      },
+      {
+        "profession": "Frontend Developer",
+        "open": 687,
+        "share_pct": 1.0,
+        "with_stated_pay": 206,
+        "previous_open": 707,
+        "change_open": -20
+      },
+      {
+        "profession": "Product Engineer",
+        "open": 621,
+        "share_pct": 0.9,
+        "with_stated_pay": 192,
+        "previous_open": 585,
+        "change_open": 36
+      },
+      {
+        "profession": "Recruiter",
+        "open": 613,
+        "share_pct": 0.9,
+        "with_stated_pay": 175,
+        "previous_open": 609,
+        "change_open": 4
+      },
+      {
+        "profession": "Financial Analyst",
+        "open": 603,
+        "share_pct": 0.9,
+        "with_stated_pay": 231,
+        "previous_open": 605,
+        "change_open": -2
+      },
+      {
+        "profession": "QA Engineer",
+        "open": 597,
+        "share_pct": 0.9,
+        "with_stated_pay": 128,
+        "previous_open": 599,
+        "change_open": -2
+      },
+      {
+        "profession": "Staff Engineer",
+        "open": 582,
+        "share_pct": 0.9,
+        "with_stated_pay": 351,
+        "previous_open": 606,
+        "change_open": -24
+      },
+      {
+        "profession": "Senior Product Manager",
+        "open": 536,
+        "share_pct": 0.8,
+        "with_stated_pay": 278,
+        "previous_open": 552,
+        "change_open": -16
+      },
+      {
+        "profession": "Forward Deployed Engineer",
+        "open": 522,
+        "share_pct": 0.8,
+        "with_stated_pay": 204,
+        "previous_open": 489,
+        "change_open": 33
+      },
+      {
+        "profession": "Research Scientist",
+        "open": 500,
+        "share_pct": 0.7,
+        "with_stated_pay": 207,
+        "previous_open": 478,
+        "change_open": 22
+      },
+      {
+        "profession": "Customer Service Representative",
+        "open": 475,
+        "share_pct": 0.7,
+        "with_stated_pay": 43,
+        "previous_open": 474,
+        "change_open": 1
+      },
+      {
+        "profession": "Translator",
+        "open": 368,
+        "share_pct": 0.5,
+        "with_stated_pay": 2,
+        "previous_open": 372,
+        "change_open": -4
+      },
+      {
+        "profession": "Product Marketing Manager",
+        "open": 355,
+        "share_pct": 0.5,
+        "with_stated_pay": 190,
+        "previous_open": 334,
+        "change_open": 21
+      },
+      {
+        "profession": "Sales Engineer",
+        "open": 353,
+        "share_pct": 0.5,
+        "with_stated_pay": 147,
+        "previous_open": 312,
+        "change_open": 41
+      },
+      {
+        "profession": "People / HR",
+        "open": 346,
+        "share_pct": 0.5,
+        "with_stated_pay": 151,
+        "previous_open": 348,
+        "change_open": -2
+      },
+      {
+        "profession": "Finance / FP&A",
+        "open": 329,
+        "share_pct": 0.5,
+        "with_stated_pay": 154,
+        "previous_open": 345,
+        "change_open": -16
+      },
+      {
+        "profession": "DevOps Engineer",
+        "open": 315,
+        "share_pct": 0.5,
+        "with_stated_pay": 63,
+        "previous_open": 296,
+        "change_open": 19
+      },
+      {
+        "profession": "VP Product",
+        "open": 315,
+        "share_pct": 0.5,
+        "with_stated_pay": 159,
+        "previous_open": 342,
+        "change_open": -27
+      },
+      {
+        "profession": "Administrative Assistant",
+        "open": 312,
+        "share_pct": 0.5,
+        "with_stated_pay": 23,
+        "previous_open": 301,
+        "change_open": 11
+      },
+      {
+        "profession": "Data Scientist",
+        "open": 297,
+        "share_pct": 0.4,
+        "with_stated_pay": 141,
+        "previous_open": 270,
+        "change_open": 27
+      },
+      {
+        "profession": "Risk Analyst",
+        "open": 264,
+        "share_pct": 0.4,
+        "with_stated_pay": 104,
+        "previous_open": 261,
+        "change_open": 3
+      },
+      {
+        "profession": "Training Specialist",
+        "open": 233,
+        "share_pct": 0.3,
+        "with_stated_pay": 72,
+        "previous_open": 224,
+        "change_open": 9
+      },
+      {
+        "profession": "Content Marketer",
+        "open": 228,
+        "share_pct": 0.3,
+        "with_stated_pay": 42,
+        "previous_open": 206,
+        "change_open": 22
+      },
+      {
+        "profession": "Growth Marketer",
+        "open": 205,
+        "share_pct": 0.3,
+        "with_stated_pay": 85,
+        "previous_open": 211,
+        "change_open": -6
+      },
+      {
+        "profession": "SRE",
+        "open": 198,
+        "share_pct": 0.3,
+        "with_stated_pay": 86,
+        "previous_open": 171,
+        "change_open": 27
+      },
+      {
+        "profession": "Principal Engineer",
+        "open": 190,
+        "share_pct": 0.3,
+        "with_stated_pay": 109,
+        "previous_open": 183,
+        "change_open": 7
+      },
+      {
+        "profession": "Technical Writer",
+        "open": 190,
+        "share_pct": 0.3,
+        "with_stated_pay": 44,
+        "previous_open": 182,
+        "change_open": 8
+      },
+      {
+        "profession": "Executive Assistant",
+        "open": 186,
+        "share_pct": 0.3,
+        "with_stated_pay": 31,
+        "previous_open": 197,
+        "change_open": -11
+      },
+      {
+        "profession": "Senior Accountant",
+        "open": 171,
+        "share_pct": 0.3,
+        "with_stated_pay": 86,
+        "previous_open": 167,
+        "change_open": 4
+      },
+      {
+        "profession": "Product Owner",
+        "open": 153,
+        "share_pct": 0.2,
+        "with_stated_pay": 16,
+        "previous_open": 162,
+        "change_open": -9
+      },
+      {
+        "profession": "Video Editor",
+        "open": 152,
+        "share_pct": 0.2,
+        "with_stated_pay": 8,
+        "previous_open": 145,
+        "change_open": 7
+      },
+      {
+        "profession": "Technical Account Manager",
+        "open": 132,
+        "share_pct": 0.2,
+        "with_stated_pay": 57,
+        "previous_open": 130,
+        "change_open": 2
+      },
+      {
+        "profession": "VP Engineering",
+        "open": 120,
+        "share_pct": 0.2,
+        "with_stated_pay": 61,
+        "previous_open": 121,
+        "change_open": -1
+      },
+      {
+        "profession": "Principal Product Manager",
+        "open": 115,
+        "share_pct": 0.2,
+        "with_stated_pay": 79,
+        "previous_open": 122,
+        "change_open": -7
+      },
+      {
+        "profession": "SEO Specialist",
+        "open": 112,
+        "share_pct": 0.2,
+        "with_stated_pay": 11,
+        "previous_open": 114,
+        "change_open": -2
+      },
+      {
+        "profession": "Mobile Developer (Android)",
+        "open": 109,
+        "share_pct": 0.2,
+        "with_stated_pay": 5,
+        "previous_open": 102,
+        "change_open": 7
+      },
+      {
+        "profession": "Mobile Developer (iOS)",
+        "open": 108,
+        "share_pct": 0.2,
+        "with_stated_pay": 9,
+        "previous_open": 105,
+        "change_open": 3
+      },
+      {
+        "profession": "Tax Specialist",
+        "open": 100,
+        "share_pct": 0.1,
+        "with_stated_pay": 46,
+        "previous_open": 79,
+        "change_open": 21
+      },
+      {
+        "profession": "Design Engineer",
+        "open": 99,
+        "share_pct": 0.1,
+        "with_stated_pay": 44,
+        "previous_open": 91,
+        "change_open": 8
+      },
+      {
+        "profession": "Controller",
+        "open": 97,
+        "share_pct": 0.1,
+        "with_stated_pay": 40,
+        "previous_open": 97,
+        "change_open": 0
+      },
+      {
+        "profession": "Network Engineer",
+        "open": 94,
+        "share_pct": 0.1,
+        "with_stated_pay": 33,
+        "previous_open": 80,
+        "change_open": 14
+      },
+      {
+        "profession": "Staff Product Manager",
+        "open": 87,
+        "share_pct": 0.1,
+        "with_stated_pay": 63,
+        "previous_open": 77,
+        "change_open": 10
+      },
+      {
+        "profession": "Brand Manager",
+        "open": 86,
+        "share_pct": 0.1,
+        "with_stated_pay": 29,
+        "previous_open": 89,
+        "change_open": -3
+      },
+      {
+        "profession": "Developer Advocate",
+        "open": 86,
+        "share_pct": 0.1,
+        "with_stated_pay": 38,
+        "previous_open": 90,
+        "change_open": -4
+      },
+      {
+        "profession": "Design Manager",
+        "open": 77,
+        "share_pct": 0.1,
+        "with_stated_pay": 40,
+        "previous_open": 78,
+        "change_open": -1
+      },
+      {
+        "profession": "UI Designer",
+        "open": 75,
+        "share_pct": 0.1,
+        "with_stated_pay": 19,
+        "previous_open": 77,
+        "change_open": -2
+      },
+      {
+        "profession": "Implementation Specialist",
+        "open": 72,
+        "share_pct": 0.1,
+        "with_stated_pay": 20,
+        "previous_open": 70,
+        "change_open": 2
+      },
+      {
+        "profession": "Legal Engineer",
+        "open": 63,
+        "share_pct": 0.1,
+        "with_stated_pay": 16,
+        "previous_open": 66,
+        "change_open": -3
+      },
+      {
+        "profession": "Community Manager",
+        "open": 60,
+        "share_pct": 0.1,
+        "with_stated_pay": 17,
+        "previous_open": 58,
+        "change_open": 2
+      },
+      {
+        "profession": "Payroll Specialist",
+        "open": 57,
+        "share_pct": 0.1,
+        "with_stated_pay": 20,
+        "previous_open": 57,
+        "change_open": 0
+      },
+      {
+        "profession": "Member of Technical Staff",
+        "open": 54,
+        "share_pct": 0.1,
+        "with_stated_pay": 23,
+        "previous_open": 49,
+        "change_open": 5
+      },
+      {
+        "profession": "Founder / CEO",
+        "open": 45,
+        "share_pct": 0.1,
+        "with_stated_pay": 9,
+        "previous_open": 43,
+        "change_open": 2
+      },
+      {
+        "profession": "CTO",
+        "open": 44,
+        "share_pct": 0.1,
+        "with_stated_pay": 15,
+        "previous_open": 42,
+        "change_open": 2
+      },
+      {
+        "profession": "Product Analyst",
+        "open": 43,
+        "share_pct": 0.1,
+        "with_stated_pay": 14,
+        "previous_open": 42,
+        "change_open": 1
+      },
+      {
+        "profession": "Associate Product Manager",
+        "open": 33,
+        "share_pct": 0.0,
+        "with_stated_pay": 22,
+        "previous_open": 34,
+        "change_open": -1
+      },
+      {
+        "profession": "Quantity Surveyor",
+        "open": 30,
+        "share_pct": 0.0,
+        "with_stated_pay": 11,
+        "previous_open": 31,
+        "change_open": -1
+      },
+      {
+        "profession": "Embedded Engineer",
+        "open": 27,
+        "share_pct": 0.0,
+        "with_stated_pay": 9,
+        "previous_open": 33,
+        "change_open": -6
+      },
+      {
+        "profession": "UX Researcher",
+        "open": 26,
+        "share_pct": 0.0,
+        "with_stated_pay": 8,
+        "previous_open": 31,
+        "change_open": -5
+      },
+      {
+        "profession": "Workforce Analyst",
+        "open": 25,
+        "share_pct": 0.0,
+        "with_stated_pay": 11,
+        "previous_open": 24,
+        "change_open": 1
+      }
+    ],
+    "seniority": [
+      {
+        "band": "Junior",
+        "open": 4506,
+        "share_pct": 6.7,
+        "with_stated_pay": 1015,
+        "pay_p25_usd": 56864,
+        "pay_median_usd": 72524,
+        "pay_p75_usd": 95117,
+        "previous_open": 4393,
+        "change_open": 113
+      },
+      {
+        "band": "Mid-level",
+        "open": 15772,
+        "share_pct": 23.5,
+        "with_stated_pay": 4686,
+        "pay_p25_usd": 78288,
+        "pay_median_usd": 108020,
+        "pay_p75_usd": 145000,
+        "previous_open": 14930,
+        "change_open": 842
+      },
+      {
+        "band": "Senior",
+        "open": 15826,
+        "share_pct": 23.6,
+        "with_stated_pay": 6207,
+        "pay_p25_usd": 115000,
+        "pay_median_usd": 150000,
+        "pay_p75_usd": 188062,
+        "previous_open": 15265,
+        "change_open": 561
+      },
+      {
+        "band": "Staff & Principal",
+        "open": 4295,
+        "share_pct": 6.4,
+        "with_stated_pay": 2026,
+        "pay_p25_usd": 150000,
+        "pay_median_usd": 193000,
+        "pay_p75_usd": 230000,
+        "previous_open": 4181,
+        "change_open": 114
+      },
+      {
+        "band": "Management",
+        "open": 5079,
+        "share_pct": 7.6,
+        "with_stated_pay": 2812,
+        "pay_p25_usd": 145000,
+        "pay_median_usd": 185875,
+        "pay_p75_usd": 232850,
+        "previous_open": 5070,
+        "change_open": 9
+      },
+      {
+        "band": "Other",
+        "open": 0,
+        "share_pct": 0.0,
+        "with_stated_pay": 0,
+        "pay_p25_usd": null,
+        "pay_median_usd": null,
+        "pay_p75_usd": null,
+        "previous_open": 0,
+        "change_open": 0
+      },
+      {
+        "band": "Not stated",
+        "open": 21636,
+        "share_pct": 32.2,
+        "with_stated_pay": 5160,
+        "pay_p25_usd": 105000,
+        "pay_median_usd": 157500,
+        "pay_p75_usd": 200000,
+        "previous_open": 22915,
+        "change_open": -1279
+      }
+    ],
+    "pay_by_role": [
+      {
+        "role": "Software engineer",
+        "postings_with_pay": 970,
+        "pay_p25_usd": 128587,
+        "pay_median_usd": 176700,
+        "pay_p75_usd": 210000,
+        "window_days": 90
+      },
+      {
+        "role": "Account executive",
+        "postings_with_pay": 840,
+        "pay_p25_usd": 115000,
+        "pay_median_usd": 150000,
+        "pay_p75_usd": 221911,
+        "window_days": 90
+      },
+      {
+        "role": "Product manager",
+        "postings_with_pay": 736,
+        "pay_p25_usd": 140000,
+        "pay_median_usd": 171500,
+        "pay_p75_usd": 200000,
+        "window_days": 90
+      },
+      {
+        "role": "Marketing manager",
+        "postings_with_pay": 429,
+        "pay_p25_usd": 108000,
+        "pay_median_usd": 135000,
+        "pay_p75_usd": 165000,
+        "window_days": 90
+      },
+      {
+        "role": "Account manager",
+        "postings_with_pay": 411,
+        "pay_p25_usd": 87500,
+        "pay_median_usd": 120000,
+        "pay_p75_usd": 146750,
+        "window_days": 90
+      },
+      {
+        "role": "Security engineer",
+        "postings_with_pay": 303,
+        "pay_p25_usd": 145250,
+        "pay_median_usd": 187200,
+        "pay_p75_usd": 225000,
+        "window_days": 90
+      },
+      {
+        "role": "Platform engineer",
+        "postings_with_pay": 281,
+        "pay_p25_usd": 120000,
+        "pay_median_usd": 177500,
+        "pay_p75_usd": 215000,
+        "window_days": 90
+      },
+      {
+        "role": "Data engineer",
+        "postings_with_pay": 268,
+        "pay_p25_usd": 122208,
+        "pay_median_usd": 160000,
+        "pay_p75_usd": 200000,
+        "window_days": 90
+      },
+      {
+        "role": "Engineering manager",
+        "postings_with_pay": 266,
+        "pay_p25_usd": 155740,
+        "pay_median_usd": 203988,
+        "pay_p75_usd": 237500,
+        "window_days": 90
+      },
+      {
+        "role": "Sales manager",
+        "postings_with_pay": 247,
+        "pay_p25_usd": 100000,
+        "pay_median_usd": 130000,
+        "pay_p75_usd": 169250,
+        "window_days": 90
+      },
+      {
+        "role": "Operations manager",
+        "postings_with_pay": 239,
+        "pay_p25_usd": 113625,
+        "pay_median_usd": 135000,
+        "pay_p75_usd": 165000,
+        "window_days": 90
+      },
+      {
+        "role": "Project manager",
+        "postings_with_pay": 229,
+        "pay_p25_usd": 92300,
+        "pay_median_usd": 120000,
+        "pay_p75_usd": 140000,
+        "window_days": 90
+      },
+      {
+        "role": "Customer success manager",
+        "postings_with_pay": 197,
+        "pay_p25_usd": 82500,
+        "pay_median_usd": 116700,
+        "pay_p75_usd": 147250,
+        "window_days": 90
+      },
+      {
+        "role": "Sales engineer",
+        "postings_with_pay": 130,
+        "pay_p25_usd": 130000,
+        "pay_median_usd": 164500,
+        "pay_p75_usd": 200000,
+        "window_days": 90
+      },
+      {
+        "role": "Solutions engineer",
+        "postings_with_pay": 129,
+        "pay_p25_usd": 136000,
+        "pay_median_usd": 176000,
+        "pay_p75_usd": 214038,
+        "window_days": 90
+      },
+      {
+        "role": "Full stack engineer",
+        "postings_with_pay": 125,
+        "pay_p25_usd": 118000,
+        "pay_median_usd": 172500,
+        "pay_p75_usd": 199500,
+        "window_days": 90
+      },
+      {
+        "role": "Accountant",
+        "postings_with_pay": 120,
+        "pay_p25_usd": 75000,
+        "pay_median_usd": 95625,
+        "pay_p75_usd": 108218,
+        "window_days": 90
+      },
+      {
+        "role": "Product designer",
+        "postings_with_pay": 115,
+        "pay_p25_usd": 139000,
+        "pay_median_usd": 170000,
+        "pay_p75_usd": 199450,
+        "window_days": 90
+      },
+      {
+        "role": "Backend engineer",
+        "postings_with_pay": 114,
+        "pay_p25_usd": 113671,
+        "pay_median_usd": 177500,
+        "pay_p75_usd": 202875,
+        "window_days": 90
+      },
+      {
+        "role": "Cloud engineer",
+        "postings_with_pay": 104,
+        "pay_p25_usd": 121875,
+        "pay_median_usd": 154500,
+        "pay_p75_usd": 195375,
+        "window_days": 90
+      },
+      {
+        "role": "Data scientist",
+        "postings_with_pay": 104,
+        "pay_p25_usd": 137875,
+        "pay_median_usd": 170750,
+        "pay_p75_usd": 200212,
+        "window_days": 90
+      },
+      {
+        "role": "Recruiter",
+        "postings_with_pay": 99,
+        "pay_p25_usd": 86360,
+        "pay_median_usd": 124500,
+        "pay_p75_usd": 149225,
+        "window_days": 90
+      },
+      {
+        "role": "Sales development representative",
+        "postings_with_pay": 83,
+        "pay_p25_usd": 56125,
+        "pay_median_usd": 70000,
+        "pay_p75_usd": 82750,
+        "window_days": 90
+      },
+      {
+        "role": "Machine learning engineer",
+        "postings_with_pay": 72,
+        "pay_p25_usd": 184375,
+        "pay_median_usd": 211562,
+        "pay_p75_usd": 264375,
+        "window_days": 90
+      },
+      {
+        "role": "Site reliability engineer",
+        "postings_with_pay": 70,
+        "pay_p25_usd": 140625,
+        "pay_median_usd": 167650,
+        "pay_p75_usd": 201875,
+        "window_days": 90
+      },
+      {
+        "role": "Business analyst",
+        "postings_with_pay": 63,
+        "pay_p25_usd": 90000,
+        "pay_median_usd": 106800,
+        "pay_p75_usd": 121500,
+        "window_days": 90
+      },
+      {
+        "role": "Operations specialist",
+        "postings_with_pay": 60,
+        "pay_p25_usd": 71875,
+        "pay_median_usd": 86550,
+        "pay_p75_usd": 105000,
+        "window_days": 90
+      },
+      {
+        "role": "Support specialist",
+        "postings_with_pay": 60,
+        "pay_p25_usd": 51125,
+        "pay_median_usd": 65000,
+        "pay_p75_usd": 80256,
+        "window_days": 90
+      },
+      {
+        "role": "Partnerships manager",
+        "postings_with_pay": 59,
+        "pay_p25_usd": 102000,
+        "pay_median_usd": 139200,
+        "pay_p75_usd": 169250,
+        "window_days": 90
+      },
+      {
+        "role": "Data analyst",
+        "postings_with_pay": 55,
+        "pay_p25_usd": 87500,
+        "pay_median_usd": 112500,
+        "pay_p75_usd": 138500,
+        "window_days": 90
+      },
+      {
+        "role": "Operations analyst",
+        "postings_with_pay": 55,
+        "pay_p25_usd": 79000,
+        "pay_median_usd": 90000,
+        "pay_p75_usd": 112075,
+        "window_days": 90
+      },
+      {
+        "role": "Customer support",
+        "postings_with_pay": 54,
+        "pay_p25_usd": 48430,
+        "pay_median_usd": 65000,
+        "pay_p75_usd": 100000,
+        "window_days": 90
+      },
+      {
+        "role": "Devops engineer",
+        "postings_with_pay": 49,
+        "pay_p25_usd": 120000,
+        "pay_median_usd": 150000,
+        "pay_p75_usd": 192500,
+        "window_days": 90
+      },
+      {
+        "role": "Financial analyst",
+        "postings_with_pay": 42,
+        "pay_p25_usd": 76250,
+        "pay_median_usd": 92075,
+        "pay_p75_usd": 119988,
+        "window_days": 90
+      },
+      {
+        "role": "Network engineer",
+        "postings_with_pay": 41,
+        "pay_p25_usd": 97500,
+        "pay_median_usd": 132500,
+        "pay_p75_usd": 175000,
+        "window_days": 90
+      },
+      {
+        "role": "Marketing specialist",
+        "postings_with_pay": 38,
+        "pay_p25_usd": 27518,
+        "pay_median_usd": 67500,
+        "pay_p75_usd": 89375,
+        "window_days": 90
+      },
+      {
+        "role": "Qa engineer",
+        "postings_with_pay": 33,
+        "pay_p25_usd": 82500,
+        "pay_median_usd": 115000,
+        "pay_p75_usd": 140000,
+        "window_days": 90
+      },
+      {
+        "role": "Mobile engineer",
+        "postings_with_pay": 27,
+        "pay_p25_usd": 162926,
+        "pay_median_usd": 202482,
+        "pay_p75_usd": 225000,
+        "window_days": 90
+      },
+      {
+        "role": "Legal counsel",
+        "postings_with_pay": 24,
+        "pay_p25_usd": 140512,
+        "pay_median_usd": 189930,
+        "pay_p75_usd": 208250,
+        "window_days": 90
+      },
+      {
+        "role": "Implementation consultant",
+        "postings_with_pay": 23,
+        "pay_p25_usd": 79625,
+        "pay_median_usd": 102438,
+        "pay_p75_usd": 123454,
+        "window_days": 90
+      },
+      {
+        "role": "Executive assistant",
+        "postings_with_pay": 22,
+        "pay_p25_usd": 70625,
+        "pay_median_usd": 105400,
+        "pay_p75_usd": 121988,
+        "window_days": 90
+      },
+      {
+        "role": "Frontend engineer",
+        "postings_with_pay": 22,
+        "pay_p25_usd": 169475,
+        "pay_median_usd": 188750,
+        "pay_p75_usd": 200000,
+        "window_days": 90
+      },
+      {
+        "role": "Community manager",
+        "postings_with_pay": 21,
+        "pay_p25_usd": 88250,
+        "pay_median_usd": 137500,
+        "pay_p75_usd": 160500,
+        "window_days": 90
+      },
+      {
+        "role": "Social media manager",
+        "postings_with_pay": 20,
+        "pay_p25_usd": 64875,
+        "pay_median_usd": 85000,
+        "pay_p75_usd": 103211,
+        "window_days": 90
+      }
+    ],
+    "pay_by_role_seniority": [
+      {
+        "role": "Account executive",
+        "band": "Junior",
+        "postings_with_pay": 42,
+        "pay_p25_usd": 60000,
+        "pay_median_usd": 75000,
+        "pay_p75_usd": 110000,
+        "window_days": 90
+      },
+      {
+        "role": "Account executive",
+        "band": "Mid-level",
+        "postings_with_pay": 395,
+        "pay_p25_usd": 102550,
+        "pay_median_usd": 137700,
+        "pay_p75_usd": 189375,
+        "window_days": 90
+      },
+      {
+        "role": "Account executive",
+        "band": "Senior",
+        "postings_with_pay": 328,
+        "pay_p25_usd": 138475,
+        "pay_median_usd": 172500,
+        "pay_p75_usd": 280625,
+        "window_days": 90
+      },
+      {
+        "role": "Account manager",
+        "band": "Mid-level",
+        "postings_with_pay": 189,
+        "pay_p25_usd": 75025,
+        "pay_median_usd": 100000,
+        "pay_p75_usd": 130000,
+        "window_days": 90
+      },
+      {
+        "role": "Account manager",
+        "band": "Senior",
+        "postings_with_pay": 129,
+        "pay_p25_usd": 104802,
+        "pay_median_usd": 137500,
+        "pay_p75_usd": 165000,
+        "window_days": 90
+      },
+      {
+        "role": "Account manager",
+        "band": "Management",
+        "postings_with_pay": 45,
+        "pay_p25_usd": 115000,
+        "pay_median_usd": 132500,
+        "pay_p75_usd": 155661,
+        "window_days": 90
+      },
+      {
+        "role": "Accountant",
+        "band": "Senior",
+        "postings_with_pay": 80,
+        "pay_p25_usd": 84375,
+        "pay_median_usd": 100818,
+        "pay_p75_usd": 111010,
+        "window_days": 90
+      },
+      {
+        "role": "Backend engineer",
+        "band": "Senior",
+        "postings_with_pay": 57,
+        "pay_p25_usd": 100000,
+        "pay_median_usd": 160500,
+        "pay_p75_usd": 195000,
+        "window_days": 90
+      },
+      {
+        "role": "Backend engineer",
+        "band": "Staff & Principal",
+        "postings_with_pay": 29,
+        "pay_p25_usd": 185500,
+        "pay_median_usd": 220000,
+        "pay_p75_usd": 260000,
+        "window_days": 90
+      },
+      {
+        "role": "Business analyst",
+        "band": "Senior",
+        "postings_with_pay": 30,
+        "pay_p25_usd": 102525,
+        "pay_median_usd": 115250,
+        "pay_p75_usd": 121625,
+        "window_days": 90
+      },
+      {
+        "role": "Cloud engineer",
+        "band": "Senior",
+        "postings_with_pay": 63,
+        "pay_p25_usd": 128000,
+        "pay_median_usd": 154000,
+        "pay_p75_usd": 190650,
+        "window_days": 90
+      },
+      {
+        "role": "Customer success manager",
+        "band": "Mid-level",
+        "postings_with_pay": 89,
+        "pay_p25_usd": 73000,
+        "pay_median_usd": 85500,
+        "pay_p75_usd": 120000,
+        "window_days": 90
+      },
+      {
+        "role": "Customer success manager",
+        "band": "Senior",
+        "postings_with_pay": 78,
+        "pay_p25_usd": 115359,
+        "pay_median_usd": 132750,
+        "pay_p75_usd": 157000,
+        "window_days": 90
+      },
+      {
+        "role": "Customer support",
+        "band": "Mid-level",
+        "postings_with_pay": 20,
+        "pay_p25_usd": 56539,
+        "pay_median_usd": 75500,
+        "pay_p75_usd": 101250,
+        "window_days": 90
+      },
+      {
+        "role": "Data analyst",
+        "band": "Senior",
+        "postings_with_pay": 21,
+        "pay_p25_usd": 107350,
+        "pay_median_usd": 125864,
+        "pay_p75_usd": 150000,
+        "window_days": 90
+      },
+      {
+        "role": "Data engineer",
+        "band": "Mid-level",
+        "postings_with_pay": 42,
+        "pay_p25_usd": 115000,
+        "pay_median_usd": 136000,
+        "pay_p75_usd": 161078,
+        "window_days": 90
+      },
+      {
+        "role": "Data engineer",
+        "band": "Senior",
+        "postings_with_pay": 132,
+        "pay_p25_usd": 127375,
+        "pay_median_usd": 159660,
+        "pay_p75_usd": 192500,
+        "window_days": 90
+      },
+      {
+        "role": "Data engineer",
+        "band": "Staff & Principal",
+        "postings_with_pay": 45,
+        "pay_p25_usd": 155000,
+        "pay_median_usd": 200000,
+        "pay_p75_usd": 243167,
+        "window_days": 90
+      },
+      {
+        "role": "Data engineer",
+        "band": "Management",
+        "postings_with_pay": 20,
+        "pay_p25_usd": 145000,
+        "pay_median_usd": 204943,
+        "pay_p75_usd": 238469,
+        "window_days": 90
+      },
+      {
+        "role": "Data scientist",
+        "band": "Mid-level",
+        "postings_with_pay": 20,
+        "pay_p25_usd": 122994,
+        "pay_median_usd": 138250,
+        "pay_p75_usd": 180750,
+        "window_days": 90
+      },
+      {
+        "role": "Data scientist",
+        "band": "Senior",
+        "postings_with_pay": 47,
+        "pay_p25_usd": 141463,
+        "pay_median_usd": 169050,
+        "pay_p75_usd": 188550,
+        "window_days": 90
+      },
+      {
+        "role": "Data scientist",
+        "band": "Staff & Principal",
+        "postings_with_pay": 27,
+        "pay_p25_usd": 200425,
+        "pay_median_usd": 216000,
+        "pay_p75_usd": 236750,
+        "window_days": 90
+      },
+      {
+        "role": "Devops engineer",
+        "band": "Senior",
+        "postings_with_pay": 24,
+        "pay_p25_usd": 115900,
+        "pay_median_usd": 147500,
+        "pay_p75_usd": 173125,
+        "window_days": 90
+      },
+      {
+        "role": "Engineering manager",
+        "band": "Senior",
+        "postings_with_pay": 73,
+        "pay_p25_usd": 154172,
+        "pay_median_usd": 214000,
+        "pay_p75_usd": 250000,
+        "window_days": 90
+      },
+      {
+        "role": "Engineering manager",
+        "band": "Management",
+        "postings_with_pay": 159,
+        "pay_p25_usd": 159750,
+        "pay_median_usd": 195000,
+        "pay_p75_usd": 231250,
+        "window_days": 90
+      },
+      {
+        "role": "Financial analyst",
+        "band": "Senior",
+        "postings_with_pay": 20,
+        "pay_p25_usd": 84875,
+        "pay_median_usd": 111700,
+        "pay_p75_usd": 125700,
+        "window_days": 90
+      },
+      {
+        "role": "Full stack engineer",
+        "band": "Mid-level",
+        "postings_with_pay": 21,
+        "pay_p25_usd": 99057,
+        "pay_median_usd": 135000,
+        "pay_p75_usd": 173550,
+        "window_days": 90
+      },
+      {
+        "role": "Full stack engineer",
+        "band": "Senior",
+        "postings_with_pay": 69,
+        "pay_p25_usd": 125000,
+        "pay_median_usd": 170000,
+        "pay_p75_usd": 195000,
+        "window_days": 90
+      },
+      {
+        "role": "Machine learning engineer",
+        "band": "Senior",
+        "postings_with_pay": 28,
+        "pay_p25_usd": 191125,
+        "pay_median_usd": 200000,
+        "pay_p75_usd": 225630,
+        "window_days": 90
+      },
+      {
+        "role": "Machine learning engineer",
+        "band": "Staff & Principal",
+        "postings_with_pay": 32,
+        "pay_p25_usd": 233750,
+        "pay_median_usd": 273150,
+        "pay_p75_usd": 289530,
+        "window_days": 90
+      },
+      {
+        "role": "Marketing manager",
+        "band": "Mid-level",
+        "postings_with_pay": 161,
+        "pay_p25_usd": 92500,
+        "pay_median_usd": 115600,
+        "pay_p75_usd": 138000,
+        "window_days": 90
+      },
+      {
+        "role": "Marketing manager",
+        "band": "Senior",
+        "postings_with_pay": 224,
+        "pay_p25_usd": 125000,
+        "pay_median_usd": 150000,
+        "pay_p75_usd": 172500,
+        "window_days": 90
+      },
+      {
+        "role": "Marketing specialist",
+        "band": "Mid-level",
+        "postings_with_pay": 23,
+        "pay_p25_usd": 26519,
+        "pay_median_usd": 33750,
+        "pay_p75_usd": 83750,
+        "window_days": 90
+      },
+      {
+        "role": "Network engineer",
+        "band": "Senior",
+        "postings_with_pay": 27,
+        "pay_p25_usd": 89668,
+        "pay_median_usd": 132500,
+        "pay_p75_usd": 168750,
+        "window_days": 90
+      },
+      {
+        "role": "Operations analyst",
+        "band": "Mid-level",
+        "postings_with_pay": 21,
+        "pay_p25_usd": 79000,
+        "pay_median_usd": 85000,
+        "pay_p75_usd": 99057,
+        "window_days": 90
+      },
+      {
+        "role": "Operations analyst",
+        "band": "Senior",
+        "postings_with_pay": 20,
+        "pay_p25_usd": 89688,
+        "pay_median_usd": 103750,
+        "pay_p75_usd": 126875,
+        "window_days": 90
+      },
+      {
+        "role": "Operations manager",
+        "band": "Mid-level",
+        "postings_with_pay": 53,
+        "pay_p25_usd": 100000,
+        "pay_median_usd": 124000,
+        "pay_p75_usd": 142500,
+        "window_days": 90
+      },
+      {
+        "role": "Operations manager",
+        "band": "Senior",
+        "postings_with_pay": 82,
+        "pay_p25_usd": 130500,
+        "pay_median_usd": 152875,
+        "pay_p75_usd": 174375,
+        "window_days": 90
+      },
+      {
+        "role": "Operations manager",
+        "band": "Management",
+        "postings_with_pay": 80,
+        "pay_p25_usd": 102420,
+        "pay_median_usd": 128450,
+        "pay_p75_usd": 157500,
+        "window_days": 90
+      },
+      {
+        "role": "Operations specialist",
+        "band": "Mid-level",
+        "postings_with_pay": 38,
+        "pay_p25_usd": 70000,
+        "pay_median_usd": 80688,
+        "pay_p75_usd": 100061,
+        "window_days": 90
+      },
+      {
+        "role": "Partnerships manager",
+        "band": "Senior",
+        "postings_with_pay": 29,
+        "pay_p25_usd": 137800,
+        "pay_median_usd": 162500,
+        "pay_p75_usd": 200725,
+        "window_days": 90
+      },
+      {
+        "role": "Platform engineer",
+        "band": "Mid-level",
+        "postings_with_pay": 37,
+        "pay_p25_usd": 76316,
+        "pay_median_usd": 119690,
+        "pay_p75_usd": 160000,
+        "window_days": 90
+      },
+      {
+        "role": "Platform engineer",
+        "band": "Senior",
+        "postings_with_pay": 132,
+        "pay_p25_usd": 124036,
+        "pay_median_usd": 171850,
+        "pay_p75_usd": 197400,
+        "window_days": 90
+      },
+      {
+        "role": "Platform engineer",
+        "band": "Staff & Principal",
+        "postings_with_pay": 67,
+        "pay_p25_usd": 186035,
+        "pay_median_usd": 223925,
+        "pay_p75_usd": 259725,
+        "window_days": 90
+      },
+      {
+        "role": "Product designer",
+        "band": "Senior",
+        "postings_with_pay": 56,
+        "pay_p25_usd": 143750,
+        "pay_median_usd": 165000,
+        "pay_p75_usd": 194046,
+        "window_days": 90
+      },
+      {
+        "role": "Product designer",
+        "band": "Staff & Principal",
+        "postings_with_pay": 37,
+        "pay_p25_usd": 172106,
+        "pay_median_usd": 198000,
+        "pay_p75_usd": 215000,
+        "window_days": 90
+      },
+      {
+        "role": "Product manager",
+        "band": "Mid-level",
+        "postings_with_pay": 171,
+        "pay_p25_usd": 120000,
+        "pay_median_usd": 140000,
+        "pay_p75_usd": 175000,
+        "window_days": 90
+      },
+      {
+        "role": "Product manager",
+        "band": "Senior",
+        "postings_with_pay": 336,
+        "pay_p25_usd": 150000,
+        "pay_median_usd": 170000,
+        "pay_p75_usd": 193491,
+        "window_days": 90
+      },
+      {
+        "role": "Product manager",
+        "band": "Staff & Principal",
+        "postings_with_pay": 159,
+        "pay_p25_usd": 181870,
+        "pay_median_usd": 210000,
+        "pay_p75_usd": 234300,
+        "window_days": 90
+      },
+      {
+        "role": "Product manager",
+        "band": "Management",
+        "postings_with_pay": 24,
+        "pay_p25_usd": 155625,
+        "pay_median_usd": 177375,
+        "pay_p75_usd": 190154,
+        "window_days": 90
+      },
+      {
+        "role": "Project manager",
+        "band": "Mid-level",
+        "postings_with_pay": 92,
+        "pay_p25_usd": 84315,
+        "pay_median_usd": 105000,
+        "pay_p75_usd": 135000,
+        "window_days": 90
+      },
+      {
+        "role": "Project manager",
+        "band": "Senior",
+        "postings_with_pay": 92,
+        "pay_p25_usd": 109538,
+        "pay_median_usd": 130000,
+        "pay_p75_usd": 143125,
+        "window_days": 90
+      },
+      {
+        "role": "Qa engineer",
+        "band": "Senior",
+        "postings_with_pay": 27,
+        "pay_p25_usd": 79909,
+        "pay_median_usd": 113289,
+        "pay_p75_usd": 131375,
+        "window_days": 90
+      },
+      {
+        "role": "Recruiter",
+        "band": "Mid-level",
+        "postings_with_pay": 32,
+        "pay_p25_usd": 74750,
+        "pay_median_usd": 91250,
+        "pay_p75_usd": 119062,
+        "window_days": 90
+      },
+      {
+        "role": "Recruiter",
+        "band": "Senior",
+        "postings_with_pay": 43,
+        "pay_p25_usd": 115000,
+        "pay_median_usd": 140600,
+        "pay_p75_usd": 153750,
+        "window_days": 90
+      },
+      {
+        "role": "Sales development representative",
+        "band": "Junior",
+        "postings_with_pay": 51,
+        "pay_p25_usd": 55125,
+        "pay_median_usd": 67500,
+        "pay_p75_usd": 76500,
+        "window_days": 90
+      },
+      {
+        "role": "Sales development representative",
+        "band": "Mid-level",
+        "postings_with_pay": 23,
+        "pay_p25_usd": 52215,
+        "pay_median_usd": 65000,
+        "pay_p75_usd": 97750,
+        "window_days": 90
+      },
+      {
+        "role": "Sales engineer",
+        "band": "Mid-level",
+        "postings_with_pay": 46,
+        "pay_p25_usd": 120048,
+        "pay_median_usd": 131250,
+        "pay_p75_usd": 164375,
+        "window_days": 90
+      },
+      {
+        "role": "Sales engineer",
+        "band": "Senior",
+        "postings_with_pay": 48,
+        "pay_p25_usd": 153000,
+        "pay_median_usd": 180875,
+        "pay_p75_usd": 210000,
+        "window_days": 90
+      },
+      {
+        "role": "Sales manager",
+        "band": "Mid-level",
+        "postings_with_pay": 101,
+        "pay_p25_usd": 82500,
+        "pay_median_usd": 110000,
+        "pay_p75_usd": 142500,
+        "window_days": 90
+      },
+      {
+        "role": "Sales manager",
+        "band": "Senior",
+        "postings_with_pay": 70,
+        "pay_p25_usd": 121748,
+        "pay_median_usd": 148750,
+        "pay_p75_usd": 185000,
+        "window_days": 90
+      },
+      {
+        "role": "Sales manager",
+        "band": "Management",
+        "postings_with_pay": 57,
+        "pay_p25_usd": 120000,
+        "pay_median_usd": 145000,
+        "pay_p75_usd": 170000,
+        "window_days": 90
+      },
+      {
+        "role": "Security engineer",
+        "band": "Mid-level",
+        "postings_with_pay": 45,
+        "pay_p25_usd": 125462,
+        "pay_median_usd": 161438,
+        "pay_p75_usd": 190000,
+        "window_days": 90
+      },
+      {
+        "role": "Security engineer",
+        "band": "Senior",
+        "postings_with_pay": 168,
+        "pay_p25_usd": 138051,
+        "pay_median_usd": 175000,
+        "pay_p75_usd": 212625,
+        "window_days": 90
+      },
+      {
+        "role": "Security engineer",
+        "band": "Staff & Principal",
+        "postings_with_pay": 66,
+        "pay_p25_usd": 192375,
+        "pay_median_usd": 225000,
+        "pay_p75_usd": 238472,
+        "window_days": 90
+      },
+      {
+        "role": "Site reliability engineer",
+        "band": "Senior",
+        "postings_with_pay": 32,
+        "pay_p25_usd": 141875,
+        "pay_median_usd": 159538,
+        "pay_p75_usd": 178662,
+        "window_days": 90
+      },
+      {
+        "role": "Software engineer",
+        "band": "Junior",
+        "postings_with_pay": 43,
+        "pay_p25_usd": 97500,
+        "pay_median_usd": 125000,
+        "pay_p75_usd": 165243,
+        "window_days": 90
+      },
+      {
+        "role": "Software engineer",
+        "band": "Mid-level",
+        "postings_with_pay": 105,
+        "pay_p25_usd": 108250,
+        "pay_median_usd": 140000,
+        "pay_p75_usd": 175000,
+        "window_days": 90
+      },
+      {
+        "role": "Software engineer",
+        "band": "Senior",
+        "postings_with_pay": 447,
+        "pay_p25_usd": 127430,
+        "pay_median_usd": 172500,
+        "pay_p75_usd": 200000,
+        "window_days": 90
+      },
+      {
+        "role": "Software engineer",
+        "band": "Staff & Principal",
+        "postings_with_pay": 276,
+        "pay_p25_usd": 162177,
+        "pay_median_usd": 210000,
+        "pay_p75_usd": 244812,
+        "window_days": 90
+      },
+      {
+        "role": "Software engineer",
+        "band": "Management",
+        "postings_with_pay": 38,
+        "pay_p25_usd": 160625,
+        "pay_median_usd": 191000,
+        "pay_p75_usd": 232050,
+        "window_days": 90
+      },
+      {
+        "role": "Solutions engineer",
+        "band": "Mid-level",
+        "postings_with_pay": 34,
+        "pay_p25_usd": 122750,
+        "pay_median_usd": 146000,
+        "pay_p75_usd": 187500,
+        "window_days": 90
+      },
+      {
+        "role": "Solutions engineer",
+        "band": "Senior",
+        "postings_with_pay": 57,
+        "pay_p25_usd": 140000,
+        "pay_median_usd": 171500,
+        "pay_p75_usd": 205100,
+        "window_days": 90
+      },
+      {
+        "role": "Support specialist",
+        "band": "Mid-level",
+        "postings_with_pay": 31,
+        "pay_p25_usd": 59150,
+        "pay_median_usd": 66000,
+        "pay_p75_usd": 80262,
+        "window_days": 90
+      }
+    ],
+    "country_league": [
+      {
+        "rank": 1,
+        "code": "US",
+        "name": "United States",
+        "country_page": null,
+        "open": 25414,
+        "share_pct": 37.9,
+        "only_country": 20995,
+        "with_others_or_region": 2859,
+        "anywhere": 1560,
+        "named": 23411,
+        "only_country_with_stated_pay": 12173,
+        "only_country_median_pay_usd": 152800,
+        "previous_open": 23950,
+        "change_open": 1464
+      },
+      {
+        "rank": 2,
+        "code": "CA",
+        "name": "Canada",
+        "country_page": "https://remotehunt.app/remote-jobs/canada",
+        "open": 5495,
+        "share_pct": 8.2,
+        "only_country": 1810,
+        "with_others_or_region": 2125,
+        "anywhere": 1560,
+        "named": 3450,
+        "only_country_with_stated_pay": 948,
+        "only_country_median_pay_usd": 107347,
+        "previous_open": 5195,
+        "change_open": 300
+      },
+      {
+        "rank": 3,
+        "code": "GB",
+        "name": "United Kingdom",
+        "country_page": "https://remotehunt.app/remote-jobs/united-kingdom",
+        "open": 5294,
+        "share_pct": 7.9,
+        "only_country": 1554,
+        "with_others_or_region": 2180,
+        "anywhere": 1560,
+        "named": 2855,
+        "only_country_with_stated_pay": 292,
+        "only_country_median_pay_usd": 98391,
+        "previous_open": 5044,
+        "change_open": 250
+      },
+      {
+        "rank": 4,
+        "code": "DE",
+        "name": "Germany",
+        "country_page": "https://remotehunt.app/remote-jobs/germany",
+        "open": 4898,
+        "share_pct": 7.3,
+        "only_country": 1153,
+        "with_others_or_region": 2185,
+        "anywhere": 1560,
+        "named": 1735,
+        "only_country_with_stated_pay": 197,
+        "only_country_median_pay_usd": 86522,
+        "previous_open": 4573,
+        "change_open": 325
+      },
+      {
+        "rank": 5,
+        "code": "BR",
+        "name": "Brazil",
+        "country_page": "https://remotehunt.app/remote-jobs/brazil",
+        "open": 4478,
+        "share_pct": 6.7,
+        "only_country": 1367,
+        "with_others_or_region": 1551,
+        "anywhere": 1560,
+        "named": 1842,
+        "only_country_with_stated_pay": 38,
+        "only_country_median_pay_usd": 87250,
+        "previous_open": 4296,
+        "change_open": 182
+      },
+      {
+        "rank": 6,
+        "code": "ES",
+        "name": "Spain",
+        "country_page": "https://remotehunt.app/remote-jobs/spain",
+        "open": 4197,
+        "share_pct": 6.3,
+        "only_country": 403,
+        "with_others_or_region": 2234,
+        "anywhere": 1560,
+        "named": 1015,
+        "only_country_with_stated_pay": 87,
+        "only_country_median_pay_usd": 90679,
+        "previous_open": 3942,
+        "change_open": 255
+      },
+      {
+        "rank": 7,
+        "code": "MX",
+        "name": "Mexico",
+        "country_page": "https://remotehunt.app/remote-jobs/mexico",
+        "open": 4128,
+        "share_pct": 6.1,
+        "only_country": 536,
+        "with_others_or_region": 2032,
+        "anywhere": 1560,
+        "named": 1157,
+        "only_country_with_stated_pay": 38,
+        "only_country_median_pay_usd": 62500,
+        "previous_open": 3808,
+        "change_open": 320
+      },
+      {
+        "rank": 8,
+        "code": "PT",
+        "name": "Portugal",
+        "country_page": "https://remotehunt.app/remote-jobs/portugal",
+        "open": 3776,
+        "share_pct": 5.6,
+        "only_country": 189,
+        "with_others_or_region": 2027,
+        "anywhere": 1560,
+        "named": 588,
+        "only_country_with_stated_pay": 35,
+        "only_country_median_pay_usd": 63000,
+        "previous_open": 3528,
+        "change_open": 248
+      },
+      {
+        "rank": 9,
+        "code": "RO",
+        "name": "Romania",
+        "country_page": "https://remotehunt.app/remote-jobs/romania",
+        "open": 3658,
+        "share_pct": 5.4,
+        "only_country": 186,
+        "with_others_or_region": 1912,
+        "anywhere": 1560,
+        "named": 445,
+        "only_country_with_stated_pay": 7,
+        "only_country_median_pay_usd": null,
+        "previous_open": 3416,
+        "change_open": 242
+      },
+      {
+        "rank": 10,
+        "code": "GR",
+        "name": "Greece",
+        "country_page": "https://remotehunt.app/remote-jobs/greece",
+        "open": 3633,
+        "share_pct": 5.4,
+        "only_country": 184,
+        "with_others_or_region": 1889,
+        "anywhere": 1560,
+        "named": 431,
+        "only_country_with_stated_pay": 22,
+        "only_country_median_pay_usd": 88370,
+        "previous_open": 3412,
+        "change_open": 221
+      },
+      {
+        "rank": 11,
+        "code": "NL",
+        "name": "Netherlands",
+        "country_page": "https://remotehunt.app/remote-jobs/netherlands",
+        "open": 3633,
+        "share_pct": 5.4,
+        "only_country": 185,
+        "with_others_or_region": 1888,
+        "anywhere": 1560,
+        "named": 457,
+        "only_country_with_stated_pay": 43,
+        "only_country_median_pay_usd": 78401,
+        "previous_open": 3435,
+        "change_open": 198
+      },
+      {
+        "rank": 12,
+        "code": "IE",
+        "name": "Ireland",
+        "country_page": "https://remotehunt.app/remote-jobs/ireland",
+        "open": 3605,
+        "share_pct": 5.4,
+        "only_country": 147,
+        "with_others_or_region": 1898,
+        "anywhere": 1560,
+        "named": 400,
+        "only_country_with_stated_pay": 48,
+        "only_country_median_pay_usd": 124758,
+        "previous_open": 3396,
+        "change_open": 209
+      },
+      {
+        "rank": 13,
+        "code": "PH",
+        "name": "Philippines",
+        "country_page": "https://remotehunt.app/remote-jobs/philippines",
+        "open": 3581,
+        "share_pct": 5.3,
+        "only_country": 1392,
+        "with_others_or_region": 629,
+        "anywhere": 1560,
+        "named": 1806,
+        "only_country_with_stated_pay": 62,
+        "only_country_median_pay_usd": 27750,
+        "previous_open": 3397,
+        "change_open": 184
+      },
+      {
+        "rank": 14,
+        "code": "CO",
+        "name": "Colombia",
+        "country_page": "https://remotehunt.app/remote-jobs/colombia",
+        "open": 3574,
+        "share_pct": 5.3,
+        "only_country": 389,
+        "with_others_or_region": 1625,
+        "anywhere": 1560,
+        "named": 943,
+        "only_country_with_stated_pay": 14,
+        "only_country_median_pay_usd": null,
+        "previous_open": 3277,
+        "change_open": 297
+      },
+      {
+        "rank": 15,
+        "code": "BG",
+        "name": "Bulgaria",
+        "country_page": "https://remotehunt.app/remote-jobs/bulgaria",
+        "open": 3541,
+        "share_pct": 5.3,
+        "only_country": 91,
+        "with_others_or_region": 1890,
+        "anywhere": 1560,
+        "named": 319,
+        "only_country_with_stated_pay": 7,
+        "only_country_median_pay_usd": null,
+        "previous_open": 3324,
+        "change_open": 217
+      },
+      {
+        "rank": 16,
+        "code": "IT",
+        "name": "Italy",
+        "country_page": "https://remotehunt.app/remote-jobs/italy",
+        "open": 3521,
+        "share_pct": 5.2,
+        "only_country": 129,
+        "with_others_or_region": 1832,
+        "anywhere": 1560,
+        "named": 325,
+        "only_country_with_stated_pay": 44,
+        "only_country_median_pay_usd": 63750,
+        "previous_open": 3278,
+        "change_open": 243
+      },
+      {
+        "rank": 17,
+        "code": "AR",
+        "name": "Argentina",
+        "country_page": "https://remotehunt.app/remote-jobs/argentina",
+        "open": 3431,
+        "share_pct": 5.1,
+        "only_country": 341,
+        "with_others_or_region": 1530,
+        "anywhere": 1560,
+        "named": 800,
+        "only_country_with_stated_pay": 19,
+        "only_country_median_pay_usd": null,
+        "previous_open": 3168,
+        "change_open": 263
+      },
+      {
+        "rank": 18,
+        "code": "IN",
+        "name": "India",
+        "country_page": "https://remotehunt.app/remote-jobs/india",
+        "open": 3313,
+        "share_pct": 4.9,
+        "only_country": 1133,
+        "with_others_or_region": 620,
+        "anywhere": 1560,
+        "named": 1550,
+        "only_country_with_stated_pay": 25,
+        "only_country_median_pay_usd": 47978,
+        "previous_open": 3054,
+        "change_open": 259
+      },
+      {
+        "rank": 19,
+        "code": "UA",
+        "name": "Ukraine",
+        "country_page": "https://remotehunt.app/remote-jobs/ukraine",
+        "open": 3022,
+        "share_pct": 4.5,
+        "only_country": 282,
+        "with_others_or_region": 1180,
+        "anywhere": 1560,
+        "named": 449,
+        "only_country_with_stated_pay": 3,
+        "only_country_median_pay_usd": null,
+        "previous_open": 2839,
+        "change_open": 183
+      },
+      {
+        "rank": 20,
+        "code": "RS",
+        "name": "Serbia",
+        "country_page": "https://remotehunt.app/remote-jobs/serbia",
+        "open": 2948,
+        "share_pct": 4.4,
+        "only_country": 114,
+        "with_others_or_region": 1274,
+        "anywhere": 1560,
+        "named": 368,
+        "only_country_with_stated_pay": 7,
+        "only_country_median_pay_usd": null,
+        "previous_open": 2755,
+        "change_open": 193
+      },
+      {
+        "rank": 21,
+        "code": "TR",
+        "name": "Turkey",
+        "country_page": "https://remotehunt.app/remote-jobs/turkey",
+        "open": 2736,
+        "share_pct": 4.1,
+        "only_country": 74,
+        "with_others_or_region": 1102,
+        "anywhere": 1560,
+        "named": 151,
+        "only_country_with_stated_pay": 9,
+        "only_country_median_pay_usd": null,
+        "previous_open": 2556,
+        "change_open": 180
+      },
+      {
+        "rank": 22,
+        "code": "ZA",
+        "name": "South Africa",
+        "country_page": "https://remotehunt.app/remote-jobs/south-africa",
+        "open": 2719,
+        "share_pct": 4.1,
+        "only_country": 397,
+        "with_others_or_region": 762,
+        "anywhere": 1560,
+        "named": 672,
+        "only_country_with_stated_pay": 13,
+        "only_country_median_pay_usd": null,
+        "previous_open": 2557,
+        "change_open": 162
+      },
+      {
+        "rank": 23,
+        "code": "EG",
+        "name": "Egypt",
+        "country_page": "https://remotehunt.app/remote-jobs/egypt",
+        "open": 2362,
+        "share_pct": 3.5,
+        "only_country": 135,
+        "with_others_or_region": 667,
+        "anywhere": 1560,
+        "named": 294,
+        "only_country_with_stated_pay": 2,
+        "only_country_median_pay_usd": null,
+        "previous_open": 2207,
+        "change_open": 155
+      },
+      {
+        "rank": 24,
+        "code": "AU",
+        "name": "Australia",
+        "country_page": "https://remotehunt.app/remote-jobs/australia",
+        "open": 2355,
+        "share_pct": 3.5,
+        "only_country": 333,
+        "with_others_or_region": 462,
+        "anywhere": 1560,
+        "named": 592,
+        "only_country_with_stated_pay": 32,
+        "only_country_median_pay_usd": 116798,
+        "previous_open": 2185,
+        "change_open": 170
+      },
+      {
+        "rank": 25,
+        "code": "AE",
+        "name": "United Arab Emirates",
+        "country_page": "https://remotehunt.app/remote-jobs/united-arab-emirates",
+        "open": 2243,
+        "share_pct": 3.3,
+        "only_country": 74,
+        "with_others_or_region": 609,
+        "anywhere": 1560,
+        "named": 184,
+        "only_country_with_stated_pay": 8,
+        "only_country_median_pay_usd": null,
+        "previous_open": 2078,
+        "change_open": 165
+      },
+      {
+        "rank": 26,
+        "code": "KE",
+        "name": "Kenya",
+        "country_page": "https://remotehunt.app/remote-jobs/kenya",
+        "open": 2124,
+        "share_pct": 3.2,
+        "only_country": 14,
+        "with_others_or_region": 550,
+        "anywhere": 1560,
+        "named": 75,
+        "only_country_with_stated_pay": 1,
+        "only_country_median_pay_usd": null,
+        "previous_open": 1972,
+        "change_open": 152
+      },
+      {
+        "rank": 27,
+        "code": "NG",
+        "name": "Nigeria",
+        "country_page": "https://remotehunt.app/remote-jobs/nigeria",
+        "open": 2103,
+        "share_pct": 3.1,
+        "only_country": 22,
+        "with_others_or_region": 521,
+        "anywhere": 1560,
+        "named": 52,
+        "only_country_with_stated_pay": 0,
+        "only_country_median_pay_usd": null,
+        "previous_open": 1967,
+        "change_open": 136
+      },
+      {
+        "rank": 28,
+        "code": "LB",
+        "name": "Lebanon",
+        "country_page": "https://remotehunt.app/remote-jobs/lebanon",
+        "open": 2101,
+        "share_pct": 3.1,
+        "only_country": 13,
+        "with_others_or_region": 528,
+        "anywhere": 1560,
+        "named": 39,
+        "only_country_with_stated_pay": 0,
+        "only_country_median_pay_usd": null,
+        "previous_open": 1949,
+        "change_open": 152
+      },
+      {
+        "rank": 29,
+        "code": "GH",
+        "name": "Ghana",
+        "country_page": "https://remotehunt.app/remote-jobs/ghana",
+        "open": 2081,
+        "share_pct": 3.1,
+        "only_country": 1,
+        "with_others_or_region": 520,
+        "anywhere": 1560,
+        "named": 35,
+        "only_country_with_stated_pay": 0,
+        "only_country_median_pay_usd": null,
+        "previous_open": 1940,
+        "change_open": 141
+      },
+      {
+        "rank": 30,
+        "code": "ID",
+        "name": "Indonesia",
+        "country_page": "https://remotehunt.app/remote-jobs/indonesia",
+        "open": 2032,
+        "share_pct": 3.0,
+        "only_country": 120,
+        "with_others_or_region": 352,
+        "anywhere": 1560,
+        "named": 260,
+        "only_country_with_stated_pay": 1,
+        "only_country_median_pay_usd": null,
+        "previous_open": 1872,
+        "change_open": 160
+      },
+      {
+        "rank": 31,
+        "code": "MY",
+        "name": "Malaysia",
+        "country_page": "https://remotehunt.app/remote-jobs/malaysia",
+        "open": 2002,
+        "share_pct": 3.0,
+        "only_country": 99,
+        "with_others_or_region": 343,
+        "anywhere": 1560,
+        "named": 231,
+        "only_country_with_stated_pay": 0,
+        "only_country_median_pay_usd": null,
+        "previous_open": 1844,
+        "change_open": 158
+      },
+      {
+        "rank": 32,
+        "code": "PK",
+        "name": "Pakistan",
+        "country_page": "https://remotehunt.app/remote-jobs/pakistan",
+        "open": 1974,
+        "share_pct": 2.9,
+        "only_country": 87,
+        "with_others_or_region": 327,
+        "anywhere": 1560,
+        "named": 202,
+        "only_country_with_stated_pay": 2,
+        "only_country_median_pay_usd": null,
+        "previous_open": 1839,
+        "change_open": 135
+      },
+      {
+        "rank": 33,
+        "code": "VN",
+        "name": "Vietnam",
+        "country_page": "https://remotehunt.app/remote-jobs/vietnam",
+        "open": 1938,
+        "share_pct": 2.9,
+        "only_country": 82,
+        "with_others_or_region": 296,
+        "anywhere": 1560,
+        "named": 164,
+        "only_country_with_stated_pay": 4,
+        "only_country_median_pay_usd": null,
+        "previous_open": 1788,
+        "change_open": 150
+      },
+      {
+        "rank": 34,
+        "code": "LK",
+        "name": "Sri Lanka",
+        "country_page": "https://remotehunt.app/remote-jobs/sri-lanka",
+        "open": 1835,
+        "share_pct": 2.7,
+        "only_country": 46,
+        "with_others_or_region": 229,
+        "anywhere": 1560,
+        "named": 64,
+        "only_country_with_stated_pay": 0,
+        "only_country_median_pay_usd": null,
+        "previous_open": 1711,
+        "change_open": 124
+      },
+      {
+        "rank": 35,
+        "code": "BD",
+        "name": "Bangladesh",
+        "country_page": "https://remotehunt.app/remote-jobs/bangladesh",
+        "open": 1807,
+        "share_pct": 2.7,
+        "only_country": 9,
+        "with_others_or_region": 238,
+        "anywhere": 1560,
+        "named": 36,
+        "only_country_with_stated_pay": 0,
+        "only_country_median_pay_usd": null,
+        "previous_open": 1681,
+        "change_open": 126
+      },
+      {
+        "rank": 36,
+        "code": "NP",
+        "name": "Nepal",
+        "country_page": "https://remotehunt.app/remote-jobs/nepal",
+        "open": 1779,
+        "share_pct": 2.6,
+        "only_country": 6,
+        "with_others_or_region": 213,
+        "anywhere": 1560,
+        "named": 7,
+        "only_country_with_stated_pay": 0,
+        "only_country_median_pay_usd": null,
+        "previous_open": 1652,
+        "change_open": 127
+      }
+    ]
+  }
+}

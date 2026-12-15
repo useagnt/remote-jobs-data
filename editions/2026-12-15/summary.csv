@@ -1,0 +1,10 @@
+metric,value,share_pct,previous_value,change,previous_as_of
+open_postings,67135,,66754,381,2026-11-30
+hire_worldwide,1560,2.3,1464,96,2026-11-30
+single_country,37503,55.9,36127,1376,2026-11-30
+multi_country,8082,12.0,7632,450,2026-11-30
+hiring_location_not_stated,19990,29.8,21532,-1542,2026-11-30
+us_only,20980,31.3,20086,894,2026-11-30
+europe_only,8771,13.1,8353,418,2026-11-30
+with_stated_pay,21906,32.6,21810,96,2026-11-30
+profession_not_labelled,22587,33.6,23701,-1114,2026-11-30

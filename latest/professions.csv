@@ -1,86 +1,84 @@
 profession,open,share_pct,with_stated_pay,previous_open,change_open
-Account Executive,2973,4.5,1272,2911,62
-Marketing Manager,2891,4.3,1157,2850,41
-Operations,2032,3.0,721,2010,22
-Project Manager,1639,2.5,623,1606,33
-Account Manager,1488,2.2,621,1440,48
-Implementation Consultant,1425,2.1,463,1385,40
-Business Analyst,1396,2.1,439,1346,50
-Solutions Engineer,1261,1.9,494,1237,24
-Product Manager,1227,1.8,384,1218,9
-Engineering Manager,1090,1.6,494,1087,3
-Security Engineer,1051,1.6,486,1007,44
-Backend Developer,993,1.5,300,1011,-18
-Customer Success Manager,987,1.5,379,921,66
-BizDev / Partnerships,969,1.5,338,912,57
-Sales Development Representative,918,1.4,239,874,44
-Platform Engineer,908,1.4,341,868,40
-Support Specialist,893,1.3,186,875,18
-Fullstack Developer,883,1.3,277,913,-30
-Sales Manager,840,1.3,330,782,58
-Data Analyst,830,1.2,211,827,3
-Data Engineer,762,1.1,242,734,28
-AI/ML Engineer,708,1.1,249,706,2
-Frontend Developer,707,1.1,222,678,29
-Accountant,702,1.1,210,692,10
-Product Designer,690,1.0,194,679,11
-Legal Counsel,622,0.9,275,609,13
-Recruiter,609,0.9,171,612,-3
-Staff Engineer,606,0.9,358,601,5
-Financial Analyst,605,0.9,244,607,-2
-QA Engineer,599,0.9,125,596,3
-Product Engineer,585,0.9,187,537,48
-Senior Product Manager,552,0.8,280,523,29
-Forward Deployed Engineer,489,0.7,190,444,45
-Research Scientist,478,0.7,199,506,-28
-Customer Service Representative,474,0.7,49,447,27
-Translator,372,0.6,1,381,-9
-People / HR,348,0.5,150,357,-9
-Finance / FP&A,345,0.5,166,344,1
-VP Product,342,0.5,178,366,-24
-Product Marketing Manager,334,0.5,179,317,17
-Sales Engineer,312,0.5,128,293,19
-Administrative Assistant,301,0.5,16,306,-5
-DevOps Engineer,296,0.4,60,281,15
-Data Scientist,270,0.4,130,265,5
-Risk Analyst,261,0.4,108,250,11
-Training Specialist,224,0.3,60,225,-1
-Growth Marketer,211,0.3,90,214,-3
-Content Marketer,206,0.3,38,204,2
-Executive Assistant,197,0.3,38,190,7
-Principal Engineer,183,0.3,109,189,-6
-Technical Writer,182,0.3,46,177,5
-SRE,171,0.3,74,174,-3
-Senior Accountant,167,0.3,86,170,-3
-Product Owner,162,0.2,17,165,-3
-Video Editor,145,0.2,9,144,1
-Technical Account Manager,130,0.2,50,123,7
-Principal Product Manager,122,0.2,85,120,2
-VP Engineering,121,0.2,65,120,1
-SEO Specialist,114,0.2,11,112,2
-Mobile Developer (iOS),105,0.2,13,110,-5
-Mobile Developer (Android),102,0.2,9,108,-6
-Controller,97,0.1,38,89,8
-Design Engineer,91,0.1,39,92,-1
-Developer Advocate,90,0.1,39,88,2
-Brand Manager,89,0.1,34,86,3
-Network Engineer,80,0.1,21,71,9
-Tax Specialist,79,0.1,38,73,6
-Design Manager,78,0.1,43,79,-1
-Staff Product Manager,77,0.1,49,79,-2
-UI Designer,77,0.1,17,76,1
-Implementation Specialist,70,0.1,21,61,9
-Legal Engineer,66,0.1,16,79,-13
-Community Manager,58,0.1,15,57,1
-Payroll Specialist,57,0.1,20,60,-3
-Member of Technical Staff,49,0.1,18,40,9
-Founder / CEO,43,0.1,9,44,-1
-CTO,42,0.1,11,42,0
-Product Analyst,42,0.1,11,32,10
-Associate Product Manager,34,0.1,23,32,2
-Embedded Engineer,33,0.0,11,31,2
-Quantity Surveyor,31,0.0,10,30,1
-UX Researcher,31,0.0,12,30,1
-Group Product Manager,24,0.0,15,27,-3
-Workforce Analyst,24,0.0,11,22,2
-Site Manager,21,0.0,8,,
+Account Executive,3190,4.8,1341,2973,217
+Marketing Manager,2952,4.4,1180,2891,61
+Operations,2107,3.1,743,2032,75
+Project Manager,1762,2.6,708,1639,123
+Account Manager,1569,2.3,621,1488,81
+Business Analyst,1506,2.2,507,1396,110
+Implementation Consultant,1456,2.2,465,1425,31
+Solutions Engineer,1303,1.9,495,1261,42
+Product Manager,1217,1.8,380,1227,-10
+Security Engineer,1153,1.7,496,1051,102
+Engineering Manager,1092,1.6,495,1090,2
+Customer Success Manager,1050,1.6,403,987,63
+BizDev / Partnerships,1043,1.6,363,969,74
+Sales Development Representative,989,1.5,258,918,71
+Backend Developer,955,1.4,274,993,-38
+Platform Engineer,955,1.4,375,908,47
+Fullstack Developer,942,1.4,295,883,59
+Sales Manager,925,1.4,364,840,85
+Support Specialist,885,1.3,183,893,-8
+Data Analyst,837,1.2,204,830,7
+Data Engineer,760,1.1,234,762,-2
+Accountant,726,1.1,189,702,24
+AI/ML Engineer,709,1.1,258,708,1
+Product Designer,699,1.0,207,690,9
+Legal Counsel,693,1.0,300,622,71
+Frontend Developer,687,1.0,206,707,-20
+Product Engineer,621,0.9,192,585,36
+Recruiter,613,0.9,175,609,4
+Financial Analyst,603,0.9,231,605,-2
+QA Engineer,597,0.9,128,599,-2
+Staff Engineer,582,0.9,351,606,-24
+Senior Product Manager,536,0.8,278,552,-16
+Forward Deployed Engineer,522,0.8,204,489,33
+Research Scientist,500,0.7,207,478,22
+Customer Service Representative,475,0.7,43,474,1
+Translator,368,0.5,2,372,-4
+Product Marketing Manager,355,0.5,190,334,21
+Sales Engineer,353,0.5,147,312,41
+People / HR,346,0.5,151,348,-2
+Finance / FP&A,329,0.5,154,345,-16
+DevOps Engineer,315,0.5,63,296,19
+VP Product,315,0.5,159,342,-27
+Administrative Assistant,312,0.5,23,301,11
+Data Scientist,297,0.4,141,270,27
+Risk Analyst,264,0.4,104,261,3
+Training Specialist,233,0.3,72,224,9
+Content Marketer,228,0.3,42,206,22
+Growth Marketer,205,0.3,85,211,-6
+SRE,198,0.3,86,171,27
+Principal Engineer,190,0.3,109,183,7
+Technical Writer,190,0.3,44,182,8
+Executive Assistant,186,0.3,31,197,-11
+Senior Accountant,171,0.3,86,167,4
+Product Owner,153,0.2,16,162,-9
+Video Editor,152,0.2,8,145,7
+Technical Account Manager,132,0.2,57,130,2
+VP Engineering,120,0.2,61,121,-1
+Principal Product Manager,115,0.2,79,122,-7
+SEO Specialist,112,0.2,11,114,-2
+Mobile Developer (Android),109,0.2,5,102,7
+Mobile Developer (iOS),108,0.2,9,105,3
+Tax Specialist,100,0.1,46,79,21
+Design Engineer,99,0.1,44,91,8
+Controller,97,0.1,40,97,0
+Network Engineer,94,0.1,33,80,14
+Staff Product Manager,87,0.1,63,77,10
+Brand Manager,86,0.1,29,89,-3
+Developer Advocate,86,0.1,38,90,-4
+Design Manager,77,0.1,40,78,-1
+UI Designer,75,0.1,19,77,-2
+Implementation Specialist,72,0.1,20,70,2
+Legal Engineer,63,0.1,16,66,-3
+Community Manager,60,0.1,17,58,2
+Payroll Specialist,57,0.1,20,57,0
+Member of Technical Staff,54,0.1,23,49,5
+Founder / CEO,45,0.1,9,43,2
+CTO,44,0.1,15,42,2
+Product Analyst,43,0.1,14,42,1
+Associate Product Manager,33,0.0,22,34,-1
+Quantity Surveyor,30,0.0,11,31,-1
+Embedded Engineer,27,0.0,9,33,-6
+UX Researcher,26,0.0,8,31,-5
+Workforce Analyst,25,0.0,11,24,1

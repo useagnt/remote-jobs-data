@@ -1,75 +1,75 @@
 role,band,postings_with_pay,pay_p25_usd,pay_median_usd,pay_p75_usd,window_days
-Account executive,Junior,33,67500,77500,130000,90
-Account executive,Mid-level,355,104125,137500,187100,90
-Account executive,Senior,307,137500,170270,290000,90
-Account manager,Mid-level,202,77725,100000,129075,90
-Account manager,Senior,124,107500,137000,170000,90
-Account manager,Management,48,116125,130500,155661,90
-Accountant,Senior,81,82500,100000,110800,90
-Backend engineer,Senior,61,105441,169500,200000,90
-Backend engineer,Staff & Principal,29,185500,220000,250000,90
-Business analyst,Senior,26,97050,114365,121625,90
-Cloud engineer,Senior,55,128000,150000,187950,90
-Customer success manager,Mid-level,90,73500,85246,113625,90
-Customer success manager,Senior,79,115980,132500,157000,90
-Customer support,Mid-level,27,50250,61900,96250,90
-Data analyst,Mid-level,20,88006,98693,132375,90
-Data analyst,Senior,26,112500,122500,150000,90
-Data engineer,Mid-level,48,118750,137250,168750,90
-Data engineer,Senior,130,130272,160250,192261,90
-Data engineer,Staff & Principal,51,173750,206000,246275,90
-Data engineer,Management,23,175000,225000,250562,90
-Data scientist,Mid-level,21,125000,140000,183000,90
-Data scientist,Senior,47,139000,171000,185000,90
-Data scientist,Staff & Principal,23,193500,216000,232100,90
-Devops engineer,Senior,20,115500,137500,167500,90
-Engineering manager,Senior,69,170000,215000,255000,90
-Engineering manager,Management,157,159500,205000,235000,90
-Financial analyst,Senior,25,85860,111750,132500,90
-Full stack engineer,Senior,62,129929,171250,190000,90
-Machine learning engineer,Senior,30,185375,200000,232056,90
-Machine learning engineer,Staff & Principal,30,209500,273150,286209,90
-Marketing manager,Mid-level,158,92562,115000,134875,90
-Marketing manager,Senior,203,122585,148320,168929,90
-Marketing specialist,Mid-level,23,30875,67278,88750,90
-Network engineer,Senior,24,91002,131250,194996,90
-Operations manager,Mid-level,54,95000,113125,131875,90
-Operations manager,Senior,78,131923,150000,169905,90
-Operations manager,Management,83,98500,127500,153250,90
-Operations specialist,Mid-level,34,65625,77500,88738,90
-Partnerships manager,Mid-level,24,90000,112000,130570,90
-Partnerships manager,Senior,25,125430,150000,200267,90
-Platform engineer,Mid-level,29,110000,135000,169500,90
-Platform engineer,Senior,124,114757,171532,196000,90
-Platform engineer,Staff & Principal,70,188625,223844,260450,90
-Platform engineer,Management,24,98326,221250,268372,90
-Product designer,Senior,57,142500,164500,187500,90
-Product designer,Staff & Principal,25,172106,195000,215000,90
-Product manager,Mid-level,156,114538,138675,161375,90
-Product manager,Senior,336,148759,170000,191338,90
-Product manager,Staff & Principal,149,176800,207500,234000,90
-Product manager,Management,27,163307,182500,195000,90
-Project manager,Mid-level,86,84624,107500,134914,90
-Project manager,Senior,76,109725,129000,145000,90
-Qa engineer,Senior,29,75750,84906,118500,90
-Recruiter,Mid-level,26,82500,91250,114500,90
-Recruiter,Senior,42,119250,142475,158625,90
-Sales development representative,Junior,44,52250,64925,75000,90
-Sales development representative,Mid-level,21,54500,65000,100000,90
-Sales engineer,Mid-level,37,105000,127500,161000,90
-Sales engineer,Senior,48,144562,173075,196250,90
-Sales manager,Mid-level,82,90988,116643,144375,90
-Sales manager,Senior,54,122750,146250,180262,90
-Sales manager,Management,59,119987,140000,167500,90
-Security engineer,Mid-level,42,125971,163750,204527,90
-Security engineer,Senior,164,97951,167500,210625,90
-Security engineer,Staff & Principal,55,200925,225000,251800,90
-Site reliability engineer,Senior,25,145000,160000,179148,90
-Software engineer,Junior,45,95000,127500,165486,90
-Software engineer,Mid-level,98,125000,149650,175750,90
-Software engineer,Senior,456,128225,175000,201791,90
-Software engineer,Staff & Principal,280,165639,216500,250000,90
-Software engineer,Management,43,130033,189500,226850,90
-Solutions engineer,Mid-level,28,129625,157500,205500,90
-Solutions engineer,Senior,56,145250,166500,205025,90
-Support specialist,Mid-level,32,52712,64500,77625,90
+Account executive,Junior,42,60000,75000,110000,90
+Account executive,Mid-level,395,102550,137700,189375,90
+Account executive,Senior,328,138475,172500,280625,90
+Account manager,Mid-level,189,75025,100000,130000,90
+Account manager,Senior,129,104802,137500,165000,90
+Account manager,Management,45,115000,132500,155661,90
+Accountant,Senior,80,84375,100818,111010,90
+Backend engineer,Senior,57,100000,160500,195000,90
+Backend engineer,Staff & Principal,29,185500,220000,260000,90
+Business analyst,Senior,30,102525,115250,121625,90
+Cloud engineer,Senior,63,128000,154000,190650,90
+Customer success manager,Mid-level,89,73000,85500,120000,90
+Customer success manager,Senior,78,115359,132750,157000,90
+Customer support,Mid-level,20,56539,75500,101250,90
+Data analyst,Senior,21,107350,125864,150000,90
+Data engineer,Mid-level,42,115000,136000,161078,90
+Data engineer,Senior,132,127375,159660,192500,90
+Data engineer,Staff & Principal,45,155000,200000,243167,90
+Data engineer,Management,20,145000,204943,238469,90
+Data scientist,Mid-level,20,122994,138250,180750,90
+Data scientist,Senior,47,141463,169050,188550,90
+Data scientist,Staff & Principal,27,200425,216000,236750,90
+Devops engineer,Senior,24,115900,147500,173125,90
+Engineering manager,Senior,73,154172,214000,250000,90
+Engineering manager,Management,159,159750,195000,231250,90
+Financial analyst,Senior,20,84875,111700,125700,90
+Full stack engineer,Mid-level,21,99057,135000,173550,90
+Full stack engineer,Senior,69,125000,170000,195000,90
+Machine learning engineer,Senior,28,191125,200000,225630,90
+Machine learning engineer,Staff & Principal,32,233750,273150,289530,90
+Marketing manager,Mid-level,161,92500,115600,138000,90
+Marketing manager,Senior,224,125000,150000,172500,90
+Marketing specialist,Mid-level,23,26519,33750,83750,90
+Network engineer,Senior,27,89668,132500,168750,90
+Operations analyst,Mid-level,21,79000,85000,99057,90
+Operations analyst,Senior,20,89688,103750,126875,90
+Operations manager,Mid-level,53,100000,124000,142500,90
+Operations manager,Senior,82,130500,152875,174375,90
+Operations manager,Management,80,102420,128450,157500,90
+Operations specialist,Mid-level,38,70000,80688,100061,90
+Partnerships manager,Senior,29,137800,162500,200725,90
+Platform engineer,Mid-level,37,76316,119690,160000,90
+Platform engineer,Senior,132,124036,171850,197400,90
+Platform engineer,Staff & Principal,67,186035,223925,259725,90
+Product designer,Senior,56,143750,165000,194046,90
+Product designer,Staff & Principal,37,172106,198000,215000,90
+Product manager,Mid-level,171,120000,140000,175000,90
+Product manager,Senior,336,150000,170000,193491,90
+Product manager,Staff & Principal,159,181870,210000,234300,90
+Product manager,Management,24,155625,177375,190154,90
+Project manager,Mid-level,92,84315,105000,135000,90
+Project manager,Senior,92,109538,130000,143125,90
+Qa engineer,Senior,27,79909,113289,131375,90
+Recruiter,Mid-level,32,74750,91250,119062,90
+Recruiter,Senior,43,115000,140600,153750,90
+Sales development representative,Junior,51,55125,67500,76500,90
+Sales development representative,Mid-level,23,52215,65000,97750,90
+Sales engineer,Mid-level,46,120048,131250,164375,90
+Sales engineer,Senior,48,153000,180875,210000,90
+Sales manager,Mid-level,101,82500,110000,142500,90
+Sales manager,Senior,70,121748,148750,185000,90
+Sales manager,Management,57,120000,145000,170000,90
+Security engineer,Mid-level,45,125462,161438,190000,90
+Security engineer,Senior,168,138051,175000,212625,90
+Security engineer,Staff & Principal,66,192375,225000,238472,90
+Site reliability engineer,Senior,32,141875,159538,178662,90
+Software engineer,Junior,43,97500,125000,165243,90
+Software engineer,Mid-level,105,108250,140000,175000,90
+Software engineer,Senior,447,127430,172500,200000,90
+Software engineer,Staff & Principal,276,162177,210000,244812,90
+Software engineer,Management,38,160625,191000,232050,90
+Solutions engineer,Mid-level,34,122750,146000,187500,90
+Solutions engineer,Senior,57,140000,171500,205100,90
+Support specialist,Mid-level,31,59150,66000,80262,90
